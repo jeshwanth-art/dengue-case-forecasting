@@ -1,0 +1,18 @@
+{
+  "source": "https://info.dengue.mat.br/api/alertcity",
+  "source_cutoff": "2026-12-06",
+  "source_common_last_week": "2026-12-06",
+  "reporting_lag_weeks": 8,
+  "ibge_codes": {
+    "Rio de Janeiro": "3304557",
+    "São Paulo": "3550308",
+    "Belo Horizonte": "3106200",
+    "Salvador": "2927408",
+    "Fortaleza": "2304400",
+    "Recife": "2611606",
+    "Brasília": "5300108",
+    "Curitiba": "4106902"
+  },
+  "start": "2010-01-03",
+  "end": "2026-10-11"
+}

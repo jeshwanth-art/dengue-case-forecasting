@@ -1,0 +1,7009 @@
+area,week_start,cases
+Rio de Janeiro,2010-01-03,30
+Rio de Janeiro,2010-01-10,44
+Rio de Janeiro,2010-01-17,46
+Rio de Janeiro,2010-01-24,47
+Rio de Janeiro,2010-01-31,68
+Rio de Janeiro,2010-02-07,56
+Rio de Janeiro,2010-02-14,66
+Rio de Janeiro,2010-02-21,74
+Rio de Janeiro,2010-02-28,95
+Rio de Janeiro,2010-03-07,74
+Rio de Janeiro,2010-03-14,66
+Rio de Janeiro,2010-03-21,101
+Rio de Janeiro,2010-03-28,84
+Rio de Janeiro,2010-04-04,78
+Rio de Janeiro,2010-04-11,82
+Rio de Janeiro,2010-04-18,92
+Rio de Janeiro,2010-04-25,121
+Rio de Janeiro,2010-05-02,137
+Rio de Janeiro,2010-05-09,115
+Rio de Janeiro,2010-05-16,124
+Rio de Janeiro,2010-05-23,103
+Rio de Janeiro,2010-05-30,86
+Rio de Janeiro,2010-06-06,55
+Rio de Janeiro,2010-06-13,95
+Rio de Janeiro,2010-06-20,79
+Rio de Janeiro,2010-06-27,86
+Rio de Janeiro,2010-07-04,100
+Rio de Janeiro,2010-07-11,98
+Rio de Janeiro,2010-07-18,90
+Rio de Janeiro,2010-07-25,122
+Rio de Janeiro,2010-08-01,129
+Rio de Janeiro,2010-08-08,107
+Rio de Janeiro,2010-08-15,77
+Rio de Janeiro,2010-08-22,90
+Rio de Janeiro,2010-08-29,52
+Rio de Janeiro,2010-09-05,61
+Rio de Janeiro,2010-09-12,76
+Rio de Janeiro,2010-09-19,83
+Rio de Janeiro,2010-09-26,56
+Rio de Janeiro,2010-10-03,34
+Rio de Janeiro,2010-10-10,41
+Rio de Janeiro,2010-10-17,46
+Rio de Janeiro,2010-10-24,59
+Rio de Janeiro,2010-10-31,76
+Rio de Janeiro,2010-11-07,83
+Rio de Janeiro,2010-11-14,93
+Rio de Janeiro,2010-11-21,123
+Rio de Janeiro,2010-11-28,147
+Rio de Janeiro,2010-12-05,186
+Rio de Janeiro,2010-12-12,234
+Rio de Janeiro,2010-12-19,201
+Rio de Janeiro,2010-12-26,149
+Rio de Janeiro,2011-01-02,310
+Rio de Janeiro,2011-01-09,385
+Rio de Janeiro,2011-01-16,380
+Rio de Janeiro,2011-01-23,624
+Rio de Janeiro,2011-01-30,1012
+Rio de Janeiro,2011-02-06,1639
+Rio de Janeiro,2011-02-13,1983
+Rio de Janeiro,2011-02-20,2056
+Rio de Janeiro,2011-02-27,1898
+Rio de Janeiro,2011-03-06,1984
+Rio de Janeiro,2011-03-13,3473
+Rio de Janeiro,2011-03-20,5472
+Rio de Janeiro,2011-03-27,6115
+Rio de Janeiro,2011-04-03,7389
+Rio de Janeiro,2011-04-10,6204
+Rio de Janeiro,2011-04-17,5196
+Rio de Janeiro,2011-04-24,5820
+Rio de Janeiro,2011-05-01,4805
+Rio de Janeiro,2011-05-08,4445
+Rio de Janeiro,2011-05-15,3432
+Rio de Janeiro,2011-05-22,2631
+Rio de Janeiro,2011-05-29,2126
+Rio de Janeiro,2011-06-05,1345
+Rio de Janeiro,2011-06-12,1024
+Rio de Janeiro,2011-06-19,633
+Rio de Janeiro,2011-06-26,547
+Rio de Janeiro,2011-07-03,341
+Rio de Janeiro,2011-07-10,299
+Rio de Janeiro,2011-07-17,219
+Rio de Janeiro,2011-07-24,293
+Rio de Janeiro,2011-07-31,194
+Rio de Janeiro,2011-08-07,204
+Rio de Janeiro,2011-08-14,206
+Rio de Janeiro,2011-08-21,154
+Rio de Janeiro,2011-08-28,145
+Rio de Janeiro,2011-09-04,165
+Rio de Janeiro,2011-09-11,156
+Rio de Janeiro,2011-09-18,208
+Rio de Janeiro,2011-09-25,240
+Rio de Janeiro,2011-10-02,232
+Rio de Janeiro,2011-10-09,257
+Rio de Janeiro,2011-10-16,252
+Rio de Janeiro,2011-10-23,322
+Rio de Janeiro,2011-10-30,321
+Rio de Janeiro,2011-11-06,406
+Rio de Janeiro,2011-11-13,369
+Rio de Janeiro,2011-11-20,599
+Rio de Janeiro,2011-11-27,622
+Rio de Janeiro,2011-12-04,816
+Rio de Janeiro,2011-12-11,944
+Rio de Janeiro,2011-12-18,869
+Rio de Janeiro,2011-12-25,1440
+Rio de Janeiro,2012-01-01,1358
+Rio de Janeiro,2012-01-08,1383
+Rio de Janeiro,2012-01-15,1741
+Rio de Janeiro,2012-01-22,2012
+Rio de Janeiro,2012-01-29,2164
+Rio de Janeiro,2012-02-05,2750
+Rio de Janeiro,2012-02-12,3237
+Rio de Janeiro,2012-02-19,3819
+Rio de Janeiro,2012-02-26,5546
+Rio de Janeiro,2012-03-04,6757
+Rio de Janeiro,2012-03-11,6953
+Rio de Janeiro,2012-03-18,8806
+Rio de Janeiro,2012-03-25,9462
+Rio de Janeiro,2012-04-01,9668
+Rio de Janeiro,2012-04-08,12490
+Rio de Janeiro,2012-04-15,14703
+Rio de Janeiro,2012-04-22,14708
+Rio de Janeiro,2012-04-29,13691
+Rio de Janeiro,2012-05-06,13199
+Rio de Janeiro,2012-05-13,11482
+Rio de Janeiro,2012-05-20,10247
+Rio de Janeiro,2012-05-27,8084
+Rio de Janeiro,2012-06-03,5290
+Rio de Janeiro,2012-06-10,4300
+Rio de Janeiro,2012-06-17,2793
+Rio de Janeiro,2012-06-24,1896
+Rio de Janeiro,2012-07-01,1321
+Rio de Janeiro,2012-07-08,902
+Rio de Janeiro,2012-07-15,682
+Rio de Janeiro,2012-07-22,504
+Rio de Janeiro,2012-07-29,571
+Rio de Janeiro,2012-08-05,476
+Rio de Janeiro,2012-08-12,494
+Rio de Janeiro,2012-08-19,409
+Rio de Janeiro,2012-08-26,302
+Rio de Janeiro,2012-09-02,233
+Rio de Janeiro,2012-09-09,359
+Rio de Janeiro,2012-09-16,246
+Rio de Janeiro,2012-09-23,191
+Rio de Janeiro,2012-09-30,206
+Rio de Janeiro,2012-10-07,197
+Rio de Janeiro,2012-10-14,232
+Rio de Janeiro,2012-10-21,257
+Rio de Janeiro,2012-10-28,226
+Rio de Janeiro,2012-11-04,228
+Rio de Janeiro,2012-11-11,198
+Rio de Janeiro,2012-11-18,216
+Rio de Janeiro,2012-11-25,316
+Rio de Janeiro,2012-12-02,335
+Rio de Janeiro,2012-12-09,395
+Rio de Janeiro,2012-12-16,373
+Rio de Janeiro,2012-12-23,485
+Rio de Janeiro,2012-12-30,534
+Rio de Janeiro,2013-01-06,862
+Rio de Janeiro,2013-01-13,919
+Rio de Janeiro,2013-01-20,1146
+Rio de Janeiro,2013-01-27,1346
+Rio de Janeiro,2013-02-03,1321
+Rio de Janeiro,2013-02-10,1749
+Rio de Janeiro,2013-02-17,3237
+Rio de Janeiro,2013-02-24,3852
+Rio de Janeiro,2013-03-03,4017
+Rio de Janeiro,2013-03-10,5395
+Rio de Janeiro,2013-03-17,5423
+Rio de Janeiro,2013-03-24,5351
+Rio de Janeiro,2013-03-31,6644
+Rio de Janeiro,2013-04-07,6499
+Rio de Janeiro,2013-04-14,5475
+Rio de Janeiro,2013-04-21,3931
+Rio de Janeiro,2013-04-28,2865
+Rio de Janeiro,2013-05-05,2292
+Rio de Janeiro,2013-05-12,1670
+Rio de Janeiro,2013-05-19,1248
+Rio de Janeiro,2013-05-26,816
+Rio de Janeiro,2013-06-02,614
+Rio de Janeiro,2013-06-09,520
+Rio de Janeiro,2013-06-16,426
+Rio de Janeiro,2013-06-23,281
+Rio de Janeiro,2013-06-30,223
+Rio de Janeiro,2013-07-07,206
+Rio de Janeiro,2013-07-14,185
+Rio de Janeiro,2013-07-21,85
+Rio de Janeiro,2013-07-28,134
+Rio de Janeiro,2013-08-04,93
+Rio de Janeiro,2013-08-11,186
+Rio de Janeiro,2013-08-18,76
+Rio de Janeiro,2013-08-25,232
+Rio de Janeiro,2013-09-01,61
+Rio de Janeiro,2013-09-08,83
+Rio de Janeiro,2013-09-15,56
+Rio de Janeiro,2013-09-22,104
+Rio de Janeiro,2013-09-29,62
+Rio de Janeiro,2013-10-06,65
+Rio de Janeiro,2013-10-13,62
+Rio de Janeiro,2013-10-20,75
+Rio de Janeiro,2013-10-27,73
+Rio de Janeiro,2013-11-03,48
+Rio de Janeiro,2013-11-10,74
+Rio de Janeiro,2013-11-17,108
+Rio de Janeiro,2013-11-24,111
+Rio de Janeiro,2013-12-01,144
+Rio de Janeiro,2013-12-08,115
+Rio de Janeiro,2013-12-15,77
+Rio de Janeiro,2013-12-22,81
+Rio de Janeiro,2013-12-29,89
+Rio de Janeiro,2014-01-05,152
+Rio de Janeiro,2014-01-12,142
+Rio de Janeiro,2014-01-19,156
+Rio de Janeiro,2014-01-26,119
+Rio de Janeiro,2014-02-02,125
+Rio de Janeiro,2014-02-09,119
+Rio de Janeiro,2014-02-16,120
+Rio de Janeiro,2014-02-23,67
+Rio de Janeiro,2014-03-02,74
+Rio de Janeiro,2014-03-09,92
+Rio de Janeiro,2014-03-16,117
+Rio de Janeiro,2014-03-23,94
+Rio de Janeiro,2014-03-30,87
+Rio de Janeiro,2014-04-06,86
+Rio de Janeiro,2014-04-13,72
+Rio de Janeiro,2014-04-20,70
+Rio de Janeiro,2014-04-27,89
+Rio de Janeiro,2014-05-04,84
+Rio de Janeiro,2014-05-11,89
+Rio de Janeiro,2014-05-18,81
+Rio de Janeiro,2014-05-25,54
+Rio de Janeiro,2014-06-01,60
+Rio de Janeiro,2014-06-08,49
+Rio de Janeiro,2014-06-15,57
+Rio de Janeiro,2014-06-22,46
+Rio de Janeiro,2014-06-29,59
+Rio de Janeiro,2014-07-06,44
+Rio de Janeiro,2014-07-13,44
+Rio de Janeiro,2014-07-20,45
+Rio de Janeiro,2014-07-27,58
+Rio de Janeiro,2014-08-03,56
+Rio de Janeiro,2014-08-10,53
+Rio de Janeiro,2014-08-17,61
+Rio de Janeiro,2014-08-24,64
+Rio de Janeiro,2014-08-31,76
+Rio de Janeiro,2014-09-07,61
+Rio de Janeiro,2014-09-14,68
+Rio de Janeiro,2014-09-21,76
+Rio de Janeiro,2014-09-28,90
+Rio de Janeiro,2014-10-05,66
+Rio de Janeiro,2014-10-12,63
+Rio de Janeiro,2014-10-19,61
+Rio de Janeiro,2014-10-26,47
+Rio de Janeiro,2014-11-02,49
+Rio de Janeiro,2014-11-09,54
+Rio de Janeiro,2014-11-16,43
+Rio de Janeiro,2014-11-23,46
+Rio de Janeiro,2014-11-30,47
+Rio de Janeiro,2014-12-07,39
+Rio de Janeiro,2014-12-14,34
+Rio de Janeiro,2014-12-21,25
+Rio de Janeiro,2014-12-28,11
+Rio de Janeiro,2015-01-04,53
+Rio de Janeiro,2015-01-11,44
+Rio de Janeiro,2015-01-18,47
+Rio de Janeiro,2015-01-25,43
+Rio de Janeiro,2015-02-01,63
+Rio de Janeiro,2015-02-08,48
+Rio de Janeiro,2015-02-15,74
+Rio de Janeiro,2015-02-22,101
+Rio de Janeiro,2015-03-01,130
+Rio de Janeiro,2015-03-08,200
+Rio de Janeiro,2015-03-15,277
+Rio de Janeiro,2015-03-22,306
+Rio de Janeiro,2015-03-29,399
+Rio de Janeiro,2015-04-05,691
+Rio de Janeiro,2015-04-12,864
+Rio de Janeiro,2015-04-19,1000
+Rio de Janeiro,2015-04-26,1211
+Rio de Janeiro,2015-05-03,1359
+Rio de Janeiro,2015-05-10,1598
+Rio de Janeiro,2015-05-17,1591
+Rio de Janeiro,2015-05-24,1180
+Rio de Janeiro,2015-05-31,976
+Rio de Janeiro,2015-06-07,891
+Rio de Janeiro,2015-06-14,959
+Rio de Janeiro,2015-06-21,870
+Rio de Janeiro,2015-06-28,436
+Rio de Janeiro,2015-07-05,438
+Rio de Janeiro,2015-07-12,331
+Rio de Janeiro,2015-07-19,327
+Rio de Janeiro,2015-07-26,260
+Rio de Janeiro,2015-08-02,255
+Rio de Janeiro,2015-08-09,475
+Rio de Janeiro,2015-08-16,184
+Rio de Janeiro,2015-08-23,178
+Rio de Janeiro,2015-08-30,186
+Rio de Janeiro,2015-09-06,135
+Rio de Janeiro,2015-09-13,107
+Rio de Janeiro,2015-09-20,117
+Rio de Janeiro,2015-09-27,121
+Rio de Janeiro,2015-10-04,132
+Rio de Janeiro,2015-10-11,109
+Rio de Janeiro,2015-10-18,110
+Rio de Janeiro,2015-10-25,116
+Rio de Janeiro,2015-11-01,155
+Rio de Janeiro,2015-11-08,174
+Rio de Janeiro,2015-11-15,200
+Rio de Janeiro,2015-11-22,211
+Rio de Janeiro,2015-11-29,316
+Rio de Janeiro,2015-12-06,413
+Rio de Janeiro,2015-12-13,446
+Rio de Janeiro,2015-12-20,312
+Rio de Janeiro,2015-12-27,218
+Rio de Janeiro,2016-01-03,550
+Rio de Janeiro,2016-01-10,476
+Rio de Janeiro,2016-01-17,470
+Rio de Janeiro,2016-01-24,476
+Rio de Janeiro,2016-01-31,473
+Rio de Janeiro,2016-02-07,646
+Rio de Janeiro,2016-02-14,889
+Rio de Janeiro,2016-02-21,875
+Rio de Janeiro,2016-02-28,1064
+Rio de Janeiro,2016-03-06,1328
+Rio de Janeiro,2016-03-13,1462
+Rio de Janeiro,2016-03-20,1877
+Rio de Janeiro,2016-03-27,3127
+Rio de Janeiro,2016-04-03,2968
+Rio de Janeiro,2016-04-10,2863
+Rio de Janeiro,2016-04-17,2312
+Rio de Janeiro,2016-04-24,2254
+Rio de Janeiro,2016-05-01,1339
+Rio de Janeiro,2016-05-08,1232
+Rio de Janeiro,2016-05-15,976
+Rio de Janeiro,2016-05-22,503
+Rio de Janeiro,2016-05-29,540
+Rio de Janeiro,2016-06-05,508
+Rio de Janeiro,2016-06-12,314
+Rio de Janeiro,2016-06-19,262
+Rio de Janeiro,2016-06-26,234
+Rio de Janeiro,2016-07-03,228
+Rio de Janeiro,2016-07-10,187
+Rio de Janeiro,2016-07-17,143
+Rio de Janeiro,2016-07-24,133
+Rio de Janeiro,2016-07-31,95
+Rio de Janeiro,2016-08-07,95
+Rio de Janeiro,2016-08-14,74
+Rio de Janeiro,2016-08-21,63
+Rio de Janeiro,2016-08-28,64
+Rio de Janeiro,2016-09-04,48
+Rio de Janeiro,2016-09-11,50
+Rio de Janeiro,2016-09-18,47
+Rio de Janeiro,2016-09-25,32
+Rio de Janeiro,2016-10-02,34
+Rio de Janeiro,2016-10-09,39
+Rio de Janeiro,2016-10-16,63
+Rio de Janeiro,2016-10-23,54
+Rio de Janeiro,2016-10-30,37
+Rio de Janeiro,2016-11-06,65
+Rio de Janeiro,2016-11-13,72
+Rio de Janeiro,2016-11-20,107
+Rio de Janeiro,2016-11-27,133
+Rio de Janeiro,2016-12-04,127
+Rio de Janeiro,2016-12-11,102
+Rio de Janeiro,2016-12-18,135
+Rio de Janeiro,2016-12-25,252
+Rio de Janeiro,2017-01-01,196
+Rio de Janeiro,2017-01-08,213
+Rio de Janeiro,2017-01-15,219
+Rio de Janeiro,2017-01-22,282
+Rio de Janeiro,2017-01-29,237
+Rio de Janeiro,2017-02-05,236
+Rio de Janeiro,2017-02-12,223
+Rio de Janeiro,2017-02-19,115
+Rio de Janeiro,2017-02-26,131
+Rio de Janeiro,2017-03-05,135
+Rio de Janeiro,2017-03-12,159
+Rio de Janeiro,2017-03-19,134
+Rio de Janeiro,2017-03-26,123
+Rio de Janeiro,2017-04-02,129
+Rio de Janeiro,2017-04-09,95
+Rio de Janeiro,2017-04-16,86
+Rio de Janeiro,2017-04-23,87
+Rio de Janeiro,2017-04-30,95
+Rio de Janeiro,2017-05-07,86
+Rio de Janeiro,2017-05-14,52
+Rio de Janeiro,2017-05-21,34
+Rio de Janeiro,2017-05-28,58
+Rio de Janeiro,2017-06-04,74
+Rio de Janeiro,2017-06-11,34
+Rio de Janeiro,2017-06-18,38
+Rio de Janeiro,2017-06-25,29
+Rio de Janeiro,2017-07-02,31
+Rio de Janeiro,2017-07-09,30
+Rio de Janeiro,2017-07-16,40
+Rio de Janeiro,2017-07-23,33
+Rio de Janeiro,2017-07-30,39
+Rio de Janeiro,2017-08-06,24
+Rio de Janeiro,2017-08-13,27
+Rio de Janeiro,2017-08-20,35
+Rio de Janeiro,2017-08-27,31
+Rio de Janeiro,2017-09-03,32
+Rio de Janeiro,2017-09-10,36
+Rio de Janeiro,2017-09-17,54
+Rio de Janeiro,2017-09-24,37
+Rio de Janeiro,2017-10-01,59
+Rio de Janeiro,2017-10-08,56
+Rio de Janeiro,2017-10-15,61
+Rio de Janeiro,2017-10-22,53
+Rio de Janeiro,2017-10-29,38
+Rio de Janeiro,2017-11-05,59
+Rio de Janeiro,2017-11-12,56
+Rio de Janeiro,2017-11-19,49
+Rio de Janeiro,2017-11-26,61
+Rio de Janeiro,2017-12-03,84
+Rio de Janeiro,2017-12-10,67
+Rio de Janeiro,2017-12-17,56
+Rio de Janeiro,2017-12-24,58
+Rio de Janeiro,2017-12-31,133
+Rio de Janeiro,2018-01-07,105
+Rio de Janeiro,2018-01-14,126
+Rio de Janeiro,2018-01-21,97
+Rio de Janeiro,2018-01-28,107
+Rio de Janeiro,2018-02-04,74
+Rio de Janeiro,2018-02-11,78
+Rio de Janeiro,2018-02-18,129
+Rio de Janeiro,2018-02-25,144
+Rio de Janeiro,2018-03-04,197
+Rio de Janeiro,2018-03-11,179
+Rio de Janeiro,2018-03-18,200
+Rio de Janeiro,2018-03-25,237
+Rio de Janeiro,2018-04-01,289
+Rio de Janeiro,2018-04-08,279
+Rio de Janeiro,2018-04-15,251
+Rio de Janeiro,2018-04-22,264
+Rio de Janeiro,2018-04-29,313
+Rio de Janeiro,2018-05-06,331
+Rio de Janeiro,2018-05-13,328
+Rio de Janeiro,2018-05-20,211
+Rio de Janeiro,2018-05-27,197
+Rio de Janeiro,2018-06-03,194
+Rio de Janeiro,2018-06-10,196
+Rio de Janeiro,2018-06-17,160
+Rio de Janeiro,2018-06-24,193
+Rio de Janeiro,2018-07-01,218
+Rio de Janeiro,2018-07-08,153
+Rio de Janeiro,2018-07-15,152
+Rio de Janeiro,2018-07-22,119
+Rio de Janeiro,2018-07-29,92
+Rio de Janeiro,2018-08-05,120
+Rio de Janeiro,2018-08-12,75
+Rio de Janeiro,2018-08-19,67
+Rio de Janeiro,2018-08-26,68
+Rio de Janeiro,2018-09-02,51
+Rio de Janeiro,2018-09-09,54
+Rio de Janeiro,2018-09-16,63
+Rio de Janeiro,2018-09-23,41
+Rio de Janeiro,2018-09-30,59
+Rio de Janeiro,2018-10-07,43
+Rio de Janeiro,2018-10-14,72
+Rio de Janeiro,2018-10-21,70
+Rio de Janeiro,2018-10-28,66
+Rio de Janeiro,2018-11-04,71
+Rio de Janeiro,2018-11-11,69
+Rio de Janeiro,2018-11-18,65
+Rio de Janeiro,2018-11-25,106
+Rio de Janeiro,2018-12-02,150
+Rio de Janeiro,2018-12-09,138
+Rio de Janeiro,2018-12-16,124
+Rio de Janeiro,2018-12-23,147
+Rio de Janeiro,2018-12-30,179
+Rio de Janeiro,2019-01-06,186
+Rio de Janeiro,2019-01-13,201
+Rio de Janeiro,2019-01-20,205
+Rio de Janeiro,2019-01-27,159
+Rio de Janeiro,2019-02-03,167
+Rio de Janeiro,2019-02-10,182
+Rio de Janeiro,2019-02-17,195
+Rio de Janeiro,2019-02-24,157
+Rio de Janeiro,2019-03-03,274
+Rio de Janeiro,2019-03-10,414
+Rio de Janeiro,2019-03-17,643
+Rio de Janeiro,2019-03-24,801
+Rio de Janeiro,2019-03-31,1112
+Rio de Janeiro,2019-04-07,1207
+Rio de Janeiro,2019-04-14,1280
+Rio de Janeiro,2019-04-21,1432
+Rio de Janeiro,2019-04-28,1643
+Rio de Janeiro,2019-05-05,1864
+Rio de Janeiro,2019-05-12,1624
+Rio de Janeiro,2019-05-19,1573
+Rio de Janeiro,2019-05-26,1233
+Rio de Janeiro,2019-06-02,980
+Rio de Janeiro,2019-06-09,769
+Rio de Janeiro,2019-06-16,551
+Rio de Janeiro,2019-06-23,497
+Rio de Janeiro,2019-06-30,489
+Rio de Janeiro,2019-07-07,285
+Rio de Janeiro,2019-07-14,238
+Rio de Janeiro,2019-07-21,168
+Rio de Janeiro,2019-07-28,169
+Rio de Janeiro,2019-08-04,140
+Rio de Janeiro,2019-08-11,140
+Rio de Janeiro,2019-08-18,97
+Rio de Janeiro,2019-08-25,71
+Rio de Janeiro,2019-09-01,64
+Rio de Janeiro,2019-09-08,66
+Rio de Janeiro,2019-09-15,83
+Rio de Janeiro,2019-09-22,99
+Rio de Janeiro,2019-09-29,73
+Rio de Janeiro,2019-10-06,67
+Rio de Janeiro,2019-10-13,65
+Rio de Janeiro,2019-10-20,58
+Rio de Janeiro,2019-10-27,40
+Rio de Janeiro,2019-11-03,65
+Rio de Janeiro,2019-11-10,56
+Rio de Janeiro,2019-11-17,50
+Rio de Janeiro,2019-11-24,74
+Rio de Janeiro,2019-12-01,49
+Rio de Janeiro,2019-12-08,75
+Rio de Janeiro,2019-12-15,58
+Rio de Janeiro,2019-12-22,43
+Rio de Janeiro,2019-12-29,69
+Rio de Janeiro,2020-01-05,100
+Rio de Janeiro,2020-01-12,109
+Rio de Janeiro,2020-01-19,85
+Rio de Janeiro,2020-01-26,77
+Rio de Janeiro,2020-02-02,57
+Rio de Janeiro,2020-02-09,77
+Rio de Janeiro,2020-02-16,65
+Rio de Janeiro,2020-02-23,49
+Rio de Janeiro,2020-03-01,70
+Rio de Janeiro,2020-03-08,53
+Rio de Janeiro,2020-03-15,39
+Rio de Janeiro,2020-03-22,32
+Rio de Janeiro,2020-03-29,36
+Rio de Janeiro,2020-04-05,21
+Rio de Janeiro,2020-04-12,28
+Rio de Janeiro,2020-04-19,29
+Rio de Janeiro,2020-04-26,29
+Rio de Janeiro,2020-05-03,29
+Rio de Janeiro,2020-05-10,13
+Rio de Janeiro,2020-05-17,12
+Rio de Janeiro,2020-05-24,16
+Rio de Janeiro,2020-05-31,11
+Rio de Janeiro,2020-06-07,16
+Rio de Janeiro,2020-06-14,22
+Rio de Janeiro,2020-06-21,14
+Rio de Janeiro,2020-06-28,13
+Rio de Janeiro,2020-07-05,18
+Rio de Janeiro,2020-07-12,22
+Rio de Janeiro,2020-07-19,17
+Rio de Janeiro,2020-07-26,11
+Rio de Janeiro,2020-08-02,11
+Rio de Janeiro,2020-08-09,12
+Rio de Janeiro,2020-08-16,10
+Rio de Janeiro,2020-08-23,9
+Rio de Janeiro,2020-08-30,10
+Rio de Janeiro,2020-09-06,10
+Rio de Janeiro,2020-09-13,12
+Rio de Janeiro,2020-09-20,14
+Rio de Janeiro,2020-09-27,11
+Rio de Janeiro,2020-10-04,12
+Rio de Janeiro,2020-10-11,10
+Rio de Janeiro,2020-10-18,19
+Rio de Janeiro,2020-10-25,9
+Rio de Janeiro,2020-11-01,12
+Rio de Janeiro,2020-11-08,25
+Rio de Janeiro,2020-11-15,20
+Rio de Janeiro,2020-11-22,10
+Rio de Janeiro,2020-11-29,17
+Rio de Janeiro,2020-12-06,10
+Rio de Janeiro,2020-12-13,8
+Rio de Janeiro,2020-12-20,6
+Rio de Janeiro,2020-12-27,8
+Rio de Janeiro,2021-01-03,6
+Rio de Janeiro,2021-01-10,9
+Rio de Janeiro,2021-01-17,12
+Rio de Janeiro,2021-01-24,28
+Rio de Janeiro,2021-01-31,18
+Rio de Janeiro,2021-02-07,15
+Rio de Janeiro,2021-02-14,15
+Rio de Janeiro,2021-02-21,24
+Rio de Janeiro,2021-02-28,19
+Rio de Janeiro,2021-03-07,27
+Rio de Janeiro,2021-03-14,36
+Rio de Janeiro,2021-03-21,39
+Rio de Janeiro,2021-03-28,45
+Rio de Janeiro,2021-04-04,52
+Rio de Janeiro,2021-04-11,48
+Rio de Janeiro,2021-04-18,36
+Rio de Janeiro,2021-04-25,38
+Rio de Janeiro,2021-05-02,30
+Rio de Janeiro,2021-05-09,39
+Rio de Janeiro,2021-05-16,50
+Rio de Janeiro,2021-05-23,49
+Rio de Janeiro,2021-05-30,40
+Rio de Janeiro,2021-06-06,34
+Rio de Janeiro,2021-06-13,33
+Rio de Janeiro,2021-06-20,21
+Rio de Janeiro,2021-06-27,28
+Rio de Janeiro,2021-07-04,22
+Rio de Janeiro,2021-07-11,19
+Rio de Janeiro,2021-07-18,19
+Rio de Janeiro,2021-07-25,7
+Rio de Janeiro,2021-08-01,12
+Rio de Janeiro,2021-08-08,9
+Rio de Janeiro,2021-08-15,9
+Rio de Janeiro,2021-08-22,16
+Rio de Janeiro,2021-08-29,17
+Rio de Janeiro,2021-09-05,12
+Rio de Janeiro,2021-09-12,9
+Rio de Janeiro,2021-09-19,6
+Rio de Janeiro,2021-09-26,14
+Rio de Janeiro,2021-10-03,4
+Rio de Janeiro,2021-10-10,9
+Rio de Janeiro,2021-10-17,3
+Rio de Janeiro,2021-10-24,6
+Rio de Janeiro,2021-10-31,6
+Rio de Janeiro,2021-11-07,5
+Rio de Janeiro,2021-11-14,20
+Rio de Janeiro,2021-11-21,24
+Rio de Janeiro,2021-11-28,23
+Rio de Janeiro,2021-12-05,16
+Rio de Janeiro,2021-12-12,6
+Rio de Janeiro,2021-12-19,4
+Rio de Janeiro,2021-12-26,4
+Rio de Janeiro,2022-01-02,21
+Rio de Janeiro,2022-01-09,14
+Rio de Janeiro,2022-01-16,22
+Rio de Janeiro,2022-01-23,19
+Rio de Janeiro,2022-01-30,31
+Rio de Janeiro,2022-02-06,35
+Rio de Janeiro,2022-02-13,47
+Rio de Janeiro,2022-02-20,62
+Rio de Janeiro,2022-02-27,66
+Rio de Janeiro,2022-03-06,116
+Rio de Janeiro,2022-03-13,126
+Rio de Janeiro,2022-03-20,177
+Rio de Janeiro,2022-03-27,153
+Rio de Janeiro,2022-04-03,222
+Rio de Janeiro,2022-04-10,201
+Rio de Janeiro,2022-04-17,234
+Rio de Janeiro,2022-04-24,342
+Rio de Janeiro,2022-05-01,461
+Rio de Janeiro,2022-05-08,505
+Rio de Janeiro,2022-05-15,406
+Rio de Janeiro,2022-05-22,400
+Rio de Janeiro,2022-05-29,338
+Rio de Janeiro,2022-06-05,255
+Rio de Janeiro,2022-06-12,153
+Rio de Janeiro,2022-06-19,209
+Rio de Janeiro,2022-06-26,189
+Rio de Janeiro,2022-07-03,155
+Rio de Janeiro,2022-07-10,144
+Rio de Janeiro,2022-07-17,194
+Rio de Janeiro,2022-07-24,148
+Rio de Janeiro,2022-07-31,145
+Rio de Janeiro,2022-08-07,106
+Rio de Janeiro,2022-08-14,110
+Rio de Janeiro,2022-08-21,99
+Rio de Janeiro,2022-08-28,94
+Rio de Janeiro,2022-09-04,101
+Rio de Janeiro,2022-09-11,120
+Rio de Janeiro,2022-09-18,102
+Rio de Janeiro,2022-09-25,95
+Rio de Janeiro,2022-10-02,102
+Rio de Janeiro,2022-10-09,123
+Rio de Janeiro,2022-10-16,160
+Rio de Janeiro,2022-10-23,139
+Rio de Janeiro,2022-10-30,131
+Rio de Janeiro,2022-11-06,171
+Rio de Janeiro,2022-11-13,129
+Rio de Janeiro,2022-11-20,94
+Rio de Janeiro,2022-11-27,86
+Rio de Janeiro,2022-12-04,98
+Rio de Janeiro,2022-12-11,123
+Rio de Janeiro,2022-12-18,117
+Rio de Janeiro,2022-12-25,163
+Rio de Janeiro,2023-01-01,230
+Rio de Janeiro,2023-01-08,218
+Rio de Janeiro,2023-01-15,246
+Rio de Janeiro,2023-01-22,312
+Rio de Janeiro,2023-01-29,383
+Rio de Janeiro,2023-02-05,525
+Rio de Janeiro,2023-02-12,372
+Rio de Janeiro,2023-02-19,507
+Rio de Janeiro,2023-02-26,870
+Rio de Janeiro,2023-03-05,945
+Rio de Janeiro,2023-03-12,1125
+Rio de Janeiro,2023-03-19,1382
+Rio de Janeiro,2023-03-26,1580
+Rio de Janeiro,2023-04-02,1420
+Rio de Janeiro,2023-04-09,1783
+Rio de Janeiro,2023-04-16,1502
+Rio de Janeiro,2023-04-23,1572
+Rio de Janeiro,2023-04-30,1919
+Rio de Janeiro,2023-05-07,1807
+Rio de Janeiro,2023-05-14,1731
+Rio de Janeiro,2023-05-21,1479
+Rio de Janeiro,2023-05-28,1328
+Rio de Janeiro,2023-06-04,1238
+Rio de Janeiro,2023-06-11,1348
+Rio de Janeiro,2023-06-18,1236
+Rio de Janeiro,2023-06-25,996
+Rio de Janeiro,2023-07-02,835
+Rio de Janeiro,2023-07-09,770
+Rio de Janeiro,2023-07-16,647
+Rio de Janeiro,2023-07-23,557
+Rio de Janeiro,2023-07-30,603
+Rio de Janeiro,2023-08-06,536
+Rio de Janeiro,2023-08-13,534
+Rio de Janeiro,2023-08-20,505
+Rio de Janeiro,2023-08-27,459
+Rio de Janeiro,2023-09-03,446
+Rio de Janeiro,2023-09-10,550
+Rio de Janeiro,2023-09-17,519
+Rio de Janeiro,2023-09-24,446
+Rio de Janeiro,2023-10-01,472
+Rio de Janeiro,2023-10-08,380
+Rio de Janeiro,2023-10-15,464
+Rio de Janeiro,2023-10-22,450
+Rio de Janeiro,2023-10-29,481
+Rio de Janeiro,2023-11-05,704
+Rio de Janeiro,2023-11-12,571
+Rio de Janeiro,2023-11-19,900
+Rio de Janeiro,2023-11-26,983
+Rio de Janeiro,2023-12-03,1149
+Rio de Janeiro,2023-12-10,1411
+Rio de Janeiro,2023-12-17,1098
+Rio de Janeiro,2023-12-24,1198
+Rio de Janeiro,2023-12-31,2421
+Rio de Janeiro,2024-01-07,3010
+Rio de Janeiro,2024-01-14,3800
+Rio de Janeiro,2024-01-21,4891
+Rio de Janeiro,2024-01-28,7982
+Rio de Janeiro,2024-02-04,10068
+Rio de Janeiro,2024-02-11,13539
+Rio de Janeiro,2024-02-18,16339
+Rio de Janeiro,2024-02-25,14550
+Rio de Janeiro,2024-03-03,11999
+Rio de Janeiro,2024-03-10,10154
+Rio de Janeiro,2024-03-17,7593
+Rio de Janeiro,2024-03-24,4105
+Rio de Janeiro,2024-03-31,4413
+Rio de Janeiro,2024-04-07,3433
+Rio de Janeiro,2024-04-14,2579
+Rio de Janeiro,2024-04-21,2040
+Rio de Janeiro,2024-04-28,1996
+Rio de Janeiro,2024-05-05,1869
+Rio de Janeiro,2024-05-12,1611
+Rio de Janeiro,2024-05-19,1281
+Rio de Janeiro,2024-05-26,775
+Rio de Janeiro,2024-06-02,885
+Rio de Janeiro,2024-06-09,832
+Rio de Janeiro,2024-06-16,727
+Rio de Janeiro,2024-06-23,569
+Rio de Janeiro,2024-06-30,508
+Rio de Janeiro,2024-07-07,453
+Rio de Janeiro,2024-07-14,433
+Rio de Janeiro,2024-07-21,378
+Rio de Janeiro,2024-07-28,382
+Rio de Janeiro,2024-08-04,319
+Rio de Janeiro,2024-08-11,285
+Rio de Janeiro,2024-08-18,295
+Rio de Janeiro,2024-08-25,256
+Rio de Janeiro,2024-09-01,254
+Rio de Janeiro,2024-09-08,281
+Rio de Janeiro,2024-09-15,285
+Rio de Janeiro,2024-09-22,317
+Rio de Janeiro,2024-09-29,263
+Rio de Janeiro,2024-10-06,281
+Rio de Janeiro,2024-10-13,305
+Rio de Janeiro,2024-10-20,301
+Rio de Janeiro,2024-10-27,327
+Rio de Janeiro,2024-11-03,376
+Rio de Janeiro,2024-11-10,253
+Rio de Janeiro,2024-11-17,303
+Rio de Janeiro,2024-11-24,354
+Rio de Janeiro,2024-12-01,335
+Rio de Janeiro,2024-12-08,336
+Rio de Janeiro,2024-12-15,270
+Rio de Janeiro,2024-12-22,243
+Rio de Janeiro,2024-12-29,398
+Rio de Janeiro,2025-01-05,527
+Rio de Janeiro,2025-01-12,557
+Rio de Janeiro,2025-01-19,686
+Rio de Janeiro,2025-01-26,1056
+Rio de Janeiro,2025-02-02,1097
+Rio de Janeiro,2025-02-09,1457
+Rio de Janeiro,2025-02-16,1428
+Rio de Janeiro,2025-02-23,956
+Rio de Janeiro,2025-03-02,974
+Rio de Janeiro,2025-03-09,1315
+Rio de Janeiro,2025-03-16,1254
+Rio de Janeiro,2025-03-23,1105
+Rio de Janeiro,2025-03-30,1047
+Rio de Janeiro,2025-04-06,1018
+Rio de Janeiro,2025-04-13,701
+Rio de Janeiro,2025-04-20,936
+Rio de Janeiro,2025-04-27,967
+Rio de Janeiro,2025-05-04,1198
+Rio de Janeiro,2025-05-11,1141
+Rio de Janeiro,2025-05-18,1002
+Rio de Janeiro,2025-05-25,816
+Rio de Janeiro,2025-06-01,718
+Rio de Janeiro,2025-06-08,506
+Rio de Janeiro,2025-06-15,414
+Rio de Janeiro,2025-06-22,438
+Rio de Janeiro,2025-06-29,362
+Rio de Janeiro,2025-07-06,367
+Rio de Janeiro,2025-07-13,338
+Rio de Janeiro,2025-07-20,328
+Rio de Janeiro,2025-07-27,282
+Rio de Janeiro,2025-08-03,312
+Rio de Janeiro,2025-08-10,292
+Rio de Janeiro,2025-08-17,325
+Rio de Janeiro,2025-08-24,273
+Rio de Janeiro,2025-08-31,286
+Rio de Janeiro,2025-09-07,300
+Rio de Janeiro,2025-09-14,308
+Rio de Janeiro,2025-09-21,286
+Rio de Janeiro,2025-09-28,295
+Rio de Janeiro,2025-10-05,271
+Rio de Janeiro,2025-10-12,308
+Rio de Janeiro,2025-10-19,271
+Rio de Janeiro,2025-10-26,218
+Rio de Janeiro,2025-11-02,244
+Rio de Janeiro,2025-11-09,264
+Rio de Janeiro,2025-11-16,223
+Rio de Janeiro,2025-11-23,216
+Rio de Janeiro,2025-11-30,259
+Rio de Janeiro,2025-12-07,245
+Rio de Janeiro,2025-12-14,196
+Rio de Janeiro,2025-12-21,144
+Rio de Janeiro,2025-12-28,215
+Rio de Janeiro,2026-01-04,299
+Rio de Janeiro,2026-01-11,281
+Rio de Janeiro,2026-01-18,303
+Rio de Janeiro,2026-01-25,314
+Rio de Janeiro,2026-02-01,391
+Rio de Janeiro,2026-02-08,299
+Rio de Janeiro,2026-02-15,476
+Rio de Janeiro,2026-02-22,663
+Rio de Janeiro,2026-03-01,695
+Rio de Janeiro,2026-03-08,722
+Rio de Janeiro,2026-03-15,735
+Rio de Janeiro,2026-03-22,671
+Rio de Janeiro,2026-03-29,524
+Rio de Janeiro,2026-04-05,762
+Rio de Janeiro,2026-04-12,526
+Rio de Janeiro,2026-04-19,429
+Rio de Janeiro,2026-04-26,507
+Rio de Janeiro,2026-05-03,503
+Rio de Janeiro,2026-05-10,498
+Rio de Janeiro,2026-05-17,407
+Rio de Janeiro,2026-05-24,395
+Rio de Janeiro,2026-05-31,318
+Rio de Janeiro,2026-06-07,323
+Rio de Janeiro,2026-06-14,346
+Rio de Janeiro,2026-06-21,281
+Rio de Janeiro,2026-06-28,312
+Rio de Janeiro,2026-07-05,258
+Rio de Janeiro,2026-07-12,284
+Rio de Janeiro,2026-07-19,307
+Rio de Janeiro,2026-07-26,230
+Rio de Janeiro,2026-08-02,267
+Rio de Janeiro,2026-08-09,249
+Rio de Janeiro,2026-08-16,243
+Rio de Janeiro,2026-08-23,233
+Rio de Janeiro,2026-08-30,226
+Rio de Janeiro,2026-09-06,173
+Rio de Janeiro,2026-09-13,246
+Rio de Janeiro,2026-09-20,295
+Rio de Janeiro,2026-09-27,325
+Rio de Janeiro,2026-10-04,278
+Rio de Janeiro,2026-10-11,320
+São Paulo,2010-01-03,123
+São Paulo,2010-01-10,144
+São Paulo,2010-01-17,168
+São Paulo,2010-01-24,203
+São Paulo,2010-01-31,247
+São Paulo,2010-02-07,267
+São Paulo,2010-02-14,489
+São Paulo,2010-02-21,666
+São Paulo,2010-02-28,799
+São Paulo,2010-03-07,804
+São Paulo,2010-03-14,1032
+São Paulo,2010-03-21,1378
+São Paulo,2010-03-28,1580
+São Paulo,2010-04-04,1765
+São Paulo,2010-04-11,1302
+São Paulo,2010-04-18,1257
+São Paulo,2010-04-25,1558
+São Paulo,2010-05-02,1326
+São Paulo,2010-05-09,1022
+São Paulo,2010-05-16,662
+São Paulo,2010-05-23,502
+São Paulo,2010-05-30,403
+São Paulo,2010-06-06,296
+São Paulo,2010-06-13,213
+São Paulo,2010-06-20,211
+São Paulo,2010-06-27,171
+São Paulo,2010-07-04,140
+São Paulo,2010-07-11,98
+São Paulo,2010-07-18,155
+São Paulo,2010-07-25,130
+São Paulo,2010-08-01,79
+São Paulo,2010-08-08,81
+São Paulo,2010-08-15,92
+São Paulo,2010-08-22,59
+São Paulo,2010-08-29,67
+São Paulo,2010-09-05,84
+São Paulo,2010-09-12,79
+São Paulo,2010-09-19,61
+São Paulo,2010-09-26,65
+São Paulo,2010-10-03,57
+São Paulo,2010-10-10,47
+São Paulo,2010-10-17,63
+São Paulo,2010-10-24,67
+São Paulo,2010-10-31,71
+São Paulo,2010-11-07,87
+São Paulo,2010-11-14,101
+São Paulo,2010-11-21,120
+São Paulo,2010-11-28,148
+São Paulo,2010-12-05,195
+São Paulo,2010-12-12,131
+São Paulo,2010-12-19,168
+São Paulo,2010-12-26,158
+São Paulo,2011-01-02,245
+São Paulo,2011-01-09,329
+São Paulo,2011-01-16,303
+São Paulo,2011-01-23,349
+São Paulo,2011-01-30,392
+São Paulo,2011-02-06,338
+São Paulo,2011-02-13,349
+São Paulo,2011-02-20,417
+São Paulo,2011-02-27,482
+São Paulo,2011-03-06,439
+São Paulo,2011-03-13,547
+São Paulo,2011-03-20,753
+São Paulo,2011-03-27,784
+São Paulo,2011-04-03,898
+São Paulo,2011-04-10,947
+São Paulo,2011-04-17,1003
+São Paulo,2011-04-24,1111
+São Paulo,2011-05-01,855
+São Paulo,2011-05-08,654
+São Paulo,2011-05-15,486
+São Paulo,2011-05-22,337
+São Paulo,2011-05-29,232
+São Paulo,2011-06-05,184
+São Paulo,2011-06-12,157
+São Paulo,2011-06-19,162
+São Paulo,2011-06-26,149
+São Paulo,2011-07-03,142
+São Paulo,2011-07-10,141
+São Paulo,2011-07-17,166
+São Paulo,2011-07-24,135
+São Paulo,2011-07-31,121
+São Paulo,2011-08-07,154
+São Paulo,2011-08-14,125
+São Paulo,2011-08-21,112
+São Paulo,2011-08-28,112
+São Paulo,2011-09-04,114
+São Paulo,2011-09-11,101
+São Paulo,2011-09-18,102
+São Paulo,2011-09-25,99
+São Paulo,2011-10-02,98
+São Paulo,2011-10-09,93
+São Paulo,2011-10-16,109
+São Paulo,2011-10-23,118
+São Paulo,2011-10-30,84
+São Paulo,2011-11-06,100
+São Paulo,2011-11-13,112
+São Paulo,2011-11-20,130
+São Paulo,2011-11-27,146
+São Paulo,2011-12-04,148
+São Paulo,2011-12-11,143
+São Paulo,2011-12-18,118
+São Paulo,2011-12-25,163
+São Paulo,2012-01-01,303
+São Paulo,2012-01-08,259
+São Paulo,2012-01-15,200
+São Paulo,2012-01-22,199
+São Paulo,2012-01-29,244
+São Paulo,2012-02-05,221
+São Paulo,2012-02-12,219
+São Paulo,2012-02-19,242
+São Paulo,2012-02-26,290
+São Paulo,2012-03-04,269
+São Paulo,2012-03-11,277
+São Paulo,2012-03-18,292
+São Paulo,2012-03-25,264
+São Paulo,2012-04-01,281
+São Paulo,2012-04-08,359
+São Paulo,2012-04-15,365
+São Paulo,2012-04-22,318
+São Paulo,2012-04-29,265
+São Paulo,2012-05-06,214
+São Paulo,2012-05-13,182
+São Paulo,2012-05-20,188
+São Paulo,2012-05-27,151
+São Paulo,2012-06-03,109
+São Paulo,2012-06-10,133
+São Paulo,2012-06-17,154
+São Paulo,2012-06-24,141
+São Paulo,2012-07-01,112
+São Paulo,2012-07-08,74
+São Paulo,2012-07-15,98
+São Paulo,2012-07-22,86
+São Paulo,2012-07-29,93
+São Paulo,2012-08-05,83
+São Paulo,2012-08-12,63
+São Paulo,2012-08-19,68
+São Paulo,2012-08-26,55
+São Paulo,2012-09-02,56
+São Paulo,2012-09-09,86
+São Paulo,2012-09-16,66
+São Paulo,2012-09-23,57
+São Paulo,2012-09-30,84
+São Paulo,2012-10-07,58
+São Paulo,2012-10-14,71
+São Paulo,2012-10-21,68
+São Paulo,2012-10-28,58
+São Paulo,2012-11-04,82
+São Paulo,2012-11-11,67
+São Paulo,2012-11-18,82
+São Paulo,2012-11-25,86
+São Paulo,2012-12-02,107
+São Paulo,2012-12-09,79
+São Paulo,2012-12-16,84
+São Paulo,2012-12-23,115
+São Paulo,2012-12-30,169
+São Paulo,2013-01-06,245
+São Paulo,2013-01-13,256
+São Paulo,2013-01-20,223
+São Paulo,2013-01-27,262
+São Paulo,2013-02-03,217
+São Paulo,2013-02-10,340
+São Paulo,2013-02-17,464
+São Paulo,2013-02-24,541
+São Paulo,2013-03-03,562
+São Paulo,2013-03-10,750
+São Paulo,2013-03-17,886
+São Paulo,2013-03-24,938
+São Paulo,2013-03-31,1301
+São Paulo,2013-04-07,1680
+São Paulo,2013-04-14,1536
+São Paulo,2013-04-21,1076
+São Paulo,2013-04-28,783
+São Paulo,2013-05-05,620
+São Paulo,2013-05-12,544
+São Paulo,2013-05-19,363
+São Paulo,2013-05-26,273
+São Paulo,2013-06-02,309
+São Paulo,2013-06-09,204
+São Paulo,2013-06-16,188
+São Paulo,2013-06-23,148
+São Paulo,2013-06-30,134
+São Paulo,2013-07-07,128
+São Paulo,2013-07-14,122
+São Paulo,2013-07-21,80
+São Paulo,2013-07-28,104
+São Paulo,2013-08-04,84
+São Paulo,2013-08-11,65
+São Paulo,2013-08-18,59
+São Paulo,2013-08-25,72
+São Paulo,2013-09-01,64
+São Paulo,2013-09-08,75
+São Paulo,2013-09-15,88
+São Paulo,2013-09-22,71
+São Paulo,2013-09-29,63
+São Paulo,2013-10-06,74
+São Paulo,2013-10-13,70
+São Paulo,2013-10-20,71
+São Paulo,2013-10-27,88
+São Paulo,2013-11-03,91
+São Paulo,2013-11-10,90
+São Paulo,2013-11-17,98
+São Paulo,2013-11-24,130
+São Paulo,2013-12-01,135
+São Paulo,2013-12-08,126
+São Paulo,2013-12-15,120
+São Paulo,2013-12-22,121
+São Paulo,2013-12-29,80
+São Paulo,2014-01-05,183
+São Paulo,2014-01-12,198
+São Paulo,2014-01-19,214
+São Paulo,2014-01-26,315
+São Paulo,2014-02-02,345
+São Paulo,2014-02-09,470
+São Paulo,2014-02-16,610
+São Paulo,2014-02-23,669
+São Paulo,2014-03-02,976
+São Paulo,2014-03-09,1346
+São Paulo,2014-03-16,2064
+São Paulo,2014-03-23,3148
+São Paulo,2014-03-30,4126
+São Paulo,2014-04-06,6207
+São Paulo,2014-04-13,7679
+São Paulo,2014-04-20,7049
+São Paulo,2014-04-27,6086
+São Paulo,2014-05-04,4509
+São Paulo,2014-05-11,4248
+São Paulo,2014-05-18,2594
+São Paulo,2014-05-25,1753
+São Paulo,2014-06-01,1141
+São Paulo,2014-06-08,842
+São Paulo,2014-06-15,777
+São Paulo,2014-06-22,638
+São Paulo,2014-06-29,491
+São Paulo,2014-07-06,314
+São Paulo,2014-07-13,305
+São Paulo,2014-07-20,273
+São Paulo,2014-07-27,276
+São Paulo,2014-08-03,216
+São Paulo,2014-08-10,186
+São Paulo,2014-08-17,242
+São Paulo,2014-08-24,183
+São Paulo,2014-08-31,167
+São Paulo,2014-09-07,223
+São Paulo,2014-09-14,164
+São Paulo,2014-09-21,164
+São Paulo,2014-09-28,140
+São Paulo,2014-10-05,195
+São Paulo,2014-10-12,161
+São Paulo,2014-10-19,132
+São Paulo,2014-10-26,144
+São Paulo,2014-11-02,142
+São Paulo,2014-11-09,123
+São Paulo,2014-11-16,108
+São Paulo,2014-11-23,131
+São Paulo,2014-11-30,111
+São Paulo,2014-12-07,125
+São Paulo,2014-12-14,100
+São Paulo,2014-12-21,109
+São Paulo,2014-12-28,53
+São Paulo,2015-01-04,370
+São Paulo,2015-01-11,389
+São Paulo,2015-01-18,640
+São Paulo,2015-01-25,870
+São Paulo,2015-02-01,1498
+São Paulo,2015-02-08,1937
+São Paulo,2015-02-15,3163
+São Paulo,2015-02-22,4942
+São Paulo,2015-03-01,7568
+São Paulo,2015-03-08,10207
+São Paulo,2015-03-15,12367
+São Paulo,2015-03-22,5016
+São Paulo,2015-03-29,4058
+São Paulo,2015-04-05,4824
+São Paulo,2015-04-12,4498
+São Paulo,2015-04-19,4399
+São Paulo,2015-04-26,3725
+São Paulo,2015-05-03,2777
+São Paulo,2015-05-10,1754
+São Paulo,2015-05-17,1082
+São Paulo,2015-05-24,738
+São Paulo,2015-05-31,600
+São Paulo,2015-06-07,403
+São Paulo,2015-06-14,268
+São Paulo,2015-06-21,203
+São Paulo,2015-06-28,355
+São Paulo,2015-07-05,272
+São Paulo,2015-07-12,274
+São Paulo,2015-07-19,232
+São Paulo,2015-07-26,189
+São Paulo,2015-08-02,150
+São Paulo,2015-08-09,180
+São Paulo,2015-08-16,138
+São Paulo,2015-08-23,103
+São Paulo,2015-08-30,110
+São Paulo,2015-09-06,87
+São Paulo,2015-09-13,135
+São Paulo,2015-09-20,155
+São Paulo,2015-09-27,171
+São Paulo,2015-10-04,173
+São Paulo,2015-10-11,192
+São Paulo,2015-10-18,199
+São Paulo,2015-10-25,188
+São Paulo,2015-11-01,215
+São Paulo,2015-11-08,290
+São Paulo,2015-11-15,326
+São Paulo,2015-11-22,414
+São Paulo,2015-11-29,528
+São Paulo,2015-12-06,622
+São Paulo,2015-12-13,553
+São Paulo,2015-12-20,532
+São Paulo,2015-12-27,468
+São Paulo,2016-01-03,252
+São Paulo,2016-01-10,209
+São Paulo,2016-01-17,194
+São Paulo,2016-01-24,195
+São Paulo,2016-01-31,247
+São Paulo,2016-02-07,204
+São Paulo,2016-02-14,307
+São Paulo,2016-02-21,287
+São Paulo,2016-02-28,425
+São Paulo,2016-03-06,460
+São Paulo,2016-03-13,342
+São Paulo,2016-03-20,324
+São Paulo,2016-03-27,259
+São Paulo,2016-04-03,262
+São Paulo,2016-04-10,203
+São Paulo,2016-04-17,220
+São Paulo,2016-04-24,203
+São Paulo,2016-05-01,184
+São Paulo,2016-05-08,104
+São Paulo,2016-05-15,116
+São Paulo,2016-05-22,120
+São Paulo,2016-05-29,110
+São Paulo,2016-06-05,107
+São Paulo,2016-06-12,95
+São Paulo,2016-06-19,44
+São Paulo,2016-06-26,89
+São Paulo,2016-07-03,216
+São Paulo,2016-07-10,195
+São Paulo,2016-07-17,118
+São Paulo,2016-07-24,153
+São Paulo,2016-07-31,171
+São Paulo,2016-08-07,169
+São Paulo,2016-08-14,172
+São Paulo,2016-08-21,157
+São Paulo,2016-08-28,158
+São Paulo,2016-09-04,188
+São Paulo,2016-09-11,192
+São Paulo,2016-09-18,186
+São Paulo,2016-09-25,158
+São Paulo,2016-10-02,142
+São Paulo,2016-10-09,223
+São Paulo,2016-10-16,262
+São Paulo,2016-10-23,260
+São Paulo,2016-10-30,302
+São Paulo,2016-11-06,326
+São Paulo,2016-11-13,307
+São Paulo,2016-11-20,323
+São Paulo,2016-11-27,378
+São Paulo,2016-12-04,340
+São Paulo,2016-12-11,289
+São Paulo,2016-12-18,332
+São Paulo,2016-12-25,659
+São Paulo,2017-01-01,161
+São Paulo,2017-01-08,93
+São Paulo,2017-01-15,83
+São Paulo,2017-01-22,88
+São Paulo,2017-01-29,73
+São Paulo,2017-02-05,60
+São Paulo,2017-02-12,63
+São Paulo,2017-02-19,65
+São Paulo,2017-02-26,76
+São Paulo,2017-03-05,63
+São Paulo,2017-03-12,77
+São Paulo,2017-03-19,62
+São Paulo,2017-03-26,86
+São Paulo,2017-04-02,372
+São Paulo,2017-04-09,360
+São Paulo,2017-04-16,369
+São Paulo,2017-04-23,236
+São Paulo,2017-04-30,219
+São Paulo,2017-05-07,267
+São Paulo,2017-05-14,184
+São Paulo,2017-05-21,193
+São Paulo,2017-05-28,201
+São Paulo,2017-06-04,192
+São Paulo,2017-06-11,126
+São Paulo,2017-06-18,155
+São Paulo,2017-06-25,121
+São Paulo,2017-07-02,128
+São Paulo,2017-07-09,124
+São Paulo,2017-07-16,106
+São Paulo,2017-07-23,115
+São Paulo,2017-07-30,109
+São Paulo,2017-08-06,122
+São Paulo,2017-08-13,119
+São Paulo,2017-08-20,138
+São Paulo,2017-08-27,151
+São Paulo,2017-09-03,164
+São Paulo,2017-09-10,182
+São Paulo,2017-09-17,188
+São Paulo,2017-09-24,215
+São Paulo,2017-10-01,224
+São Paulo,2017-10-08,239
+São Paulo,2017-10-15,274
+São Paulo,2017-10-22,219
+São Paulo,2017-10-29,236
+São Paulo,2017-11-05,277
+São Paulo,2017-11-12,248
+São Paulo,2017-11-19,264
+São Paulo,2017-11-26,281
+São Paulo,2017-12-03,271
+São Paulo,2017-12-10,256
+São Paulo,2017-12-17,251
+São Paulo,2017-12-24,256
+São Paulo,2017-12-31,401
+São Paulo,2018-01-07,557
+São Paulo,2018-01-14,696
+São Paulo,2018-01-21,549
+São Paulo,2018-01-28,540
+São Paulo,2018-02-04,465
+São Paulo,2018-02-11,456
+São Paulo,2018-02-18,446
+São Paulo,2018-02-25,397
+São Paulo,2018-03-04,351
+São Paulo,2018-03-11,298
+São Paulo,2018-03-18,266
+São Paulo,2018-03-25,252
+São Paulo,2018-04-01,294
+São Paulo,2018-04-08,257
+São Paulo,2018-04-15,193
+São Paulo,2018-04-22,188
+São Paulo,2018-04-29,234
+São Paulo,2018-05-06,197
+São Paulo,2018-05-13,192
+São Paulo,2018-05-20,114
+São Paulo,2018-05-27,122
+São Paulo,2018-06-03,121
+São Paulo,2018-06-10,132
+São Paulo,2018-06-17,90
+São Paulo,2018-06-24,135
+São Paulo,2018-07-01,98
+São Paulo,2018-07-08,85
+São Paulo,2018-07-15,93
+São Paulo,2018-07-22,81
+São Paulo,2018-07-29,75
+São Paulo,2018-08-05,77
+São Paulo,2018-08-12,76
+São Paulo,2018-08-19,79
+São Paulo,2018-08-26,64
+São Paulo,2018-09-02,62
+São Paulo,2018-09-09,88
+São Paulo,2018-09-16,121
+São Paulo,2018-09-23,113
+São Paulo,2018-09-30,103
+São Paulo,2018-10-07,104
+São Paulo,2018-10-14,122
+São Paulo,2018-10-21,90
+São Paulo,2018-10-28,101
+São Paulo,2018-11-04,119
+São Paulo,2018-11-11,123
+São Paulo,2018-11-18,137
+São Paulo,2018-11-25,187
+São Paulo,2018-12-02,189
+São Paulo,2018-12-09,220
+São Paulo,2018-12-16,188
+São Paulo,2018-12-23,182
+São Paulo,2018-12-30,346
+São Paulo,2019-01-06,373
+São Paulo,2019-01-13,405
+São Paulo,2019-01-20,433
+São Paulo,2019-01-27,553
+São Paulo,2019-02-03,595
+São Paulo,2019-02-10,663
+São Paulo,2019-02-17,838
+São Paulo,2019-02-24,899
+São Paulo,2019-03-03,1147
+São Paulo,2019-03-10,1447
+São Paulo,2019-03-17,1606
+São Paulo,2019-03-24,1831
+São Paulo,2019-03-31,2210
+São Paulo,2019-04-07,2662
+São Paulo,2019-04-14,2972
+São Paulo,2019-04-21,3812
+São Paulo,2019-04-28,3887
+São Paulo,2019-05-05,3979
+São Paulo,2019-05-12,3628
+São Paulo,2019-05-19,3492
+São Paulo,2019-05-26,2669
+São Paulo,2019-06-02,1810
+São Paulo,2019-06-09,1457
+São Paulo,2019-06-16,1231
+São Paulo,2019-06-23,1124
+São Paulo,2019-06-30,641
+São Paulo,2019-07-07,519
+São Paulo,2019-07-14,440
+São Paulo,2019-07-21,445
+São Paulo,2019-07-28,366
+São Paulo,2019-08-04,397
+São Paulo,2019-08-11,253
+São Paulo,2019-08-18,235
+São Paulo,2019-08-25,258
+São Paulo,2019-09-01,233
+São Paulo,2019-09-08,302
+São Paulo,2019-09-15,285
+São Paulo,2019-09-22,231
+São Paulo,2019-09-29,272
+São Paulo,2019-10-06,291
+São Paulo,2019-10-13,254
+São Paulo,2019-10-20,231
+São Paulo,2019-10-27,268
+São Paulo,2019-11-03,280
+São Paulo,2019-11-10,217
+São Paulo,2019-11-17,245
+São Paulo,2019-11-24,227
+São Paulo,2019-12-01,266
+São Paulo,2019-12-08,306
+São Paulo,2019-12-15,296
+São Paulo,2019-12-22,211
+São Paulo,2019-12-29,311
+São Paulo,2020-01-05,578
+São Paulo,2020-01-12,566
+São Paulo,2020-01-19,582
+São Paulo,2020-01-26,659
+São Paulo,2020-02-02,695
+São Paulo,2020-02-09,886
+São Paulo,2020-02-16,856
+São Paulo,2020-02-23,712
+São Paulo,2020-03-01,727
+São Paulo,2020-03-08,857
+São Paulo,2020-03-15,511
+São Paulo,2020-03-22,419
+São Paulo,2020-03-29,419
+São Paulo,2020-04-05,418
+São Paulo,2020-04-12,510
+São Paulo,2020-04-19,585
+São Paulo,2020-04-26,516
+São Paulo,2020-05-03,408
+São Paulo,2020-05-10,404
+São Paulo,2020-05-17,283
+São Paulo,2020-05-24,229
+São Paulo,2020-05-31,247
+São Paulo,2020-06-07,237
+São Paulo,2020-06-14,197
+São Paulo,2020-06-21,175
+São Paulo,2020-06-28,187
+São Paulo,2020-07-05,158
+São Paulo,2020-07-12,138
+São Paulo,2020-07-19,128
+São Paulo,2020-07-26,123
+São Paulo,2020-08-02,86
+São Paulo,2020-08-09,117
+São Paulo,2020-08-16,70
+São Paulo,2020-08-23,95
+São Paulo,2020-08-30,105
+São Paulo,2020-09-06,117
+São Paulo,2020-09-13,103
+São Paulo,2020-09-20,129
+São Paulo,2020-09-27,132
+São Paulo,2020-10-04,84
+São Paulo,2020-10-11,81
+São Paulo,2020-10-18,96
+São Paulo,2020-10-25,70
+São Paulo,2020-11-01,86
+São Paulo,2020-11-08,115
+São Paulo,2020-11-15,116
+São Paulo,2020-11-22,131
+São Paulo,2020-11-29,144
+São Paulo,2020-12-06,159
+São Paulo,2020-12-13,105
+São Paulo,2020-12-20,115
+São Paulo,2020-12-27,105
+São Paulo,2021-01-03,231
+São Paulo,2021-01-10,205
+São Paulo,2021-01-17,210
+São Paulo,2021-01-24,217
+São Paulo,2021-01-31,314
+São Paulo,2021-02-07,344
+São Paulo,2021-02-14,451
+São Paulo,2021-02-21,426
+São Paulo,2021-02-28,544
+São Paulo,2021-03-07,581
+São Paulo,2021-03-14,713
+São Paulo,2021-03-21,808
+São Paulo,2021-03-28,1153
+São Paulo,2021-04-04,1679
+São Paulo,2021-04-11,1752
+São Paulo,2021-04-18,1701
+São Paulo,2021-04-25,1561
+São Paulo,2021-05-02,1472
+São Paulo,2021-05-09,1226
+São Paulo,2021-05-16,1017
+São Paulo,2021-05-23,853
+São Paulo,2021-05-30,781
+São Paulo,2021-06-06,583
+São Paulo,2021-06-13,513
+São Paulo,2021-06-20,409
+São Paulo,2021-06-27,314
+São Paulo,2021-07-04,289
+São Paulo,2021-07-11,270
+São Paulo,2021-07-18,225
+São Paulo,2021-07-25,188
+São Paulo,2021-08-01,172
+São Paulo,2021-08-08,219
+São Paulo,2021-08-15,242
+São Paulo,2021-08-22,213
+São Paulo,2021-08-29,159
+São Paulo,2021-09-05,166
+São Paulo,2021-09-12,178
+São Paulo,2021-09-19,188
+São Paulo,2021-09-26,179
+São Paulo,2021-10-03,157
+São Paulo,2021-10-10,152
+São Paulo,2021-10-17,156
+São Paulo,2021-10-24,124
+São Paulo,2021-10-31,167
+São Paulo,2021-11-07,144
+São Paulo,2021-11-14,186
+São Paulo,2021-11-21,239
+São Paulo,2021-11-28,291
+São Paulo,2021-12-05,365
+São Paulo,2021-12-12,313
+São Paulo,2021-12-19,137
+São Paulo,2021-12-26,38
+São Paulo,2022-01-02,327
+São Paulo,2022-01-09,253
+São Paulo,2022-01-16,366
+São Paulo,2022-01-23,325
+São Paulo,2022-01-30,289
+São Paulo,2022-02-06,310
+São Paulo,2022-02-13,322
+São Paulo,2022-02-20,342
+São Paulo,2022-02-27,504
+São Paulo,2022-03-06,627
+São Paulo,2022-03-13,738
+São Paulo,2022-03-20,946
+São Paulo,2022-03-27,1257
+São Paulo,2022-04-03,1608
+São Paulo,2022-04-10,1935
+São Paulo,2022-04-17,2587
+São Paulo,2022-04-24,3177
+São Paulo,2022-05-01,3538
+São Paulo,2022-05-08,3522
+São Paulo,2022-05-15,2433
+São Paulo,2022-05-22,2336
+São Paulo,2022-05-29,1881
+São Paulo,2022-06-05,1398
+São Paulo,2022-06-12,1070
+São Paulo,2022-06-19,1026
+São Paulo,2022-06-26,834
+São Paulo,2022-07-03,715
+São Paulo,2022-07-10,639
+São Paulo,2022-07-17,566
+São Paulo,2022-07-24,473
+São Paulo,2022-07-31,453
+São Paulo,2022-08-07,343
+São Paulo,2022-08-14,326
+São Paulo,2022-08-21,317
+São Paulo,2022-08-28,257
+São Paulo,2022-09-04,307
+São Paulo,2022-09-11,259
+São Paulo,2022-09-18,332
+São Paulo,2022-09-25,308
+São Paulo,2022-10-02,401
+São Paulo,2022-10-09,482
+São Paulo,2022-10-16,473
+São Paulo,2022-10-23,449
+São Paulo,2022-10-30,364
+São Paulo,2022-11-06,317
+São Paulo,2022-11-13,353
+São Paulo,2022-11-20,284
+São Paulo,2022-11-27,321
+São Paulo,2022-12-04,278
+São Paulo,2022-12-11,101
+São Paulo,2022-12-18,38
+São Paulo,2022-12-25,180
+São Paulo,2023-01-01,640
+São Paulo,2023-01-08,720
+São Paulo,2023-01-15,927
+São Paulo,2023-01-22,1008
+São Paulo,2023-01-29,1157
+São Paulo,2023-02-05,1291
+São Paulo,2023-02-12,1294
+São Paulo,2023-02-19,1335
+São Paulo,2023-02-26,1703
+São Paulo,2023-03-05,1936
+São Paulo,2023-03-12,2293
+São Paulo,2023-03-19,2724
+São Paulo,2023-03-26,2757
+São Paulo,2023-04-02,2544
+São Paulo,2023-04-09,3018
+São Paulo,2023-04-16,2574
+São Paulo,2023-04-23,2570
+São Paulo,2023-04-30,3146
+São Paulo,2023-05-07,2855
+São Paulo,2023-05-14,2689
+São Paulo,2023-05-21,2183
+São Paulo,2023-05-28,1628
+São Paulo,2023-06-04,1254
+São Paulo,2023-06-11,1148
+São Paulo,2023-06-18,1053
+São Paulo,2023-06-25,892
+São Paulo,2023-07-02,727
+São Paulo,2023-07-09,628
+São Paulo,2023-07-16,528
+São Paulo,2023-07-23,533
+São Paulo,2023-07-30,587
+São Paulo,2023-08-06,605
+São Paulo,2023-08-13,593
+São Paulo,2023-08-20,591
+São Paulo,2023-08-27,597
+São Paulo,2023-09-03,571
+São Paulo,2023-09-10,650
+São Paulo,2023-09-17,784
+São Paulo,2023-09-24,703
+São Paulo,2023-10-01,850
+São Paulo,2023-10-08,691
+São Paulo,2023-10-15,707
+São Paulo,2023-10-22,754
+São Paulo,2023-10-29,633
+São Paulo,2023-11-05,747
+São Paulo,2023-11-12,700
+São Paulo,2023-11-19,790
+São Paulo,2023-11-26,920
+São Paulo,2023-12-03,931
+São Paulo,2023-12-10,938
+São Paulo,2023-12-17,815
+São Paulo,2023-12-24,942
+São Paulo,2023-12-31,2456
+São Paulo,2024-01-07,3107
+São Paulo,2024-01-14,4675
+São Paulo,2024-01-21,7176
+São Paulo,2024-01-28,14792
+São Paulo,2024-02-04,21282
+São Paulo,2024-02-11,27328
+São Paulo,2024-02-18,34453
+São Paulo,2024-02-25,41390
+São Paulo,2024-03-03,48834
+São Paulo,2024-03-10,58773
+São Paulo,2024-03-17,75293
+São Paulo,2024-03-24,69904
+São Paulo,2024-03-31,78598
+São Paulo,2024-04-07,82344
+São Paulo,2024-04-14,82490
+São Paulo,2024-04-21,76880
+São Paulo,2024-04-28,78759
+São Paulo,2024-05-05,85389
+São Paulo,2024-05-12,79706
+São Paulo,2024-05-19,60783
+São Paulo,2024-05-26,39370
+São Paulo,2024-06-02,29522
+São Paulo,2024-06-09,28145
+São Paulo,2024-06-16,24371
+São Paulo,2024-06-23,16687
+São Paulo,2024-06-30,10924
+São Paulo,2024-07-07,7568
+São Paulo,2024-07-14,6447
+São Paulo,2024-07-21,5795
+São Paulo,2024-07-28,4478
+São Paulo,2024-08-04,4075
+São Paulo,2024-08-11,3318
+São Paulo,2024-08-18,3449
+São Paulo,2024-08-25,2993
+São Paulo,2024-09-01,3492
+São Paulo,2024-09-08,3480
+São Paulo,2024-09-15,3116
+São Paulo,2024-09-22,3191
+São Paulo,2024-09-29,2664
+São Paulo,2024-10-06,2371
+São Paulo,2024-10-13,2429
+São Paulo,2024-10-20,2282
+São Paulo,2024-10-27,2213
+São Paulo,2024-11-03,2164
+São Paulo,2024-11-10,2027
+São Paulo,2024-11-17,2236
+São Paulo,2024-11-24,2059
+São Paulo,2024-12-01,2200
+São Paulo,2024-12-08,2269
+São Paulo,2024-12-15,2007
+São Paulo,2024-12-22,1850
+São Paulo,2024-12-29,2982
+São Paulo,2025-01-05,3781
+São Paulo,2025-01-12,4291
+São Paulo,2025-01-19,5603
+São Paulo,2025-01-26,6639
+São Paulo,2025-02-02,8294
+São Paulo,2025-02-09,11406
+São Paulo,2025-02-16,13383
+São Paulo,2025-02-23,13568
+São Paulo,2025-03-02,13809
+São Paulo,2025-03-09,15489
+São Paulo,2025-03-16,17028
+São Paulo,2025-03-23,17809
+São Paulo,2025-03-30,18115
+São Paulo,2025-04-06,17332
+São Paulo,2025-04-13,16229
+São Paulo,2025-04-20,18471
+São Paulo,2025-04-27,15755
+São Paulo,2025-05-04,14598
+São Paulo,2025-05-11,12689
+São Paulo,2025-05-18,11048
+São Paulo,2025-05-25,8038
+São Paulo,2025-06-01,6599
+São Paulo,2025-06-08,4294
+São Paulo,2025-06-15,3692
+São Paulo,2025-06-22,3093
+São Paulo,2025-06-29,2459
+São Paulo,2025-07-06,2324
+São Paulo,2025-07-13,2176
+São Paulo,2025-07-20,2201
+São Paulo,2025-07-27,2022
+São Paulo,2025-08-03,2078
+São Paulo,2025-08-10,2224
+São Paulo,2025-08-17,2522
+São Paulo,2025-08-24,2334
+São Paulo,2025-08-31,2732
+São Paulo,2025-09-07,2848
+São Paulo,2025-09-14,2831
+São Paulo,2025-09-21,2551
+São Paulo,2025-09-28,3238
+São Paulo,2025-10-05,2927
+São Paulo,2025-10-12,3072
+São Paulo,2025-10-19,2889
+São Paulo,2025-10-26,2989
+São Paulo,2025-11-02,3075
+São Paulo,2025-11-09,3162
+São Paulo,2025-11-16,2625
+São Paulo,2025-11-23,2887
+São Paulo,2025-11-30,2938
+São Paulo,2025-12-07,2744
+São Paulo,2025-12-14,2414
+São Paulo,2025-12-21,1877
+São Paulo,2025-12-28,2306
+São Paulo,2026-01-04,2964
+São Paulo,2026-01-11,2913
+São Paulo,2026-01-18,2807
+São Paulo,2026-01-25,3163
+São Paulo,2026-02-01,3955
+São Paulo,2026-02-08,4519
+São Paulo,2026-02-15,4627
+São Paulo,2026-02-22,4390
+São Paulo,2026-03-01,4730
+São Paulo,2026-03-08,4350
+São Paulo,2026-03-15,4991
+São Paulo,2026-03-22,4937
+São Paulo,2026-03-29,4518
+São Paulo,2026-04-05,4749
+São Paulo,2026-04-12,4299
+São Paulo,2026-04-19,3935
+São Paulo,2026-04-26,3419
+São Paulo,2026-05-03,3369
+São Paulo,2026-05-10,2738
+São Paulo,2026-05-17,2510
+São Paulo,2026-05-24,2579
+São Paulo,2026-05-31,1950
+São Paulo,2026-06-07,1886
+São Paulo,2026-06-14,1616
+São Paulo,2026-06-21,1340
+São Paulo,2026-06-28,1423
+São Paulo,2026-07-05,1039
+São Paulo,2026-07-12,1087
+São Paulo,2026-07-19,1119
+São Paulo,2026-07-26,1144
+São Paulo,2026-08-02,1199
+São Paulo,2026-08-09,1092
+São Paulo,2026-08-16,1274
+São Paulo,2026-08-23,1087
+São Paulo,2026-08-30,1039
+São Paulo,2026-09-06,965
+São Paulo,2026-09-13,1013
+São Paulo,2026-09-20,1195
+São Paulo,2026-09-27,1315
+São Paulo,2026-10-04,1270
+São Paulo,2026-10-11,1404
+Belo Horizonte,2010-01-03,339
+Belo Horizonte,2010-01-10,490
+Belo Horizonte,2010-01-17,587
+Belo Horizonte,2010-01-24,903
+Belo Horizonte,2010-01-31,1140
+Belo Horizonte,2010-02-07,1233
+Belo Horizonte,2010-02-14,1659
+Belo Horizonte,2010-02-21,2697
+Belo Horizonte,2010-02-28,2998
+Belo Horizonte,2010-03-07,3373
+Belo Horizonte,2010-03-14,4333
+Belo Horizonte,2010-03-21,4550
+Belo Horizonte,2010-03-28,4631
+Belo Horizonte,2010-04-04,5737
+Belo Horizonte,2010-04-11,4934
+Belo Horizonte,2010-04-18,4548
+Belo Horizonte,2010-04-25,5465
+Belo Horizonte,2010-05-02,5334
+Belo Horizonte,2010-05-09,3884
+Belo Horizonte,2010-05-16,2845
+Belo Horizonte,2010-05-23,2120
+Belo Horizonte,2010-05-30,1308
+Belo Horizonte,2010-06-06,847
+Belo Horizonte,2010-06-13,550
+Belo Horizonte,2010-06-20,426
+Belo Horizonte,2010-06-27,305
+Belo Horizonte,2010-07-04,253
+Belo Horizonte,2010-07-11,244
+Belo Horizonte,2010-07-18,190
+Belo Horizonte,2010-07-25,160
+Belo Horizonte,2010-08-01,141
+Belo Horizonte,2010-08-08,115
+Belo Horizonte,2010-08-15,108
+Belo Horizonte,2010-08-22,149
+Belo Horizonte,2010-08-29,134
+Belo Horizonte,2010-09-05,128
+Belo Horizonte,2010-09-12,157
+Belo Horizonte,2010-09-19,125
+Belo Horizonte,2010-09-26,108
+Belo Horizonte,2010-10-03,83
+Belo Horizonte,2010-10-10,92
+Belo Horizonte,2010-10-17,112
+Belo Horizonte,2010-10-24,92
+Belo Horizonte,2010-10-31,99
+Belo Horizonte,2010-11-07,90
+Belo Horizonte,2010-11-14,117
+Belo Horizonte,2010-11-21,153
+Belo Horizonte,2010-11-28,185
+Belo Horizonte,2010-12-05,193
+Belo Horizonte,2010-12-12,221
+Belo Horizonte,2010-12-19,164
+Belo Horizonte,2010-12-26,200
+Belo Horizonte,2011-01-02,242
+Belo Horizonte,2011-01-09,222
+Belo Horizonte,2011-01-16,327
+Belo Horizonte,2011-01-23,289
+Belo Horizonte,2011-01-30,292
+Belo Horizonte,2011-02-06,275
+Belo Horizonte,2011-02-13,286
+Belo Horizonte,2011-02-20,243
+Belo Horizonte,2011-02-27,206
+Belo Horizonte,2011-03-06,220
+Belo Horizonte,2011-03-13,352
+Belo Horizonte,2011-03-20,476
+Belo Horizonte,2011-03-27,392
+Belo Horizonte,2011-04-03,374
+Belo Horizonte,2011-04-10,397
+Belo Horizonte,2011-04-17,274
+Belo Horizonte,2011-04-24,342
+Belo Horizonte,2011-05-01,276
+Belo Horizonte,2011-05-08,247
+Belo Horizonte,2011-05-15,194
+Belo Horizonte,2011-05-22,165
+Belo Horizonte,2011-05-29,149
+Belo Horizonte,2011-06-05,95
+Belo Horizonte,2011-06-12,80
+Belo Horizonte,2011-06-19,65
+Belo Horizonte,2011-06-26,72
+Belo Horizonte,2011-07-03,78
+Belo Horizonte,2011-07-10,71
+Belo Horizonte,2011-07-17,56
+Belo Horizonte,2011-07-24,68
+Belo Horizonte,2011-07-31,70
+Belo Horizonte,2011-08-07,71
+Belo Horizonte,2011-08-14,66
+Belo Horizonte,2011-08-21,67
+Belo Horizonte,2011-08-28,50
+Belo Horizonte,2011-09-04,69
+Belo Horizonte,2011-09-11,80
+Belo Horizonte,2011-09-18,63
+Belo Horizonte,2011-09-25,103
+Belo Horizonte,2011-10-02,81
+Belo Horizonte,2011-10-09,90
+Belo Horizonte,2011-10-16,111
+Belo Horizonte,2011-10-23,75
+Belo Horizonte,2011-10-30,120
+Belo Horizonte,2011-11-06,107
+Belo Horizonte,2011-11-13,107
+Belo Horizonte,2011-11-20,119
+Belo Horizonte,2011-11-27,151
+Belo Horizonte,2011-12-04,115
+Belo Horizonte,2011-12-11,125
+Belo Horizonte,2011-12-18,157
+Belo Horizonte,2011-12-25,179
+Belo Horizonte,2012-01-01,272
+Belo Horizonte,2012-01-08,251
+Belo Horizonte,2012-01-15,295
+Belo Horizonte,2012-01-22,240
+Belo Horizonte,2012-01-29,216
+Belo Horizonte,2012-02-05,212
+Belo Horizonte,2012-02-12,150
+Belo Horizonte,2012-02-19,174
+Belo Horizonte,2012-02-26,209
+Belo Horizonte,2012-03-04,162
+Belo Horizonte,2012-03-11,147
+Belo Horizonte,2012-03-18,146
+Belo Horizonte,2012-03-25,150
+Belo Horizonte,2012-04-01,124
+Belo Horizonte,2012-04-08,161
+Belo Horizonte,2012-04-15,138
+Belo Horizonte,2012-04-22,141
+Belo Horizonte,2012-04-29,106
+Belo Horizonte,2012-05-06,104
+Belo Horizonte,2012-05-13,91
+Belo Horizonte,2012-05-20,70
+Belo Horizonte,2012-05-27,86
+Belo Horizonte,2012-06-03,90
+Belo Horizonte,2012-06-10,97
+Belo Horizonte,2012-06-17,81
+Belo Horizonte,2012-06-24,88
+Belo Horizonte,2012-07-01,70
+Belo Horizonte,2012-07-08,82
+Belo Horizonte,2012-07-15,74
+Belo Horizonte,2012-07-22,62
+Belo Horizonte,2012-07-29,47
+Belo Horizonte,2012-08-05,30
+Belo Horizonte,2012-08-12,26
+Belo Horizonte,2012-08-19,42
+Belo Horizonte,2012-08-26,50
+Belo Horizonte,2012-09-02,46
+Belo Horizonte,2012-09-09,67
+Belo Horizonte,2012-09-16,74
+Belo Horizonte,2012-09-23,62
+Belo Horizonte,2012-09-30,61
+Belo Horizonte,2012-10-07,45
+Belo Horizonte,2012-10-14,56
+Belo Horizonte,2012-10-21,66
+Belo Horizonte,2012-10-28,45
+Belo Horizonte,2012-11-04,46
+Belo Horizonte,2012-11-11,45
+Belo Horizonte,2012-11-18,76
+Belo Horizonte,2012-11-25,75
+Belo Horizonte,2012-12-02,62
+Belo Horizonte,2012-12-09,56
+Belo Horizonte,2012-12-16,67
+Belo Horizonte,2012-12-23,108
+Belo Horizonte,2012-12-30,275
+Belo Horizonte,2013-01-06,304
+Belo Horizonte,2013-01-13,399
+Belo Horizonte,2013-01-20,558
+Belo Horizonte,2013-01-27,789
+Belo Horizonte,2013-02-03,1153
+Belo Horizonte,2013-02-10,1739
+Belo Horizonte,2013-02-17,3537
+Belo Horizonte,2013-02-24,6156
+Belo Horizonte,2013-03-03,7412
+Belo Horizonte,2013-03-10,11247
+Belo Horizonte,2013-03-17,14866
+Belo Horizonte,2013-03-24,13837
+Belo Horizonte,2013-03-31,15871
+Belo Horizonte,2013-04-07,15887
+Belo Horizonte,2013-04-14,13665
+Belo Horizonte,2013-04-21,9406
+Belo Horizonte,2013-04-28,4581
+Belo Horizonte,2013-05-05,3186
+Belo Horizonte,2013-05-12,3304
+Belo Horizonte,2013-05-19,2448
+Belo Horizonte,2013-05-26,1421
+Belo Horizonte,2013-06-02,1131
+Belo Horizonte,2013-06-09,887
+Belo Horizonte,2013-06-16,477
+Belo Horizonte,2013-06-23,273
+Belo Horizonte,2013-06-30,191
+Belo Horizonte,2013-07-07,127
+Belo Horizonte,2013-07-14,100
+Belo Horizonte,2013-07-21,81
+Belo Horizonte,2013-07-28,86
+Belo Horizonte,2013-08-04,72
+Belo Horizonte,2013-08-11,56
+Belo Horizonte,2013-08-18,88
+Belo Horizonte,2013-08-25,134
+Belo Horizonte,2013-09-01,109
+Belo Horizonte,2013-09-08,185
+Belo Horizonte,2013-09-15,91
+Belo Horizonte,2013-09-22,106
+Belo Horizonte,2013-09-29,72
+Belo Horizonte,2013-10-06,81
+Belo Horizonte,2013-10-13,102
+Belo Horizonte,2013-10-20,110
+Belo Horizonte,2013-10-27,95
+Belo Horizonte,2013-11-03,110
+Belo Horizonte,2013-11-10,96
+Belo Horizonte,2013-11-17,137
+Belo Horizonte,2013-11-24,125
+Belo Horizonte,2013-12-01,159
+Belo Horizonte,2013-12-08,155
+Belo Horizonte,2013-12-15,149
+Belo Horizonte,2013-12-22,151
+Belo Horizonte,2013-12-29,199
+Belo Horizonte,2014-01-05,379
+Belo Horizonte,2014-01-12,353
+Belo Horizonte,2014-01-19,304
+Belo Horizonte,2014-01-26,379
+Belo Horizonte,2014-02-02,448
+Belo Horizonte,2014-02-09,539
+Belo Horizonte,2014-02-16,503
+Belo Horizonte,2014-02-23,430
+Belo Horizonte,2014-03-02,379
+Belo Horizonte,2014-03-09,614
+Belo Horizonte,2014-03-16,673
+Belo Horizonte,2014-03-23,577
+Belo Horizonte,2014-03-30,575
+Belo Horizonte,2014-04-06,631
+Belo Horizonte,2014-04-13,495
+Belo Horizonte,2014-04-20,549
+Belo Horizonte,2014-04-27,431
+Belo Horizonte,2014-05-04,370
+Belo Horizonte,2014-05-11,323
+Belo Horizonte,2014-05-18,343
+Belo Horizonte,2014-05-25,279
+Belo Horizonte,2014-06-01,276
+Belo Horizonte,2014-06-08,226
+Belo Horizonte,2014-06-15,173
+Belo Horizonte,2014-06-22,186
+Belo Horizonte,2014-06-29,132
+Belo Horizonte,2014-07-06,113
+Belo Horizonte,2014-07-13,99
+Belo Horizonte,2014-07-20,80
+Belo Horizonte,2014-07-27,83
+Belo Horizonte,2014-08-03,64
+Belo Horizonte,2014-08-10,71
+Belo Horizonte,2014-08-17,71
+Belo Horizonte,2014-08-24,97
+Belo Horizonte,2014-08-31,73
+Belo Horizonte,2014-09-07,83
+Belo Horizonte,2014-09-14,79
+Belo Horizonte,2014-09-21,113
+Belo Horizonte,2014-09-28,142
+Belo Horizonte,2014-10-05,129
+Belo Horizonte,2014-10-12,115
+Belo Horizonte,2014-10-19,116
+Belo Horizonte,2014-10-26,116
+Belo Horizonte,2014-11-02,150
+Belo Horizonte,2014-11-09,128
+Belo Horizonte,2014-11-16,167
+Belo Horizonte,2014-11-23,110
+Belo Horizonte,2014-11-30,124
+Belo Horizonte,2014-12-07,129
+Belo Horizonte,2014-12-14,97
+Belo Horizonte,2014-12-21,81
+Belo Horizonte,2014-12-28,43
+Belo Horizonte,2015-01-04,120
+Belo Horizonte,2015-01-11,150
+Belo Horizonte,2015-01-18,157
+Belo Horizonte,2015-01-25,165
+Belo Horizonte,2015-02-01,150
+Belo Horizonte,2015-02-08,178
+Belo Horizonte,2015-02-15,223
+Belo Horizonte,2015-02-22,250
+Belo Horizonte,2015-03-01,419
+Belo Horizonte,2015-03-08,615
+Belo Horizonte,2015-03-15,802
+Belo Horizonte,2015-03-22,979
+Belo Horizonte,2015-03-29,1105
+Belo Horizonte,2015-04-05,1812
+Belo Horizonte,2015-04-12,1972
+Belo Horizonte,2015-04-19,2138
+Belo Horizonte,2015-04-26,2996
+Belo Horizonte,2015-05-03,3102
+Belo Horizonte,2015-05-10,2709
+Belo Horizonte,2015-05-17,2085
+Belo Horizonte,2015-05-24,1536
+Belo Horizonte,2015-05-31,1214
+Belo Horizonte,2015-06-07,1160
+Belo Horizonte,2015-06-14,868
+Belo Horizonte,2015-06-21,563
+Belo Horizonte,2015-06-28,423
+Belo Horizonte,2015-07-05,300
+Belo Horizonte,2015-07-12,256
+Belo Horizonte,2015-07-19,177
+Belo Horizonte,2015-07-26,149
+Belo Horizonte,2015-08-02,144
+Belo Horizonte,2015-08-09,126
+Belo Horizonte,2015-08-16,93
+Belo Horizonte,2015-08-23,104
+Belo Horizonte,2015-08-30,147
+Belo Horizonte,2015-09-06,83
+Belo Horizonte,2015-09-13,129
+Belo Horizonte,2015-09-20,130
+Belo Horizonte,2015-09-27,124
+Belo Horizonte,2015-10-04,103
+Belo Horizonte,2015-10-11,102
+Belo Horizonte,2015-10-18,104
+Belo Horizonte,2015-10-25,124
+Belo Horizonte,2015-11-01,141
+Belo Horizonte,2015-11-08,177
+Belo Horizonte,2015-11-15,226
+Belo Horizonte,2015-11-22,329
+Belo Horizonte,2015-11-29,383
+Belo Horizonte,2015-12-06,544
+Belo Horizonte,2015-12-13,827
+Belo Horizonte,2015-12-20,888
+Belo Horizonte,2015-12-27,770
+Belo Horizonte,2016-01-03,2807
+Belo Horizonte,2016-01-10,3258
+Belo Horizonte,2016-01-17,3988
+Belo Horizonte,2016-01-24,5420
+Belo Horizonte,2016-01-31,7204
+Belo Horizonte,2016-02-07,8792
+Belo Horizonte,2016-02-14,13206
+Belo Horizonte,2016-02-21,16228
+Belo Horizonte,2016-02-28,14230
+Belo Horizonte,2016-03-06,14993
+Belo Horizonte,2016-03-13,14783
+Belo Horizonte,2016-03-20,10991
+Belo Horizonte,2016-03-27,13344
+Belo Horizonte,2016-04-03,14271
+Belo Horizonte,2016-04-10,11257
+Belo Horizonte,2016-04-17,8773
+Belo Horizonte,2016-04-24,8031
+Belo Horizonte,2016-05-01,6266
+Belo Horizonte,2016-05-08,3732
+Belo Horizonte,2016-05-15,2426
+Belo Horizonte,2016-05-22,1493
+Belo Horizonte,2016-05-29,1329
+Belo Horizonte,2016-06-05,715
+Belo Horizonte,2016-06-12,476
+Belo Horizonte,2016-06-19,305
+Belo Horizonte,2016-06-26,242
+Belo Horizonte,2016-07-03,186
+Belo Horizonte,2016-07-10,169
+Belo Horizonte,2016-07-17,123
+Belo Horizonte,2016-07-24,113
+Belo Horizonte,2016-07-31,106
+Belo Horizonte,2016-08-07,127
+Belo Horizonte,2016-08-14,113
+Belo Horizonte,2016-08-21,93
+Belo Horizonte,2016-08-28,91
+Belo Horizonte,2016-09-04,102
+Belo Horizonte,2016-09-11,111
+Belo Horizonte,2016-09-18,100
+Belo Horizonte,2016-09-25,112
+Belo Horizonte,2016-10-02,98
+Belo Horizonte,2016-10-09,144
+Belo Horizonte,2016-10-16,188
+Belo Horizonte,2016-10-23,207
+Belo Horizonte,2016-10-30,170
+Belo Horizonte,2016-11-06,191
+Belo Horizonte,2016-11-13,180
+Belo Horizonte,2016-11-20,261
+Belo Horizonte,2016-11-27,300
+Belo Horizonte,2016-12-04,333
+Belo Horizonte,2016-12-11,296
+Belo Horizonte,2016-12-18,353
+Belo Horizonte,2016-12-25,840
+Belo Horizonte,2017-01-01,568
+Belo Horizonte,2017-01-08,573
+Belo Horizonte,2017-01-15,580
+Belo Horizonte,2017-01-22,625
+Belo Horizonte,2017-01-29,501
+Belo Horizonte,2017-02-05,458
+Belo Horizonte,2017-02-12,470
+Belo Horizonte,2017-02-19,412
+Belo Horizonte,2017-02-26,418
+Belo Horizonte,2017-03-05,405
+Belo Horizonte,2017-03-12,428
+Belo Horizonte,2017-03-19,392
+Belo Horizonte,2017-03-26,306
+Belo Horizonte,2017-04-02,315
+Belo Horizonte,2017-04-09,261
+Belo Horizonte,2017-04-16,236
+Belo Horizonte,2017-04-23,202
+Belo Horizonte,2017-04-30,211
+Belo Horizonte,2017-05-07,214
+Belo Horizonte,2017-05-14,167
+Belo Horizonte,2017-05-21,140
+Belo Horizonte,2017-05-28,143
+Belo Horizonte,2017-06-04,115
+Belo Horizonte,2017-06-11,111
+Belo Horizonte,2017-06-18,130
+Belo Horizonte,2017-06-25,84
+Belo Horizonte,2017-07-02,52
+Belo Horizonte,2017-07-09,61
+Belo Horizonte,2017-07-16,63
+Belo Horizonte,2017-07-23,62
+Belo Horizonte,2017-07-30,60
+Belo Horizonte,2017-08-06,65
+Belo Horizonte,2017-08-13,90
+Belo Horizonte,2017-08-20,80
+Belo Horizonte,2017-08-27,107
+Belo Horizonte,2017-09-03,113
+Belo Horizonte,2017-09-10,160
+Belo Horizonte,2017-09-17,155
+Belo Horizonte,2017-09-24,143
+Belo Horizonte,2017-10-01,165
+Belo Horizonte,2017-10-08,162
+Belo Horizonte,2017-10-15,199
+Belo Horizonte,2017-10-22,241
+Belo Horizonte,2017-10-29,199
+Belo Horizonte,2017-11-05,168
+Belo Horizonte,2017-11-12,199
+Belo Horizonte,2017-11-19,175
+Belo Horizonte,2017-11-26,204
+Belo Horizonte,2017-12-03,196
+Belo Horizonte,2017-12-10,248
+Belo Horizonte,2017-12-17,204
+Belo Horizonte,2017-12-24,193
+Belo Horizonte,2017-12-31,268
+Belo Horizonte,2018-01-07,268
+Belo Horizonte,2018-01-14,398
+Belo Horizonte,2018-01-21,347
+Belo Horizonte,2018-01-28,254
+Belo Horizonte,2018-02-04,217
+Belo Horizonte,2018-02-11,256
+Belo Horizonte,2018-02-18,243
+Belo Horizonte,2018-02-25,259
+Belo Horizonte,2018-03-04,271
+Belo Horizonte,2018-03-11,225
+Belo Horizonte,2018-03-18,203
+Belo Horizonte,2018-03-25,167
+Belo Horizonte,2018-04-01,189
+Belo Horizonte,2018-04-08,190
+Belo Horizonte,2018-04-15,128
+Belo Horizonte,2018-04-22,143
+Belo Horizonte,2018-04-29,121
+Belo Horizonte,2018-05-06,122
+Belo Horizonte,2018-05-13,117
+Belo Horizonte,2018-05-20,89
+Belo Horizonte,2018-05-27,83
+Belo Horizonte,2018-06-03,85
+Belo Horizonte,2018-06-10,99
+Belo Horizonte,2018-06-17,83
+Belo Horizonte,2018-06-24,71
+Belo Horizonte,2018-07-01,79
+Belo Horizonte,2018-07-08,78
+Belo Horizonte,2018-07-15,66
+Belo Horizonte,2018-07-22,61
+Belo Horizonte,2018-07-29,71
+Belo Horizonte,2018-08-05,78
+Belo Horizonte,2018-08-12,67
+Belo Horizonte,2018-08-19,68
+Belo Horizonte,2018-08-26,62
+Belo Horizonte,2018-09-02,74
+Belo Horizonte,2018-09-09,85
+Belo Horizonte,2018-09-16,111
+Belo Horizonte,2018-09-23,93
+Belo Horizonte,2018-09-30,121
+Belo Horizonte,2018-10-07,127
+Belo Horizonte,2018-10-14,134
+Belo Horizonte,2018-10-21,134
+Belo Horizonte,2018-10-28,116
+Belo Horizonte,2018-11-04,135
+Belo Horizonte,2018-11-11,113
+Belo Horizonte,2018-11-18,160
+Belo Horizonte,2018-11-25,208
+Belo Horizonte,2018-12-02,181
+Belo Horizonte,2018-12-09,250
+Belo Horizonte,2018-12-16,217
+Belo Horizonte,2018-12-23,159
+Belo Horizonte,2018-12-30,278
+Belo Horizonte,2019-01-06,355
+Belo Horizonte,2019-01-13,381
+Belo Horizonte,2019-01-20,412
+Belo Horizonte,2019-01-27,476
+Belo Horizonte,2019-02-03,529
+Belo Horizonte,2019-02-10,852
+Belo Horizonte,2019-02-17,1078
+Belo Horizonte,2019-02-24,1302
+Belo Horizonte,2019-03-03,1649
+Belo Horizonte,2019-03-10,2823
+Belo Horizonte,2019-03-17,4256
+Belo Horizonte,2019-03-24,6017
+Belo Horizonte,2019-03-31,7482
+Belo Horizonte,2019-04-07,9504
+Belo Horizonte,2019-04-14,11006
+Belo Horizonte,2019-04-21,14743
+Belo Horizonte,2019-04-28,15494
+Belo Horizonte,2019-05-05,15886
+Belo Horizonte,2019-05-12,13582
+Belo Horizonte,2019-05-19,11923
+Belo Horizonte,2019-05-26,9441
+Belo Horizonte,2019-06-02,6442
+Belo Horizonte,2019-06-09,3995
+Belo Horizonte,2019-06-16,2390
+Belo Horizonte,2019-06-23,2078
+Belo Horizonte,2019-06-30,1370
+Belo Horizonte,2019-07-07,671
+Belo Horizonte,2019-07-14,404
+Belo Horizonte,2019-07-21,302
+Belo Horizonte,2019-07-28,244
+Belo Horizonte,2019-08-04,204
+Belo Horizonte,2019-08-11,159
+Belo Horizonte,2019-08-18,151
+Belo Horizonte,2019-08-25,122
+Belo Horizonte,2019-09-01,155
+Belo Horizonte,2019-09-08,132
+Belo Horizonte,2019-09-15,121
+Belo Horizonte,2019-09-22,125
+Belo Horizonte,2019-09-29,120
+Belo Horizonte,2019-10-06,117
+Belo Horizonte,2019-10-13,154
+Belo Horizonte,2019-10-20,125
+Belo Horizonte,2019-10-27,127
+Belo Horizonte,2019-11-03,130
+Belo Horizonte,2019-11-10,125
+Belo Horizonte,2019-11-17,171
+Belo Horizonte,2019-11-24,131
+Belo Horizonte,2019-12-01,155
+Belo Horizonte,2019-12-08,220
+Belo Horizonte,2019-12-15,204
+Belo Horizonte,2019-12-22,148
+Belo Horizonte,2019-12-29,176
+Belo Horizonte,2020-01-05,374
+Belo Horizonte,2020-01-12,436
+Belo Horizonte,2020-01-19,407
+Belo Horizonte,2020-01-26,492
+Belo Horizonte,2020-02-02,585
+Belo Horizonte,2020-02-09,678
+Belo Horizonte,2020-02-16,830
+Belo Horizonte,2020-02-23,875
+Belo Horizonte,2020-03-01,1311
+Belo Horizonte,2020-03-08,1534
+Belo Horizonte,2020-03-15,1051
+Belo Horizonte,2020-03-22,611
+Belo Horizonte,2020-03-29,628
+Belo Horizonte,2020-04-05,733
+Belo Horizonte,2020-04-12,708
+Belo Horizonte,2020-04-19,628
+Belo Horizonte,2020-04-26,548
+Belo Horizonte,2020-05-03,481
+Belo Horizonte,2020-05-10,432
+Belo Horizonte,2020-05-17,431
+Belo Horizonte,2020-05-24,339
+Belo Horizonte,2020-05-31,433
+Belo Horizonte,2020-06-07,454
+Belo Horizonte,2020-06-14,478
+Belo Horizonte,2020-06-21,449
+Belo Horizonte,2020-06-28,414
+Belo Horizonte,2020-07-05,336
+Belo Horizonte,2020-07-12,303
+Belo Horizonte,2020-07-19,246
+Belo Horizonte,2020-07-26,216
+Belo Horizonte,2020-08-02,142
+Belo Horizonte,2020-08-09,207
+Belo Horizonte,2020-08-16,174
+Belo Horizonte,2020-08-23,143
+Belo Horizonte,2020-08-30,149
+Belo Horizonte,2020-09-06,169
+Belo Horizonte,2020-09-13,140
+Belo Horizonte,2020-09-20,138
+Belo Horizonte,2020-09-27,160
+Belo Horizonte,2020-10-04,186
+Belo Horizonte,2020-10-11,137
+Belo Horizonte,2020-10-18,127
+Belo Horizonte,2020-10-25,121
+Belo Horizonte,2020-11-01,189
+Belo Horizonte,2020-11-08,205
+Belo Horizonte,2020-11-15,227
+Belo Horizonte,2020-11-22,243
+Belo Horizonte,2020-11-29,242
+Belo Horizonte,2020-12-06,222
+Belo Horizonte,2020-12-13,210
+Belo Horizonte,2020-12-20,159
+Belo Horizonte,2020-12-27,174
+Belo Horizonte,2021-01-03,281
+Belo Horizonte,2021-01-10,276
+Belo Horizonte,2021-01-17,259
+Belo Horizonte,2021-01-24,213
+Belo Horizonte,2021-01-31,215
+Belo Horizonte,2021-02-07,197
+Belo Horizonte,2021-02-14,187
+Belo Horizonte,2021-02-21,282
+Belo Horizonte,2021-02-28,342
+Belo Horizonte,2021-03-07,304
+Belo Horizonte,2021-03-14,348
+Belo Horizonte,2021-03-21,241
+Belo Horizonte,2021-03-28,185
+Belo Horizonte,2021-04-04,209
+Belo Horizonte,2021-04-11,190
+Belo Horizonte,2021-04-18,189
+Belo Horizonte,2021-04-25,159
+Belo Horizonte,2021-05-02,158
+Belo Horizonte,2021-05-09,157
+Belo Horizonte,2021-05-16,137
+Belo Horizonte,2021-05-23,160
+Belo Horizonte,2021-05-30,126
+Belo Horizonte,2021-06-06,134
+Belo Horizonte,2021-06-13,96
+Belo Horizonte,2021-06-20,86
+Belo Horizonte,2021-06-27,89
+Belo Horizonte,2021-07-04,83
+Belo Horizonte,2021-07-11,96
+Belo Horizonte,2021-07-18,59
+Belo Horizonte,2021-07-25,61
+Belo Horizonte,2021-08-01,71
+Belo Horizonte,2021-08-08,90
+Belo Horizonte,2021-08-15,93
+Belo Horizonte,2021-08-22,91
+Belo Horizonte,2021-08-29,69
+Belo Horizonte,2021-09-05,100
+Belo Horizonte,2021-09-12,108
+Belo Horizonte,2021-09-19,112
+Belo Horizonte,2021-09-26,119
+Belo Horizonte,2021-10-03,81
+Belo Horizonte,2021-10-10,84
+Belo Horizonte,2021-10-17,96
+Belo Horizonte,2021-10-24,98
+Belo Horizonte,2021-10-31,94
+Belo Horizonte,2021-11-07,106
+Belo Horizonte,2021-11-14,124
+Belo Horizonte,2021-11-21,155
+Belo Horizonte,2021-11-28,111
+Belo Horizonte,2021-12-05,108
+Belo Horizonte,2021-12-12,113
+Belo Horizonte,2021-12-19,68
+Belo Horizonte,2021-12-26,58
+Belo Horizonte,2022-01-02,256
+Belo Horizonte,2022-01-09,279
+Belo Horizonte,2022-01-16,273
+Belo Horizonte,2022-01-23,184
+Belo Horizonte,2022-01-30,195
+Belo Horizonte,2022-02-06,168
+Belo Horizonte,2022-02-13,195
+Belo Horizonte,2022-02-20,219
+Belo Horizonte,2022-02-27,261
+Belo Horizonte,2022-03-06,290
+Belo Horizonte,2022-03-13,275
+Belo Horizonte,2022-03-20,290
+Belo Horizonte,2022-03-27,332
+Belo Horizonte,2022-04-03,357
+Belo Horizonte,2022-04-10,333
+Belo Horizonte,2022-04-17,438
+Belo Horizonte,2022-04-24,457
+Belo Horizonte,2022-05-01,492
+Belo Horizonte,2022-05-08,479
+Belo Horizonte,2022-05-15,336
+Belo Horizonte,2022-05-22,290
+Belo Horizonte,2022-05-29,342
+Belo Horizonte,2022-06-05,295
+Belo Horizonte,2022-06-12,236
+Belo Horizonte,2022-06-19,238
+Belo Horizonte,2022-06-26,180
+Belo Horizonte,2022-07-03,186
+Belo Horizonte,2022-07-10,177
+Belo Horizonte,2022-07-17,164
+Belo Horizonte,2022-07-24,151
+Belo Horizonte,2022-07-31,180
+Belo Horizonte,2022-08-07,116
+Belo Horizonte,2022-08-14,112
+Belo Horizonte,2022-08-21,122
+Belo Horizonte,2022-08-28,124
+Belo Horizonte,2022-09-04,152
+Belo Horizonte,2022-09-11,143
+Belo Horizonte,2022-09-18,174
+Belo Horizonte,2022-09-25,209
+Belo Horizonte,2022-10-02,216
+Belo Horizonte,2022-10-09,218
+Belo Horizonte,2022-10-16,229
+Belo Horizonte,2022-10-23,208
+Belo Horizonte,2022-10-30,171
+Belo Horizonte,2022-11-06,240
+Belo Horizonte,2022-11-13,271
+Belo Horizonte,2022-11-20,260
+Belo Horizonte,2022-11-27,193
+Belo Horizonte,2022-12-04,189
+Belo Horizonte,2022-12-11,186
+Belo Horizonte,2022-12-18,167
+Belo Horizonte,2022-12-25,277
+Belo Horizonte,2023-01-01,464
+Belo Horizonte,2023-01-08,542
+Belo Horizonte,2023-01-15,638
+Belo Horizonte,2023-01-22,680
+Belo Horizonte,2023-01-29,921
+Belo Horizonte,2023-02-05,1021
+Belo Horizonte,2023-02-12,951
+Belo Horizonte,2023-02-19,1394
+Belo Horizonte,2023-02-26,2121
+Belo Horizonte,2023-03-05,2348
+Belo Horizonte,2023-03-12,2678
+Belo Horizonte,2023-03-19,3328
+Belo Horizonte,2023-03-26,4193
+Belo Horizonte,2023-04-02,3653
+Belo Horizonte,2023-04-09,4910
+Belo Horizonte,2023-04-16,4140
+Belo Horizonte,2023-04-23,3784
+Belo Horizonte,2023-04-30,3884
+Belo Horizonte,2023-05-07,3932
+Belo Horizonte,2023-05-14,3071
+Belo Horizonte,2023-05-21,1991
+Belo Horizonte,2023-05-28,1633
+Belo Horizonte,2023-06-04,1242
+Belo Horizonte,2023-06-11,1124
+Belo Horizonte,2023-06-18,827
+Belo Horizonte,2023-06-25,528
+Belo Horizonte,2023-07-02,361
+Belo Horizonte,2023-07-09,443
+Belo Horizonte,2023-07-16,391
+Belo Horizonte,2023-07-23,371
+Belo Horizonte,2023-07-30,361
+Belo Horizonte,2023-08-06,352
+Belo Horizonte,2023-08-13,298
+Belo Horizonte,2023-08-20,294
+Belo Horizonte,2023-08-27,337
+Belo Horizonte,2023-09-03,254
+Belo Horizonte,2023-09-10,361
+Belo Horizonte,2023-09-17,370
+Belo Horizonte,2023-09-24,377
+Belo Horizonte,2023-10-01,422
+Belo Horizonte,2023-10-08,348
+Belo Horizonte,2023-10-15,431
+Belo Horizonte,2023-10-22,389
+Belo Horizonte,2023-10-29,353
+Belo Horizonte,2023-11-05,502
+Belo Horizonte,2023-11-12,342
+Belo Horizonte,2023-11-19,429
+Belo Horizonte,2023-11-26,440
+Belo Horizonte,2023-12-03,390
+Belo Horizonte,2023-12-10,373
+Belo Horizonte,2023-12-17,339
+Belo Horizonte,2023-12-24,665
+Belo Horizonte,2023-12-31,3331
+Belo Horizonte,2024-01-07,4387
+Belo Horizonte,2024-01-14,6877
+Belo Horizonte,2024-01-21,11958
+Belo Horizonte,2024-01-28,17395
+Belo Horizonte,2024-02-04,20999
+Belo Horizonte,2024-02-11,22365
+Belo Horizonte,2024-02-18,29815
+Belo Horizonte,2024-02-25,30283
+Belo Horizonte,2024-03-03,28890
+Belo Horizonte,2024-03-10,27870
+Belo Horizonte,2024-03-17,26397
+Belo Horizonte,2024-03-24,19283
+Belo Horizonte,2024-03-31,20013
+Belo Horizonte,2024-04-07,15458
+Belo Horizonte,2024-04-14,11908
+Belo Horizonte,2024-04-21,8999
+Belo Horizonte,2024-04-28,7520
+Belo Horizonte,2024-05-05,5555
+Belo Horizonte,2024-05-12,3959
+Belo Horizonte,2024-05-19,2912
+Belo Horizonte,2024-05-26,1756
+Belo Horizonte,2024-06-02,1389
+Belo Horizonte,2024-06-09,1196
+Belo Horizonte,2024-06-16,999
+Belo Horizonte,2024-06-23,790
+Belo Horizonte,2024-06-30,535
+Belo Horizonte,2024-07-07,380
+Belo Horizonte,2024-07-14,231
+Belo Horizonte,2024-07-21,229
+Belo Horizonte,2024-07-28,234
+Belo Horizonte,2024-08-04,258
+Belo Horizonte,2024-08-11,232
+Belo Horizonte,2024-08-18,270
+Belo Horizonte,2024-08-25,224
+Belo Horizonte,2024-09-01,268
+Belo Horizonte,2024-09-08,270
+Belo Horizonte,2024-09-15,300
+Belo Horizonte,2024-09-22,302
+Belo Horizonte,2024-09-29,379
+Belo Horizonte,2024-10-06,363
+Belo Horizonte,2024-10-13,322
+Belo Horizonte,2024-10-20,364
+Belo Horizonte,2024-10-27,377
+Belo Horizonte,2024-11-03,506
+Belo Horizonte,2024-11-10,575
+Belo Horizonte,2024-11-17,666
+Belo Horizonte,2024-11-24,726
+Belo Horizonte,2024-12-01,773
+Belo Horizonte,2024-12-08,716
+Belo Horizonte,2024-12-15,561
+Belo Horizonte,2024-12-22,449
+Belo Horizonte,2024-12-29,661
+Belo Horizonte,2025-01-05,957
+Belo Horizonte,2025-01-12,1117
+Belo Horizonte,2025-01-19,1265
+Belo Horizonte,2025-01-26,1122
+Belo Horizonte,2025-02-02,1346
+Belo Horizonte,2025-02-09,1356
+Belo Horizonte,2025-02-16,1350
+Belo Horizonte,2025-02-23,1053
+Belo Horizonte,2025-03-02,1005
+Belo Horizonte,2025-03-09,1232
+Belo Horizonte,2025-03-16,1107
+Belo Horizonte,2025-03-23,1144
+Belo Horizonte,2025-03-30,1132
+Belo Horizonte,2025-04-06,1210
+Belo Horizonte,2025-04-13,763
+Belo Horizonte,2025-04-20,1035
+Belo Horizonte,2025-04-27,872
+Belo Horizonte,2025-05-04,861
+Belo Horizonte,2025-05-11,743
+Belo Horizonte,2025-05-18,518
+Belo Horizonte,2025-05-25,413
+Belo Horizonte,2025-06-01,392
+Belo Horizonte,2025-06-08,264
+Belo Horizonte,2025-06-15,172
+Belo Horizonte,2025-06-22,206
+Belo Horizonte,2025-06-29,231
+Belo Horizonte,2025-07-06,194
+Belo Horizonte,2025-07-13,187
+Belo Horizonte,2025-07-20,212
+Belo Horizonte,2025-07-27,215
+Belo Horizonte,2025-08-03,191
+Belo Horizonte,2025-08-10,199
+Belo Horizonte,2025-08-17,277
+Belo Horizonte,2025-08-24,238
+Belo Horizonte,2025-08-31,257
+Belo Horizonte,2025-09-07,317
+Belo Horizonte,2025-09-14,362
+Belo Horizonte,2025-09-21,316
+Belo Horizonte,2025-09-28,351
+Belo Horizonte,2025-10-05,346
+Belo Horizonte,2025-10-12,377
+Belo Horizonte,2025-10-19,353
+Belo Horizonte,2025-10-26,443
+Belo Horizonte,2025-11-02,429
+Belo Horizonte,2025-11-09,438
+Belo Horizonte,2025-11-16,423
+Belo Horizonte,2025-11-23,467
+Belo Horizonte,2025-11-30,446
+Belo Horizonte,2025-12-07,440
+Belo Horizonte,2025-12-14,380
+Belo Horizonte,2025-12-21,362
+Belo Horizonte,2025-12-28,419
+Belo Horizonte,2026-01-04,601
+Belo Horizonte,2026-01-11,596
+Belo Horizonte,2026-01-18,546
+Belo Horizonte,2026-01-25,624
+Belo Horizonte,2026-02-01,797
+Belo Horizonte,2026-02-08,760
+Belo Horizonte,2026-02-15,820
+Belo Horizonte,2026-02-22,816
+Belo Horizonte,2026-03-01,974
+Belo Horizonte,2026-03-08,1027
+Belo Horizonte,2026-03-15,1173
+Belo Horizonte,2026-03-22,1309
+Belo Horizonte,2026-03-29,1035
+Belo Horizonte,2026-04-05,1152
+Belo Horizonte,2026-04-12,907
+Belo Horizonte,2026-04-19,785
+Belo Horizonte,2026-04-26,719
+Belo Horizonte,2026-05-03,739
+Belo Horizonte,2026-05-10,701
+Belo Horizonte,2026-05-17,674
+Belo Horizonte,2026-05-24,553
+Belo Horizonte,2026-05-31,455
+Belo Horizonte,2026-06-07,453
+Belo Horizonte,2026-06-14,375
+Belo Horizonte,2026-06-21,335
+Belo Horizonte,2026-06-28,325
+Belo Horizonte,2026-07-05,309
+Belo Horizonte,2026-07-12,261
+Belo Horizonte,2026-07-19,233
+Belo Horizonte,2026-07-26,245
+Belo Horizonte,2026-08-02,233
+Belo Horizonte,2026-08-09,326
+Belo Horizonte,2026-08-16,336
+Belo Horizonte,2026-08-23,320
+Belo Horizonte,2026-08-30,233
+Belo Horizonte,2026-09-06,253
+Belo Horizonte,2026-09-13,285
+Belo Horizonte,2026-09-20,279
+Belo Horizonte,2026-09-27,312
+Belo Horizonte,2026-10-04,245
+Belo Horizonte,2026-10-11,333
+Salvador,2010-01-03,60
+Salvador,2010-01-10,52
+Salvador,2010-01-17,57
+Salvador,2010-01-24,69
+Salvador,2010-01-31,118
+Salvador,2010-02-07,84
+Salvador,2010-02-14,111
+Salvador,2010-02-21,151
+Salvador,2010-02-28,160
+Salvador,2010-03-07,139
+Salvador,2010-03-14,178
+Salvador,2010-03-21,159
+Salvador,2010-03-28,160
+Salvador,2010-04-04,167
+Salvador,2010-04-11,166
+Salvador,2010-04-18,181
+Salvador,2010-04-25,265
+Salvador,2010-05-02,302
+Salvador,2010-05-09,353
+Salvador,2010-05-16,406
+Salvador,2010-05-23,479
+Salvador,2010-05-30,527
+Salvador,2010-06-06,492
+Salvador,2010-06-13,406
+Salvador,2010-06-20,350
+Salvador,2010-06-27,406
+Salvador,2010-07-04,452
+Salvador,2010-07-11,328
+Salvador,2010-07-18,321
+Salvador,2010-07-25,226
+Salvador,2010-08-01,206
+Salvador,2010-08-08,171
+Salvador,2010-08-15,165
+Salvador,2010-08-22,120
+Salvador,2010-08-29,95
+Salvador,2010-09-05,114
+Salvador,2010-09-12,75
+Salvador,2010-09-19,70
+Salvador,2010-09-26,83
+Salvador,2010-10-03,76
+Salvador,2010-10-10,64
+Salvador,2010-10-17,88
+Salvador,2010-10-24,39
+Salvador,2010-10-31,57
+Salvador,2010-11-07,73
+Salvador,2010-11-14,76
+Salvador,2010-11-21,64
+Salvador,2010-11-28,56
+Salvador,2010-12-05,60
+Salvador,2010-12-12,52
+Salvador,2010-12-19,35
+Salvador,2010-12-26,63
+Salvador,2011-01-02,77
+Salvador,2011-01-09,86
+Salvador,2011-01-16,88
+Salvador,2011-01-23,80
+Salvador,2011-01-30,83
+Salvador,2011-02-06,88
+Salvador,2011-02-13,99
+Salvador,2011-02-20,106
+Salvador,2011-02-27,95
+Salvador,2011-03-06,97
+Salvador,2011-03-13,112
+Salvador,2011-03-20,182
+Salvador,2011-03-27,214
+Salvador,2011-04-03,213
+Salvador,2011-04-10,225
+Salvador,2011-04-17,246
+Salvador,2011-04-24,309
+Salvador,2011-05-01,320
+Salvador,2011-05-08,409
+Salvador,2011-05-15,391
+Salvador,2011-05-22,412
+Salvador,2011-05-29,511
+Salvador,2011-06-05,405
+Salvador,2011-06-12,354
+Salvador,2011-06-19,215
+Salvador,2011-06-26,325
+Salvador,2011-07-03,259
+Salvador,2011-07-10,267
+Salvador,2011-07-17,207
+Salvador,2011-07-24,237
+Salvador,2011-07-31,183
+Salvador,2011-08-07,170
+Salvador,2011-08-14,133
+Salvador,2011-08-21,102
+Salvador,2011-08-28,96
+Salvador,2011-09-04,64
+Salvador,2011-09-11,56
+Salvador,2011-09-18,53
+Salvador,2011-09-25,56
+Salvador,2011-10-02,53
+Salvador,2011-10-09,80
+Salvador,2011-10-16,70
+Salvador,2011-10-23,80
+Salvador,2011-10-30,118
+Salvador,2011-11-06,77
+Salvador,2011-11-13,103
+Salvador,2011-11-20,109
+Salvador,2011-11-27,159
+Salvador,2011-12-04,130
+Salvador,2011-12-11,147
+Salvador,2011-12-18,147
+Salvador,2011-12-25,163
+Salvador,2012-01-01,206
+Salvador,2012-01-08,200
+Salvador,2012-01-15,220
+Salvador,2012-01-22,237
+Salvador,2012-01-29,202
+Salvador,2012-02-05,220
+Salvador,2012-02-12,182
+Salvador,2012-02-19,278
+Salvador,2012-02-26,320
+Salvador,2012-03-04,316
+Salvador,2012-03-11,302
+Salvador,2012-03-18,245
+Salvador,2012-03-25,229
+Salvador,2012-04-01,307
+Salvador,2012-04-08,345
+Salvador,2012-04-15,286
+Salvador,2012-04-22,298
+Salvador,2012-04-29,347
+Salvador,2012-05-06,331
+Salvador,2012-05-13,302
+Salvador,2012-05-20,221
+Salvador,2012-05-27,231
+Salvador,2012-06-03,200
+Salvador,2012-06-10,249
+Salvador,2012-06-17,184
+Salvador,2012-06-24,198
+Salvador,2012-07-01,208
+Salvador,2012-07-08,184
+Salvador,2012-07-15,198
+Salvador,2012-07-22,165
+Salvador,2012-07-29,152
+Salvador,2012-08-05,136
+Salvador,2012-08-12,106
+Salvador,2012-08-19,105
+Salvador,2012-08-26,104
+Salvador,2012-09-02,81
+Salvador,2012-09-09,69
+Salvador,2012-09-16,58
+Salvador,2012-09-23,45
+Salvador,2012-09-30,49
+Salvador,2012-10-07,51
+Salvador,2012-10-14,52
+Salvador,2012-10-21,40
+Salvador,2012-10-28,31
+Salvador,2012-11-04,27
+Salvador,2012-11-11,32
+Salvador,2012-11-18,32
+Salvador,2012-11-25,36
+Salvador,2012-12-02,42
+Salvador,2012-12-09,38
+Salvador,2012-12-16,35
+Salvador,2012-12-23,42
+Salvador,2012-12-30,48
+Salvador,2013-01-06,36
+Salvador,2013-01-13,34
+Salvador,2013-01-20,35
+Salvador,2013-01-27,32
+Salvador,2013-02-03,36
+Salvador,2013-02-10,56
+Salvador,2013-02-17,52
+Salvador,2013-02-24,73
+Salvador,2013-03-03,70
+Salvador,2013-03-10,67
+Salvador,2013-03-17,73
+Salvador,2013-03-24,74
+Salvador,2013-03-31,119
+Salvador,2013-04-07,84
+Salvador,2013-04-14,64
+Salvador,2013-04-21,56
+Salvador,2013-04-28,69
+Salvador,2013-05-05,74
+Salvador,2013-05-12,58
+Salvador,2013-05-19,66
+Salvador,2013-05-26,64
+Salvador,2013-06-02,52
+Salvador,2013-06-09,60
+Salvador,2013-06-16,81
+Salvador,2013-06-23,58
+Salvador,2013-06-30,84
+Salvador,2013-07-07,70
+Salvador,2013-07-14,59
+Salvador,2013-07-21,47
+Salvador,2013-07-28,47
+Salvador,2013-08-04,58
+Salvador,2013-08-11,45
+Salvador,2013-08-18,50
+Salvador,2013-08-25,37
+Salvador,2013-09-01,37
+Salvador,2013-09-08,44
+Salvador,2013-09-15,40
+Salvador,2013-09-22,44
+Salvador,2013-09-29,39
+Salvador,2013-10-06,51
+Salvador,2013-10-13,30
+Salvador,2013-10-20,36
+Salvador,2013-10-27,31
+Salvador,2013-11-03,35
+Salvador,2013-11-10,54
+Salvador,2013-11-17,52
+Salvador,2013-11-24,56
+Salvador,2013-12-01,61
+Salvador,2013-12-08,64
+Salvador,2013-12-15,40
+Salvador,2013-12-22,36
+Salvador,2013-12-29,35
+Salvador,2014-01-05,64
+Salvador,2014-01-12,79
+Salvador,2014-01-19,88
+Salvador,2014-01-26,117
+Salvador,2014-02-02,129
+Salvador,2014-02-09,137
+Salvador,2014-02-16,141
+Salvador,2014-02-23,130
+Salvador,2014-03-02,133
+Salvador,2014-03-09,184
+Salvador,2014-03-16,207
+Salvador,2014-03-23,269
+Salvador,2014-03-30,347
+Salvador,2014-04-06,448
+Salvador,2014-04-13,371
+Salvador,2014-04-20,381
+Salvador,2014-04-27,329
+Salvador,2014-05-04,327
+Salvador,2014-05-11,275
+Salvador,2014-05-18,316
+Salvador,2014-05-25,286
+Salvador,2014-06-01,254
+Salvador,2014-06-08,216
+Salvador,2014-06-15,174
+Salvador,2014-06-22,171
+Salvador,2014-06-29,138
+Salvador,2014-07-06,153
+Salvador,2014-07-13,148
+Salvador,2014-07-20,142
+Salvador,2014-07-27,143
+Salvador,2014-08-03,134
+Salvador,2014-08-10,115
+Salvador,2014-08-17,103
+Salvador,2014-08-24,78
+Salvador,2014-08-31,85
+Salvador,2014-09-07,66
+Salvador,2014-09-14,58
+Salvador,2014-09-21,81
+Salvador,2014-09-28,101
+Salvador,2014-10-05,102
+Salvador,2014-10-12,85
+Salvador,2014-10-19,69
+Salvador,2014-10-26,59
+Salvador,2014-11-02,72
+Salvador,2014-11-09,70
+Salvador,2014-11-16,72
+Salvador,2014-11-23,53
+Salvador,2014-11-30,89
+Salvador,2014-12-07,71
+Salvador,2014-12-14,77
+Salvador,2014-12-21,66
+Salvador,2014-12-28,14
+Salvador,2015-01-04,73
+Salvador,2015-01-11,60
+Salvador,2015-01-18,48
+Salvador,2015-01-25,52
+Salvador,2015-02-01,61
+Salvador,2015-02-08,59
+Salvador,2015-02-15,82
+Salvador,2015-02-22,75
+Salvador,2015-03-01,102
+Salvador,2015-03-08,129
+Salvador,2015-03-15,172
+Salvador,2015-03-22,152
+Salvador,2015-03-29,201
+Salvador,2015-04-05,280
+Salvador,2015-04-12,269
+Salvador,2015-04-19,258
+Salvador,2015-04-26,272
+Salvador,2015-05-03,307
+Salvador,2015-05-10,282
+Salvador,2015-05-17,200
+Salvador,2015-05-24,230
+Salvador,2015-05-31,237
+Salvador,2015-06-07,215
+Salvador,2015-06-14,281
+Salvador,2015-06-21,212
+Salvador,2015-06-28,241
+Salvador,2015-07-05,334
+Salvador,2015-07-12,335
+Salvador,2015-07-19,272
+Salvador,2015-07-26,270
+Salvador,2015-08-02,226
+Salvador,2015-08-09,237
+Salvador,2015-08-16,223
+Salvador,2015-08-23,223
+Salvador,2015-08-30,211
+Salvador,2015-09-06,244
+Salvador,2015-09-13,219
+Salvador,2015-09-20,173
+Salvador,2015-09-27,137
+Salvador,2015-10-04,112
+Salvador,2015-10-11,83
+Salvador,2015-10-18,107
+Salvador,2015-10-25,87
+Salvador,2015-11-01,89
+Salvador,2015-11-08,73
+Salvador,2015-11-15,70
+Salvador,2015-11-22,60
+Salvador,2015-11-29,88
+Salvador,2015-12-06,95
+Salvador,2015-12-13,69
+Salvador,2015-12-20,78
+Salvador,2015-12-27,31
+Salvador,2016-01-03,78
+Salvador,2016-01-10,85
+Salvador,2016-01-17,88
+Salvador,2016-01-24,81
+Salvador,2016-01-31,87
+Salvador,2016-02-07,179
+Salvador,2016-02-14,177
+Salvador,2016-02-21,164
+Salvador,2016-02-28,189
+Salvador,2016-03-06,167
+Salvador,2016-03-13,111
+Salvador,2016-03-20,96
+Salvador,2016-03-27,137
+Salvador,2016-04-03,109
+Salvador,2016-04-10,92
+Salvador,2016-04-17,75
+Salvador,2016-04-24,90
+Salvador,2016-05-01,103
+Salvador,2016-05-08,90
+Salvador,2016-05-15,79
+Salvador,2016-05-22,65
+Salvador,2016-05-29,84
+Salvador,2016-06-05,111
+Salvador,2016-06-12,87
+Salvador,2016-06-19,60
+Salvador,2016-06-26,69
+Salvador,2016-07-03,56
+Salvador,2016-07-10,69
+Salvador,2016-07-17,67
+Salvador,2016-07-24,64
+Salvador,2016-07-31,69
+Salvador,2016-08-07,52
+Salvador,2016-08-14,49
+Salvador,2016-08-21,61
+Salvador,2016-08-28,48
+Salvador,2016-09-04,62
+Salvador,2016-09-11,69
+Salvador,2016-09-18,57
+Salvador,2016-09-25,39
+Salvador,2016-10-02,54
+Salvador,2016-10-09,54
+Salvador,2016-10-16,85
+Salvador,2016-10-23,63
+Salvador,2016-10-30,68
+Salvador,2016-11-06,57
+Salvador,2016-11-13,55
+Salvador,2016-11-20,61
+Salvador,2016-11-27,72
+Salvador,2016-12-04,45
+Salvador,2016-12-11,47
+Salvador,2016-12-18,54
+Salvador,2016-12-25,79
+Salvador,2017-01-01,64
+Salvador,2017-01-08,73
+Salvador,2017-01-15,66
+Salvador,2017-01-22,69
+Salvador,2017-01-29,40
+Salvador,2017-02-05,65
+Salvador,2017-02-12,43
+Salvador,2017-02-19,41
+Salvador,2017-02-26,59
+Salvador,2017-03-05,52
+Salvador,2017-03-12,52
+Salvador,2017-03-19,50
+Salvador,2017-03-26,60
+Salvador,2017-04-02,100
+Salvador,2017-04-09,70
+Salvador,2017-04-16,57
+Salvador,2017-04-23,73
+Salvador,2017-04-30,67
+Salvador,2017-05-07,62
+Salvador,2017-05-14,83
+Salvador,2017-05-21,70
+Salvador,2017-05-28,66
+Salvador,2017-06-04,54
+Salvador,2017-06-11,40
+Salvador,2017-06-18,49
+Salvador,2017-06-25,68
+Salvador,2017-07-02,83
+Salvador,2017-07-09,88
+Salvador,2017-07-16,56
+Salvador,2017-07-23,70
+Salvador,2017-07-30,63
+Salvador,2017-08-06,55
+Salvador,2017-08-13,76
+Salvador,2017-08-20,46
+Salvador,2017-08-27,64
+Salvador,2017-09-03,48
+Salvador,2017-09-10,42
+Salvador,2017-09-17,44
+Salvador,2017-09-24,40
+Salvador,2017-10-01,47
+Salvador,2017-10-08,39
+Salvador,2017-10-15,71
+Salvador,2017-10-22,64
+Salvador,2017-10-29,51
+Salvador,2017-11-05,44
+Salvador,2017-11-12,46
+Salvador,2017-11-19,31
+Salvador,2017-11-26,35
+Salvador,2017-12-03,43
+Salvador,2017-12-10,47
+Salvador,2017-12-17,58
+Salvador,2017-12-24,57
+Salvador,2017-12-31,51
+Salvador,2018-01-07,62
+Salvador,2018-01-14,64
+Salvador,2018-01-21,52
+Salvador,2018-01-28,42
+Salvador,2018-02-04,34
+Salvador,2018-02-11,49
+Salvador,2018-02-18,47
+Salvador,2018-02-25,61
+Salvador,2018-03-04,55
+Salvador,2018-03-11,62
+Salvador,2018-03-18,48
+Salvador,2018-03-25,59
+Salvador,2018-04-01,55
+Salvador,2018-04-08,39
+Salvador,2018-04-15,26
+Salvador,2018-04-22,39
+Salvador,2018-04-29,32
+Salvador,2018-05-06,27
+Salvador,2018-05-13,35
+Salvador,2018-05-20,46
+Salvador,2018-05-27,45
+Salvador,2018-06-03,32
+Salvador,2018-06-10,39
+Salvador,2018-06-17,29
+Salvador,2018-06-24,18
+Salvador,2018-07-01,32
+Salvador,2018-07-08,33
+Salvador,2018-07-15,41
+Salvador,2018-07-22,40
+Salvador,2018-07-29,32
+Salvador,2018-08-05,25
+Salvador,2018-08-12,26
+Salvador,2018-08-19,33
+Salvador,2018-08-26,30
+Salvador,2018-09-02,25
+Salvador,2018-09-09,20
+Salvador,2018-09-16,19
+Salvador,2018-09-23,37
+Salvador,2018-09-30,35
+Salvador,2018-10-07,35
+Salvador,2018-10-14,38
+Salvador,2018-10-21,45
+Salvador,2018-10-28,44
+Salvador,2018-11-04,34
+Salvador,2018-11-11,27
+Salvador,2018-11-18,29
+Salvador,2018-11-25,35
+Salvador,2018-12-02,28
+Salvador,2018-12-09,40
+Salvador,2018-12-16,39
+Salvador,2018-12-23,20
+Salvador,2018-12-30,94
+Salvador,2019-01-06,49
+Salvador,2019-01-13,40
+Salvador,2019-01-20,70
+Salvador,2019-01-27,50
+Salvador,2019-02-03,43
+Salvador,2019-02-10,74
+Salvador,2019-02-17,74
+Salvador,2019-02-24,42
+Salvador,2019-03-03,79
+Salvador,2019-03-10,76
+Salvador,2019-03-17,77
+Salvador,2019-03-24,73
+Salvador,2019-03-31,105
+Salvador,2019-04-07,121
+Salvador,2019-04-14,155
+Salvador,2019-04-21,187
+Salvador,2019-04-28,168
+Salvador,2019-05-05,201
+Salvador,2019-05-12,246
+Salvador,2019-05-19,294
+Salvador,2019-05-26,260
+Salvador,2019-06-02,253
+Salvador,2019-06-09,258
+Salvador,2019-06-16,258
+Salvador,2019-06-23,296
+Salvador,2019-06-30,455
+Salvador,2019-07-07,436
+Salvador,2019-07-14,425
+Salvador,2019-07-21,457
+Salvador,2019-07-28,428
+Salvador,2019-08-04,430
+Salvador,2019-08-11,389
+Salvador,2019-08-18,303
+Salvador,2019-08-25,297
+Salvador,2019-09-01,358
+Salvador,2019-09-08,332
+Salvador,2019-09-15,313
+Salvador,2019-09-22,262
+Salvador,2019-09-29,219
+Salvador,2019-10-06,241
+Salvador,2019-10-13,234
+Salvador,2019-10-20,268
+Salvador,2019-10-27,252
+Salvador,2019-11-03,228
+Salvador,2019-11-10,227
+Salvador,2019-11-17,199
+Salvador,2019-11-24,193
+Salvador,2019-12-01,196
+Salvador,2019-12-08,162
+Salvador,2019-12-15,150
+Salvador,2019-12-22,142
+Salvador,2019-12-29,131
+Salvador,2020-01-05,283
+Salvador,2020-01-12,313
+Salvador,2020-01-19,312
+Salvador,2020-01-26,342
+Salvador,2020-02-02,373
+Salvador,2020-02-09,426
+Salvador,2020-02-16,481
+Salvador,2020-02-23,535
+Salvador,2020-03-01,646
+Salvador,2020-03-08,581
+Salvador,2020-03-15,325
+Salvador,2020-03-22,240
+Salvador,2020-03-29,305
+Salvador,2020-04-05,479
+Salvador,2020-04-12,742
+Salvador,2020-04-19,589
+Salvador,2020-04-26,531
+Salvador,2020-05-03,561
+Salvador,2020-05-10,510
+Salvador,2020-05-17,377
+Salvador,2020-05-24,388
+Salvador,2020-05-31,312
+Salvador,2020-06-07,303
+Salvador,2020-06-14,257
+Salvador,2020-06-21,175
+Salvador,2020-06-28,176
+Salvador,2020-07-05,124
+Salvador,2020-07-12,100
+Salvador,2020-07-19,88
+Salvador,2020-07-26,63
+Salvador,2020-08-02,78
+Salvador,2020-08-09,65
+Salvador,2020-08-16,44
+Salvador,2020-08-23,43
+Salvador,2020-08-30,60
+Salvador,2020-09-06,56
+Salvador,2020-09-13,43
+Salvador,2020-09-20,38
+Salvador,2020-09-27,49
+Salvador,2020-10-04,35
+Salvador,2020-10-11,17
+Salvador,2020-10-18,37
+Salvador,2020-10-25,19
+Salvador,2020-11-01,17
+Salvador,2020-11-08,26
+Salvador,2020-11-15,24
+Salvador,2020-11-22,39
+Salvador,2020-11-29,25
+Salvador,2020-12-06,17
+Salvador,2020-12-13,29
+Salvador,2020-12-20,20
+Salvador,2020-12-27,15
+Salvador,2021-01-03,16
+Salvador,2021-01-10,25
+Salvador,2021-01-17,18
+Salvador,2021-01-24,19
+Salvador,2021-01-31,31
+Salvador,2021-02-07,37
+Salvador,2021-02-14,28
+Salvador,2021-02-21,12
+Salvador,2021-02-28,10
+Salvador,2021-03-07,19
+Salvador,2021-03-14,16
+Salvador,2021-03-21,20
+Salvador,2021-03-28,9
+Salvador,2021-04-04,18
+Salvador,2021-04-11,17
+Salvador,2021-04-18,20
+Salvador,2021-04-25,19
+Salvador,2021-05-02,16
+Salvador,2021-05-09,26
+Salvador,2021-05-16,30
+Salvador,2021-05-23,21
+Salvador,2021-05-30,15
+Salvador,2021-06-06,19
+Salvador,2021-06-13,26
+Salvador,2021-06-20,12
+Salvador,2021-06-27,13
+Salvador,2021-07-04,8
+Salvador,2021-07-11,16
+Salvador,2021-07-18,11
+Salvador,2021-07-25,17
+Salvador,2021-08-01,22
+Salvador,2021-08-08,19
+Salvador,2021-08-15,20
+Salvador,2021-08-22,14
+Salvador,2021-08-29,14
+Salvador,2021-09-05,17
+Salvador,2021-09-12,18
+Salvador,2021-09-19,30
+Salvador,2021-09-26,22
+Salvador,2021-10-03,15
+Salvador,2021-10-10,15
+Salvador,2021-10-17,12
+Salvador,2021-10-24,14
+Salvador,2021-10-31,22
+Salvador,2021-11-07,22
+Salvador,2021-11-14,22
+Salvador,2021-11-21,12
+Salvador,2021-11-28,18
+Salvador,2021-12-05,12
+Salvador,2021-12-12,6
+Salvador,2021-12-19,1
+Salvador,2021-12-26,0
+Salvador,2022-01-02,17
+Salvador,2022-01-09,14
+Salvador,2022-01-16,6
+Salvador,2022-01-23,9
+Salvador,2022-01-30,10
+Salvador,2022-02-06,15
+Salvador,2022-02-13,24
+Salvador,2022-02-20,14
+Salvador,2022-02-27,13
+Salvador,2022-03-06,20
+Salvador,2022-03-13,22
+Salvador,2022-03-20,33
+Salvador,2022-03-27,31
+Salvador,2022-04-03,38
+Salvador,2022-04-10,40
+Salvador,2022-04-17,48
+Salvador,2022-04-24,84
+Salvador,2022-05-01,88
+Salvador,2022-05-08,63
+Salvador,2022-05-15,69
+Salvador,2022-05-22,72
+Salvador,2022-05-29,71
+Salvador,2022-06-05,55
+Salvador,2022-06-12,54
+Salvador,2022-06-19,59
+Salvador,2022-06-26,60
+Salvador,2022-07-03,82
+Salvador,2022-07-10,83
+Salvador,2022-07-17,101
+Salvador,2022-07-24,82
+Salvador,2022-07-31,112
+Salvador,2022-08-07,122
+Salvador,2022-08-14,97
+Salvador,2022-08-21,104
+Salvador,2022-08-28,63
+Salvador,2022-09-04,69
+Salvador,2022-09-11,65
+Salvador,2022-09-18,66
+Salvador,2022-09-25,69
+Salvador,2022-10-02,81
+Salvador,2022-10-09,75
+Salvador,2022-10-16,76
+Salvador,2022-10-23,58
+Salvador,2022-10-30,57
+Salvador,2022-11-06,80
+Salvador,2022-11-13,42
+Salvador,2022-11-20,52
+Salvador,2022-11-27,31
+Salvador,2022-12-04,31
+Salvador,2022-12-11,54
+Salvador,2022-12-18,47
+Salvador,2022-12-25,56
+Salvador,2023-01-01,135
+Salvador,2023-01-08,142
+Salvador,2023-01-15,128
+Salvador,2023-01-22,159
+Salvador,2023-01-29,213
+Salvador,2023-02-05,225
+Salvador,2023-02-12,184
+Salvador,2023-02-19,163
+Salvador,2023-02-26,228
+Salvador,2023-03-05,226
+Salvador,2023-03-12,243
+Salvador,2023-03-19,210
+Salvador,2023-03-26,263
+Salvador,2023-04-02,263
+Salvador,2023-04-09,341
+Salvador,2023-04-16,348
+Salvador,2023-04-23,420
+Salvador,2023-04-30,562
+Salvador,2023-05-07,585
+Salvador,2023-05-14,616
+Salvador,2023-05-21,650
+Salvador,2023-05-28,680
+Salvador,2023-06-04,672
+Salvador,2023-06-11,748
+Salvador,2023-06-18,694
+Salvador,2023-06-25,756
+Salvador,2023-07-02,743
+Salvador,2023-07-09,813
+Salvador,2023-07-16,694
+Salvador,2023-07-23,506
+Salvador,2023-07-30,537
+Salvador,2023-08-06,426
+Salvador,2023-08-13,349
+Salvador,2023-08-20,300
+Salvador,2023-08-27,293
+Salvador,2023-09-03,205
+Salvador,2023-09-10,179
+Salvador,2023-09-17,195
+Salvador,2023-09-24,144
+Salvador,2023-10-01,186
+Salvador,2023-10-08,156
+Salvador,2023-10-15,141
+Salvador,2023-10-22,143
+Salvador,2023-10-29,131
+Salvador,2023-11-05,152
+Salvador,2023-11-12,125
+Salvador,2023-11-19,131
+Salvador,2023-11-26,112
+Salvador,2023-12-03,90
+Salvador,2023-12-10,51
+Salvador,2023-12-17,40
+Salvador,2023-12-24,53
+Salvador,2023-12-31,126
+Salvador,2024-01-07,126
+Salvador,2024-01-14,139
+Salvador,2024-01-21,166
+Salvador,2024-01-28,335
+Salvador,2024-02-04,395
+Salvador,2024-02-11,813
+Salvador,2024-02-18,1264
+Salvador,2024-02-25,1418
+Salvador,2024-03-03,1155
+Salvador,2024-03-10,955
+Salvador,2024-03-17,772
+Salvador,2024-03-24,693
+Salvador,2024-03-31,756
+Salvador,2024-04-07,603
+Salvador,2024-04-14,576
+Salvador,2024-04-21,529
+Salvador,2024-04-28,473
+Salvador,2024-05-05,475
+Salvador,2024-05-12,409
+Salvador,2024-05-19,309
+Salvador,2024-05-26,239
+Salvador,2024-06-02,243
+Salvador,2024-06-09,256
+Salvador,2024-06-16,212
+Salvador,2024-06-23,206
+Salvador,2024-06-30,230
+Salvador,2024-07-07,184
+Salvador,2024-07-14,182
+Salvador,2024-07-21,172
+Salvador,2024-07-28,187
+Salvador,2024-08-04,185
+Salvador,2024-08-11,196
+Salvador,2024-08-18,165
+Salvador,2024-08-25,157
+Salvador,2024-09-01,171
+Salvador,2024-09-08,184
+Salvador,2024-09-15,123
+Salvador,2024-09-22,117
+Salvador,2024-09-29,126
+Salvador,2024-10-06,103
+Salvador,2024-10-13,126
+Salvador,2024-10-20,128
+Salvador,2024-10-27,114
+Salvador,2024-11-03,104
+Salvador,2024-11-10,77
+Salvador,2024-11-17,88
+Salvador,2024-11-24,89
+Salvador,2024-12-01,100
+Salvador,2024-12-08,95
+Salvador,2024-12-15,95
+Salvador,2024-12-22,81
+Salvador,2024-12-29,61
+Salvador,2025-01-05,91
+Salvador,2025-01-12,85
+Salvador,2025-01-19,90
+Salvador,2025-01-26,107
+Salvador,2025-02-02,100
+Salvador,2025-02-09,123
+Salvador,2025-02-16,99
+Salvador,2025-02-23,114
+Salvador,2025-03-02,98
+Salvador,2025-03-09,120
+Salvador,2025-03-16,121
+Salvador,2025-03-23,123
+Salvador,2025-03-30,149
+Salvador,2025-04-06,146
+Salvador,2025-04-13,170
+Salvador,2025-04-20,186
+Salvador,2025-04-27,135
+Salvador,2025-05-04,167
+Salvador,2025-05-11,164
+Salvador,2025-05-18,147
+Salvador,2025-05-25,126
+Salvador,2025-06-01,143
+Salvador,2025-06-08,90
+Salvador,2025-06-15,97
+Salvador,2025-06-22,104
+Salvador,2025-06-29,135
+Salvador,2025-07-06,123
+Salvador,2025-07-13,115
+Salvador,2025-07-20,146
+Salvador,2025-07-27,134
+Salvador,2025-08-03,92
+Salvador,2025-08-10,112
+Salvador,2025-08-17,116
+Salvador,2025-08-24,108
+Salvador,2025-08-31,104
+Salvador,2025-09-07,93
+Salvador,2025-09-14,108
+Salvador,2025-09-21,89
+Salvador,2025-09-28,110
+Salvador,2025-10-05,89
+Salvador,2025-10-12,132
+Salvador,2025-10-19,116
+Salvador,2025-10-26,120
+Salvador,2025-11-02,109
+Salvador,2025-11-09,105
+Salvador,2025-11-16,121
+Salvador,2025-11-23,111
+Salvador,2025-11-30,90
+Salvador,2025-12-07,97
+Salvador,2025-12-14,76
+Salvador,2025-12-21,49
+Salvador,2025-12-28,33
+Salvador,2026-01-04,58
+Salvador,2026-01-11,47
+Salvador,2026-01-18,67
+Salvador,2026-01-25,51
+Salvador,2026-02-01,56
+Salvador,2026-02-08,45
+Salvador,2026-02-15,74
+Salvador,2026-02-22,83
+Salvador,2026-03-01,95
+Salvador,2026-03-08,98
+Salvador,2026-03-15,97
+Salvador,2026-03-22,79
+Salvador,2026-03-29,80
+Salvador,2026-04-05,96
+Salvador,2026-04-12,95
+Salvador,2026-04-19,151
+Salvador,2026-04-26,214
+Salvador,2026-05-03,230
+Salvador,2026-05-10,284
+Salvador,2026-05-17,317
+Salvador,2026-05-24,288
+Salvador,2026-05-31,238
+Salvador,2026-06-07,284
+Salvador,2026-06-14,245
+Salvador,2026-06-21,240
+Salvador,2026-06-28,264
+Salvador,2026-07-05,312
+Salvador,2026-07-12,380
+Salvador,2026-07-19,441
+Salvador,2026-07-26,432
+Salvador,2026-08-02,387
+Salvador,2026-08-09,390
+Salvador,2026-08-16,327
+Salvador,2026-08-23,277
+Salvador,2026-08-30,247
+Salvador,2026-09-06,271
+Salvador,2026-09-13,273
+Salvador,2026-09-20,317
+Salvador,2026-09-27,233
+Salvador,2026-10-04,224
+Salvador,2026-10-11,195
+Fortaleza,2010-01-03,63
+Fortaleza,2010-01-10,71
+Fortaleza,2010-01-17,82
+Fortaleza,2010-01-24,60
+Fortaleza,2010-01-31,112
+Fortaleza,2010-02-07,46
+Fortaleza,2010-02-14,82
+Fortaleza,2010-02-21,59
+Fortaleza,2010-02-28,114
+Fortaleza,2010-03-07,69
+Fortaleza,2010-03-14,73
+Fortaleza,2010-03-21,88
+Fortaleza,2010-03-28,107
+Fortaleza,2010-04-04,97
+Fortaleza,2010-04-11,69
+Fortaleza,2010-04-18,91
+Fortaleza,2010-04-25,131
+Fortaleza,2010-05-02,70
+Fortaleza,2010-05-09,92
+Fortaleza,2010-05-16,101
+Fortaleza,2010-05-23,103
+Fortaleza,2010-05-30,148
+Fortaleza,2010-06-06,139
+Fortaleza,2010-06-13,151
+Fortaleza,2010-06-20,142
+Fortaleza,2010-06-27,157
+Fortaleza,2010-07-04,181
+Fortaleza,2010-07-11,203
+Fortaleza,2010-07-18,230
+Fortaleza,2010-07-25,182
+Fortaleza,2010-08-01,207
+Fortaleza,2010-08-08,232
+Fortaleza,2010-08-15,216
+Fortaleza,2010-08-22,184
+Fortaleza,2010-08-29,188
+Fortaleza,2010-09-05,208
+Fortaleza,2010-09-12,149
+Fortaleza,2010-09-19,138
+Fortaleza,2010-09-26,104
+Fortaleza,2010-10-03,128
+Fortaleza,2010-10-10,122
+Fortaleza,2010-10-17,107
+Fortaleza,2010-10-24,88
+Fortaleza,2010-10-31,87
+Fortaleza,2010-11-07,138
+Fortaleza,2010-11-14,200
+Fortaleza,2010-11-21,203
+Fortaleza,2010-11-28,390
+Fortaleza,2010-12-05,457
+Fortaleza,2010-12-12,400
+Fortaleza,2010-12-19,342
+Fortaleza,2010-12-26,264
+Fortaleza,2011-01-02,445
+Fortaleza,2011-01-09,472
+Fortaleza,2011-01-16,460
+Fortaleza,2011-01-23,446
+Fortaleza,2011-01-30,549
+Fortaleza,2011-02-06,622
+Fortaleza,2011-02-13,898
+Fortaleza,2011-02-20,1109
+Fortaleza,2011-02-27,1320
+Fortaleza,2011-03-06,1468
+Fortaleza,2011-03-13,2110
+Fortaleza,2011-03-20,2290
+Fortaleza,2011-03-27,2780
+Fortaleza,2011-04-03,3319
+Fortaleza,2011-04-10,3107
+Fortaleza,2011-04-17,2551
+Fortaleza,2011-04-24,2249
+Fortaleza,2011-05-01,1923
+Fortaleza,2011-05-08,1812
+Fortaleza,2011-05-15,1502
+Fortaleza,2011-05-22,1208
+Fortaleza,2011-05-29,845
+Fortaleza,2011-06-05,692
+Fortaleza,2011-06-12,543
+Fortaleza,2011-06-19,419
+Fortaleza,2011-06-26,349
+Fortaleza,2011-07-03,249
+Fortaleza,2011-07-10,222
+Fortaleza,2011-07-17,214
+Fortaleza,2011-07-24,226
+Fortaleza,2011-07-31,190
+Fortaleza,2011-08-07,147
+Fortaleza,2011-08-14,147
+Fortaleza,2011-08-21,152
+Fortaleza,2011-08-28,103
+Fortaleza,2011-09-04,132
+Fortaleza,2011-09-11,118
+Fortaleza,2011-09-18,134
+Fortaleza,2011-09-25,133
+Fortaleza,2011-10-02,133
+Fortaleza,2011-10-09,114
+Fortaleza,2011-10-16,110
+Fortaleza,2011-10-23,93
+Fortaleza,2011-10-30,122
+Fortaleza,2011-11-06,107
+Fortaleza,2011-11-13,116
+Fortaleza,2011-11-20,138
+Fortaleza,2011-11-27,145
+Fortaleza,2011-12-04,172
+Fortaleza,2011-12-11,115
+Fortaleza,2011-12-18,112
+Fortaleza,2011-12-25,159
+Fortaleza,2012-01-01,149
+Fortaleza,2012-01-08,156
+Fortaleza,2012-01-15,210
+Fortaleza,2012-01-22,222
+Fortaleza,2012-01-29,264
+Fortaleza,2012-02-05,252
+Fortaleza,2012-02-12,255
+Fortaleza,2012-02-19,347
+Fortaleza,2012-02-26,473
+Fortaleza,2012-03-04,619
+Fortaleza,2012-03-11,854
+Fortaleza,2012-03-18,947
+Fortaleza,2012-03-25,1011
+Fortaleza,2012-04-01,1142
+Fortaleza,2012-04-08,1639
+Fortaleza,2012-04-15,2455
+Fortaleza,2012-04-22,3263
+Fortaleza,2012-04-29,4643
+Fortaleza,2012-05-06,6164
+Fortaleza,2012-05-13,6082
+Fortaleza,2012-05-20,4171
+Fortaleza,2012-05-27,2569
+Fortaleza,2012-06-03,1657
+Fortaleza,2012-06-10,1258
+Fortaleza,2012-06-17,759
+Fortaleza,2012-06-24,519
+Fortaleza,2012-07-01,413
+Fortaleza,2012-07-08,315
+Fortaleza,2012-07-15,227
+Fortaleza,2012-07-22,225
+Fortaleza,2012-07-29,197
+Fortaleza,2012-08-05,133
+Fortaleza,2012-08-12,131
+Fortaleza,2012-08-19,113
+Fortaleza,2012-08-26,69
+Fortaleza,2012-09-02,81
+Fortaleza,2012-09-09,59
+Fortaleza,2012-09-16,63
+Fortaleza,2012-09-23,59
+Fortaleza,2012-09-30,74
+Fortaleza,2012-10-07,88
+Fortaleza,2012-10-14,85
+Fortaleza,2012-10-21,73
+Fortaleza,2012-10-28,42
+Fortaleza,2012-11-04,86
+Fortaleza,2012-11-11,35
+Fortaleza,2012-11-18,38
+Fortaleza,2012-11-25,38
+Fortaleza,2012-12-02,57
+Fortaleza,2012-12-09,49
+Fortaleza,2012-12-16,40
+Fortaleza,2012-12-23,55
+Fortaleza,2012-12-30,83
+Fortaleza,2013-01-06,102
+Fortaleza,2013-01-13,95
+Fortaleza,2013-01-20,143
+Fortaleza,2013-01-27,140
+Fortaleza,2013-02-03,136
+Fortaleza,2013-02-10,163
+Fortaleza,2013-02-17,285
+Fortaleza,2013-02-24,328
+Fortaleza,2013-03-03,350
+Fortaleza,2013-03-10,419
+Fortaleza,2013-03-17,330
+Fortaleza,2013-03-24,402
+Fortaleza,2013-03-31,531
+Fortaleza,2013-04-07,629
+Fortaleza,2013-04-14,667
+Fortaleza,2013-04-21,623
+Fortaleza,2013-04-28,550
+Fortaleza,2013-05-05,552
+Fortaleza,2013-05-12,582
+Fortaleza,2013-05-19,688
+Fortaleza,2013-05-26,577
+Fortaleza,2013-06-02,661
+Fortaleza,2013-06-09,674
+Fortaleza,2013-06-16,717
+Fortaleza,2013-06-23,607
+Fortaleza,2013-06-30,675
+Fortaleza,2013-07-07,624
+Fortaleza,2013-07-14,590
+Fortaleza,2013-07-21,543
+Fortaleza,2013-07-28,670
+Fortaleza,2013-08-04,636
+Fortaleza,2013-08-11,537
+Fortaleza,2013-08-18,421
+Fortaleza,2013-08-25,319
+Fortaleza,2013-09-01,281
+Fortaleza,2013-09-08,248
+Fortaleza,2013-09-15,195
+Fortaleza,2013-09-22,150
+Fortaleza,2013-09-29,146
+Fortaleza,2013-10-06,144
+Fortaleza,2013-10-13,90
+Fortaleza,2013-10-20,96
+Fortaleza,2013-10-27,99
+Fortaleza,2013-11-03,66
+Fortaleza,2013-11-10,62
+Fortaleza,2013-11-17,105
+Fortaleza,2013-11-24,72
+Fortaleza,2013-12-01,86
+Fortaleza,2013-12-08,88
+Fortaleza,2013-12-15,65
+Fortaleza,2013-12-22,55
+Fortaleza,2013-12-29,40
+Fortaleza,2014-01-05,77
+Fortaleza,2014-01-12,107
+Fortaleza,2014-01-19,150
+Fortaleza,2014-01-26,180
+Fortaleza,2014-02-02,154
+Fortaleza,2014-02-09,151
+Fortaleza,2014-02-16,154
+Fortaleza,2014-02-23,109
+Fortaleza,2014-03-02,114
+Fortaleza,2014-03-09,131
+Fortaleza,2014-03-16,152
+Fortaleza,2014-03-23,173
+Fortaleza,2014-03-30,254
+Fortaleza,2014-04-06,240
+Fortaleza,2014-04-13,187
+Fortaleza,2014-04-20,191
+Fortaleza,2014-04-27,270
+Fortaleza,2014-05-04,417
+Fortaleza,2014-05-11,426
+Fortaleza,2014-05-18,507
+Fortaleza,2014-05-25,513
+Fortaleza,2014-06-01,560
+Fortaleza,2014-06-08,448
+Fortaleza,2014-06-15,400
+Fortaleza,2014-06-22,383
+Fortaleza,2014-06-29,402
+Fortaleza,2014-07-06,392
+Fortaleza,2014-07-13,335
+Fortaleza,2014-07-20,373
+Fortaleza,2014-07-27,279
+Fortaleza,2014-08-03,244
+Fortaleza,2014-08-10,244
+Fortaleza,2014-08-17,219
+Fortaleza,2014-08-24,187
+Fortaleza,2014-08-31,162
+Fortaleza,2014-09-07,175
+Fortaleza,2014-09-14,172
+Fortaleza,2014-09-21,129
+Fortaleza,2014-09-28,174
+Fortaleza,2014-10-05,146
+Fortaleza,2014-10-12,140
+Fortaleza,2014-10-19,134
+Fortaleza,2014-10-26,118
+Fortaleza,2014-11-02,110
+Fortaleza,2014-11-09,102
+Fortaleza,2014-11-16,91
+Fortaleza,2014-11-23,94
+Fortaleza,2014-11-30,87
+Fortaleza,2014-12-07,99
+Fortaleza,2014-12-14,86
+Fortaleza,2014-12-21,81
+Fortaleza,2014-12-28,27
+Fortaleza,2015-01-04,156
+Fortaleza,2015-01-11,185
+Fortaleza,2015-01-18,207
+Fortaleza,2015-01-25,221
+Fortaleza,2015-02-01,311
+Fortaleza,2015-02-08,300
+Fortaleza,2015-02-15,292
+Fortaleza,2015-02-22,372
+Fortaleza,2015-03-01,603
+Fortaleza,2015-03-08,712
+Fortaleza,2015-03-15,685
+Fortaleza,2015-03-22,795
+Fortaleza,2015-03-29,727
+Fortaleza,2015-04-05,1032
+Fortaleza,2015-04-12,1431
+Fortaleza,2015-04-19,2286
+Fortaleza,2015-04-26,2465
+Fortaleza,2015-05-03,3281
+Fortaleza,2015-05-10,4081
+Fortaleza,2015-05-17,4044
+Fortaleza,2015-05-24,3177
+Fortaleza,2015-05-31,2526
+Fortaleza,2015-06-07,2150
+Fortaleza,2015-06-14,1985
+Fortaleza,2015-06-21,1656
+Fortaleza,2015-06-28,1189
+Fortaleza,2015-07-05,1059
+Fortaleza,2015-07-12,1009
+Fortaleza,2015-07-19,629
+Fortaleza,2015-07-26,537
+Fortaleza,2015-08-02,494
+Fortaleza,2015-08-09,400
+Fortaleza,2015-08-16,332
+Fortaleza,2015-08-23,220
+Fortaleza,2015-08-30,190
+Fortaleza,2015-09-06,173
+Fortaleza,2015-09-13,161
+Fortaleza,2015-09-20,120
+Fortaleza,2015-09-27,107
+Fortaleza,2015-10-04,109
+Fortaleza,2015-10-11,112
+Fortaleza,2015-10-18,85
+Fortaleza,2015-10-25,51
+Fortaleza,2015-11-01,66
+Fortaleza,2015-11-08,82
+Fortaleza,2015-11-15,80
+Fortaleza,2015-11-22,94
+Fortaleza,2015-11-29,128
+Fortaleza,2015-12-06,134
+Fortaleza,2015-12-13,114
+Fortaleza,2015-12-20,94
+Fortaleza,2015-12-27,55
+Fortaleza,2016-01-03,157
+Fortaleza,2016-01-10,235
+Fortaleza,2016-01-17,244
+Fortaleza,2016-01-24,367
+Fortaleza,2016-01-31,462
+Fortaleza,2016-02-07,411
+Fortaleza,2016-02-14,500
+Fortaleza,2016-02-21,531
+Fortaleza,2016-02-28,553
+Fortaleza,2016-03-06,608
+Fortaleza,2016-03-13,589
+Fortaleza,2016-03-20,591
+Fortaleza,2016-03-27,710
+Fortaleza,2016-04-03,807
+Fortaleza,2016-04-10,971
+Fortaleza,2016-04-17,2002
+Fortaleza,2016-04-24,2552
+Fortaleza,2016-05-01,2710
+Fortaleza,2016-05-08,2772
+Fortaleza,2016-05-15,3282
+Fortaleza,2016-05-22,2775
+Fortaleza,2016-05-29,1988
+Fortaleza,2016-06-05,1917
+Fortaleza,2016-06-12,1832
+Fortaleza,2016-06-19,1358
+Fortaleza,2016-06-26,1335
+Fortaleza,2016-07-03,1346
+Fortaleza,2016-07-10,1027
+Fortaleza,2016-07-17,1091
+Fortaleza,2016-07-24,908
+Fortaleza,2016-07-31,846
+Fortaleza,2016-08-07,683
+Fortaleza,2016-08-14,698
+Fortaleza,2016-08-21,643
+Fortaleza,2016-08-28,500
+Fortaleza,2016-09-04,426
+Fortaleza,2016-09-11,449
+Fortaleza,2016-09-18,447
+Fortaleza,2016-09-25,378
+Fortaleza,2016-10-02,382
+Fortaleza,2016-10-09,376
+Fortaleza,2016-10-16,287
+Fortaleza,2016-10-23,302
+Fortaleza,2016-10-30,296
+Fortaleza,2016-11-06,350
+Fortaleza,2016-11-13,365
+Fortaleza,2016-11-20,327
+Fortaleza,2016-11-27,343
+Fortaleza,2016-12-04,368
+Fortaleza,2016-12-11,312
+Fortaleza,2016-12-18,234
+Fortaleza,2016-12-25,294
+Fortaleza,2017-01-01,405
+Fortaleza,2017-01-08,418
+Fortaleza,2017-01-15,633
+Fortaleza,2017-01-22,736
+Fortaleza,2017-01-29,1136
+Fortaleza,2017-02-05,1363
+Fortaleza,2017-02-12,1374
+Fortaleza,2017-02-19,1117
+Fortaleza,2017-02-26,1196
+Fortaleza,2017-03-05,1529
+Fortaleza,2017-03-12,1650
+Fortaleza,2017-03-19,2052
+Fortaleza,2017-03-26,3007
+Fortaleza,2017-04-02,3350
+Fortaleza,2017-04-09,3685
+Fortaleza,2017-04-16,2931
+Fortaleza,2017-04-23,2728
+Fortaleza,2017-04-30,1615
+Fortaleza,2017-05-07,1415
+Fortaleza,2017-05-14,1133
+Fortaleza,2017-05-21,650
+Fortaleza,2017-05-28,582
+Fortaleza,2017-06-04,455
+Fortaleza,2017-06-11,283
+Fortaleza,2017-06-18,234
+Fortaleza,2017-06-25,188
+Fortaleza,2017-07-02,175
+Fortaleza,2017-07-09,184
+Fortaleza,2017-07-16,189
+Fortaleza,2017-07-23,185
+Fortaleza,2017-07-30,132
+Fortaleza,2017-08-06,122
+Fortaleza,2017-08-13,96
+Fortaleza,2017-08-20,106
+Fortaleza,2017-08-27,94
+Fortaleza,2017-09-03,68
+Fortaleza,2017-09-10,193
+Fortaleza,2017-09-17,364
+Fortaleza,2017-09-24,416
+Fortaleza,2017-10-01,273
+Fortaleza,2017-10-08,225
+Fortaleza,2017-10-15,59
+Fortaleza,2017-10-22,47
+Fortaleza,2017-10-29,86
+Fortaleza,2017-11-05,109
+Fortaleza,2017-11-12,68
+Fortaleza,2017-11-19,72
+Fortaleza,2017-11-26,64
+Fortaleza,2017-12-03,57
+Fortaleza,2017-12-10,65
+Fortaleza,2017-12-17,70
+Fortaleza,2017-12-24,67
+Fortaleza,2017-12-31,115
+Fortaleza,2018-01-07,117
+Fortaleza,2018-01-14,121
+Fortaleza,2018-01-21,119
+Fortaleza,2018-01-28,138
+Fortaleza,2018-02-04,135
+Fortaleza,2018-02-11,108
+Fortaleza,2018-02-18,173
+Fortaleza,2018-02-25,169
+Fortaleza,2018-03-04,155
+Fortaleza,2018-03-11,209
+Fortaleza,2018-03-18,176
+Fortaleza,2018-03-25,291
+Fortaleza,2018-04-01,391
+Fortaleza,2018-04-08,431
+Fortaleza,2018-04-15,342
+Fortaleza,2018-04-22,216
+Fortaleza,2018-04-29,173
+Fortaleza,2018-05-06,140
+Fortaleza,2018-05-13,131
+Fortaleza,2018-05-20,132
+Fortaleza,2018-05-27,95
+Fortaleza,2018-06-03,91
+Fortaleza,2018-06-10,79
+Fortaleza,2018-06-17,66
+Fortaleza,2018-06-24,55
+Fortaleza,2018-07-01,69
+Fortaleza,2018-07-08,72
+Fortaleza,2018-07-15,76
+Fortaleza,2018-07-22,84
+Fortaleza,2018-07-29,64
+Fortaleza,2018-08-05,61
+Fortaleza,2018-08-12,51
+Fortaleza,2018-08-19,43
+Fortaleza,2018-08-26,35
+Fortaleza,2018-09-02,28
+Fortaleza,2018-09-09,36
+Fortaleza,2018-09-16,41
+Fortaleza,2018-09-23,30
+Fortaleza,2018-09-30,40
+Fortaleza,2018-10-07,35
+Fortaleza,2018-10-14,32
+Fortaleza,2018-10-21,36
+Fortaleza,2018-10-28,30
+Fortaleza,2018-11-04,37
+Fortaleza,2018-11-11,36
+Fortaleza,2018-11-18,48
+Fortaleza,2018-11-25,27
+Fortaleza,2018-12-02,56
+Fortaleza,2018-12-09,50
+Fortaleza,2018-12-16,40
+Fortaleza,2018-12-23,43
+Fortaleza,2018-12-30,85
+Fortaleza,2019-01-06,87
+Fortaleza,2019-01-13,104
+Fortaleza,2019-01-20,141
+Fortaleza,2019-01-27,120
+Fortaleza,2019-02-03,110
+Fortaleza,2019-02-10,103
+Fortaleza,2019-02-17,119
+Fortaleza,2019-02-24,157
+Fortaleza,2019-03-03,187
+Fortaleza,2019-03-10,269
+Fortaleza,2019-03-17,285
+Fortaleza,2019-03-24,436
+Fortaleza,2019-03-31,670
+Fortaleza,2019-04-07,601
+Fortaleza,2019-04-14,426
+Fortaleza,2019-04-21,436
+Fortaleza,2019-04-28,392
+Fortaleza,2019-05-05,328
+Fortaleza,2019-05-12,371
+Fortaleza,2019-05-19,322
+Fortaleza,2019-05-26,288
+Fortaleza,2019-06-02,260
+Fortaleza,2019-06-09,227
+Fortaleza,2019-06-16,197
+Fortaleza,2019-06-23,176
+Fortaleza,2019-06-30,210
+Fortaleza,2019-07-07,229
+Fortaleza,2019-07-14,193
+Fortaleza,2019-07-21,212
+Fortaleza,2019-07-28,211
+Fortaleza,2019-08-04,189
+Fortaleza,2019-08-11,183
+Fortaleza,2019-08-18,153
+Fortaleza,2019-08-25,155
+Fortaleza,2019-09-01,147
+Fortaleza,2019-09-08,137
+Fortaleza,2019-09-15,156
+Fortaleza,2019-09-22,154
+Fortaleza,2019-09-29,122
+Fortaleza,2019-10-06,76
+Fortaleza,2019-10-13,81
+Fortaleza,2019-10-20,104
+Fortaleza,2019-10-27,110
+Fortaleza,2019-11-03,110
+Fortaleza,2019-11-10,86
+Fortaleza,2019-11-17,88
+Fortaleza,2019-11-24,82
+Fortaleza,2019-12-01,111
+Fortaleza,2019-12-08,91
+Fortaleza,2019-12-15,89
+Fortaleza,2019-12-22,66
+Fortaleza,2019-12-29,72
+Fortaleza,2020-01-05,167
+Fortaleza,2020-01-12,235
+Fortaleza,2020-01-19,258
+Fortaleza,2020-01-26,313
+Fortaleza,2020-02-02,405
+Fortaleza,2020-02-09,552
+Fortaleza,2020-02-16,587
+Fortaleza,2020-02-23,834
+Fortaleza,2020-03-01,736
+Fortaleza,2020-03-08,779
+Fortaleza,2020-03-15,421
+Fortaleza,2020-03-22,296
+Fortaleza,2020-03-29,403
+Fortaleza,2020-04-05,415
+Fortaleza,2020-04-12,535
+Fortaleza,2020-04-19,599
+Fortaleza,2020-04-26,591
+Fortaleza,2020-05-03,477
+Fortaleza,2020-05-10,357
+Fortaleza,2020-05-17,334
+Fortaleza,2020-05-24,297
+Fortaleza,2020-05-31,371
+Fortaleza,2020-06-07,388
+Fortaleza,2020-06-14,436
+Fortaleza,2020-06-21,490
+Fortaleza,2020-06-28,506
+Fortaleza,2020-07-05,437
+Fortaleza,2020-07-12,416
+Fortaleza,2020-07-19,338
+Fortaleza,2020-07-26,328
+Fortaleza,2020-08-02,276
+Fortaleza,2020-08-09,272
+Fortaleza,2020-08-16,293
+Fortaleza,2020-08-23,242
+Fortaleza,2020-08-30,182
+Fortaleza,2020-09-06,160
+Fortaleza,2020-09-13,162
+Fortaleza,2020-09-20,124
+Fortaleza,2020-09-27,140
+Fortaleza,2020-10-04,115
+Fortaleza,2020-10-11,116
+Fortaleza,2020-10-18,93
+Fortaleza,2020-10-25,78
+Fortaleza,2020-11-01,124
+Fortaleza,2020-11-08,107
+Fortaleza,2020-11-15,122
+Fortaleza,2020-11-22,100
+Fortaleza,2020-11-29,112
+Fortaleza,2020-12-06,105
+Fortaleza,2020-12-13,79
+Fortaleza,2020-12-20,89
+Fortaleza,2020-12-27,54
+Fortaleza,2021-01-03,123
+Fortaleza,2021-01-10,116
+Fortaleza,2021-01-17,130
+Fortaleza,2021-01-24,127
+Fortaleza,2021-01-31,164
+Fortaleza,2021-02-07,184
+Fortaleza,2021-02-14,220
+Fortaleza,2021-02-21,217
+Fortaleza,2021-02-28,244
+Fortaleza,2021-03-07,272
+Fortaleza,2021-03-14,235
+Fortaleza,2021-03-21,251
+Fortaleza,2021-03-28,258
+Fortaleza,2021-04-04,453
+Fortaleza,2021-04-11,496
+Fortaleza,2021-04-18,574
+Fortaleza,2021-04-25,751
+Fortaleza,2021-05-02,1037
+Fortaleza,2021-05-09,1368
+Fortaleza,2021-05-16,1303
+Fortaleza,2021-05-23,1414
+Fortaleza,2021-05-30,1944
+Fortaleza,2021-06-06,2084
+Fortaleza,2021-06-13,1752
+Fortaleza,2021-06-20,1697
+Fortaleza,2021-06-27,1457
+Fortaleza,2021-07-04,1380
+Fortaleza,2021-07-11,1370
+Fortaleza,2021-07-18,1158
+Fortaleza,2021-07-25,951
+Fortaleza,2021-08-01,904
+Fortaleza,2021-08-08,768
+Fortaleza,2021-08-15,722
+Fortaleza,2021-08-22,545
+Fortaleza,2021-08-29,443
+Fortaleza,2021-09-05,390
+Fortaleza,2021-09-12,401
+Fortaleza,2021-09-19,369
+Fortaleza,2021-09-26,336
+Fortaleza,2021-10-03,236
+Fortaleza,2021-10-10,270
+Fortaleza,2021-10-17,276
+Fortaleza,2021-10-24,221
+Fortaleza,2021-10-31,252
+Fortaleza,2021-11-07,195
+Fortaleza,2021-11-14,191
+Fortaleza,2021-11-21,198
+Fortaleza,2021-11-28,191
+Fortaleza,2021-12-05,279
+Fortaleza,2021-12-12,325
+Fortaleza,2021-12-19,133
+Fortaleza,2021-12-26,19
+Fortaleza,2022-01-02,210
+Fortaleza,2022-01-09,242
+Fortaleza,2022-01-16,169
+Fortaleza,2022-01-23,115
+Fortaleza,2022-01-30,138
+Fortaleza,2022-02-06,187
+Fortaleza,2022-02-13,298
+Fortaleza,2022-02-20,322
+Fortaleza,2022-02-27,439
+Fortaleza,2022-03-06,490
+Fortaleza,2022-03-13,687
+Fortaleza,2022-03-20,780
+Fortaleza,2022-03-27,989
+Fortaleza,2022-04-03,1320
+Fortaleza,2022-04-10,1501
+Fortaleza,2022-04-17,1803
+Fortaleza,2022-04-24,1776
+Fortaleza,2022-05-01,2269
+Fortaleza,2022-05-08,2604
+Fortaleza,2022-05-15,2620
+Fortaleza,2022-05-22,1754
+Fortaleza,2022-05-29,2293
+Fortaleza,2022-06-05,2289
+Fortaleza,2022-06-12,1849
+Fortaleza,2022-06-19,1710
+Fortaleza,2022-06-26,1538
+Fortaleza,2022-07-03,938
+Fortaleza,2022-07-10,747
+Fortaleza,2022-07-17,816
+Fortaleza,2022-07-24,735
+Fortaleza,2022-07-31,859
+Fortaleza,2022-08-07,605
+Fortaleza,2022-08-14,568
+Fortaleza,2022-08-21,473
+Fortaleza,2022-08-28,442
+Fortaleza,2022-09-04,451
+Fortaleza,2022-09-11,398
+Fortaleza,2022-09-18,360
+Fortaleza,2022-09-25,260
+Fortaleza,2022-10-02,297
+Fortaleza,2022-10-09,192
+Fortaleza,2022-10-16,204
+Fortaleza,2022-10-23,160
+Fortaleza,2022-10-30,159
+Fortaleza,2022-11-06,200
+Fortaleza,2022-11-13,254
+Fortaleza,2022-11-20,176
+Fortaleza,2022-11-27,173
+Fortaleza,2022-12-04,118
+Fortaleza,2022-12-11,102
+Fortaleza,2022-12-18,98
+Fortaleza,2022-12-25,140
+Fortaleza,2023-01-01,263
+Fortaleza,2023-01-08,187
+Fortaleza,2023-01-15,255
+Fortaleza,2023-01-22,270
+Fortaleza,2023-01-29,265
+Fortaleza,2023-02-05,312
+Fortaleza,2023-02-12,350
+Fortaleza,2023-02-19,506
+Fortaleza,2023-02-26,713
+Fortaleza,2023-03-05,760
+Fortaleza,2023-03-12,783
+Fortaleza,2023-03-19,730
+Fortaleza,2023-03-26,583
+Fortaleza,2023-04-02,414
+Fortaleza,2023-04-09,467
+Fortaleza,2023-04-16,458
+Fortaleza,2023-04-23,391
+Fortaleza,2023-04-30,447
+Fortaleza,2023-05-07,417
+Fortaleza,2023-05-14,342
+Fortaleza,2023-05-21,399
+Fortaleza,2023-05-28,363
+Fortaleza,2023-06-04,344
+Fortaleza,2023-06-11,316
+Fortaleza,2023-06-18,309
+Fortaleza,2023-06-25,252
+Fortaleza,2023-07-02,313
+Fortaleza,2023-07-09,302
+Fortaleza,2023-07-16,244
+Fortaleza,2023-07-23,203
+Fortaleza,2023-07-30,230
+Fortaleza,2023-08-06,191
+Fortaleza,2023-08-13,179
+Fortaleza,2023-08-20,217
+Fortaleza,2023-08-27,201
+Fortaleza,2023-09-03,208
+Fortaleza,2023-09-10,168
+Fortaleza,2023-09-17,169
+Fortaleza,2023-09-24,146
+Fortaleza,2023-10-01,174
+Fortaleza,2023-10-08,139
+Fortaleza,2023-10-15,137
+Fortaleza,2023-10-22,118
+Fortaleza,2023-10-29,118
+Fortaleza,2023-11-05,108
+Fortaleza,2023-11-12,87
+Fortaleza,2023-11-19,120
+Fortaleza,2023-11-26,99
+Fortaleza,2023-12-03,96
+Fortaleza,2023-12-10,72
+Fortaleza,2023-12-17,27
+Fortaleza,2023-12-24,34
+Fortaleza,2023-12-31,145
+Fortaleza,2024-01-07,137
+Fortaleza,2024-01-14,184
+Fortaleza,2024-01-21,211
+Fortaleza,2024-01-28,275
+Fortaleza,2024-02-04,262
+Fortaleza,2024-02-11,336
+Fortaleza,2024-02-18,449
+Fortaleza,2024-02-25,562
+Fortaleza,2024-03-03,643
+Fortaleza,2024-03-10,617
+Fortaleza,2024-03-17,597
+Fortaleza,2024-03-24,554
+Fortaleza,2024-03-31,786
+Fortaleza,2024-04-07,726
+Fortaleza,2024-04-14,551
+Fortaleza,2024-04-21,455
+Fortaleza,2024-04-28,366
+Fortaleza,2024-05-05,330
+Fortaleza,2024-05-12,292
+Fortaleza,2024-05-19,288
+Fortaleza,2024-05-26,191
+Fortaleza,2024-06-02,222
+Fortaleza,2024-06-09,236
+Fortaleza,2024-06-16,169
+Fortaleza,2024-06-23,170
+Fortaleza,2024-06-30,165
+Fortaleza,2024-07-07,155
+Fortaleza,2024-07-14,139
+Fortaleza,2024-07-21,127
+Fortaleza,2024-07-28,136
+Fortaleza,2024-08-04,145
+Fortaleza,2024-08-11,123
+Fortaleza,2024-08-18,117
+Fortaleza,2024-08-25,128
+Fortaleza,2024-09-01,96
+Fortaleza,2024-09-08,93
+Fortaleza,2024-09-15,96
+Fortaleza,2024-09-22,92
+Fortaleza,2024-09-29,67
+Fortaleza,2024-10-06,74
+Fortaleza,2024-10-13,64
+Fortaleza,2024-10-20,89
+Fortaleza,2024-10-27,90
+Fortaleza,2024-11-03,92
+Fortaleza,2024-11-10,104
+Fortaleza,2024-11-17,126
+Fortaleza,2024-11-24,99
+Fortaleza,2024-12-01,85
+Fortaleza,2024-12-08,82
+Fortaleza,2024-12-15,65
+Fortaleza,2024-12-22,42
+Fortaleza,2024-12-29,72
+Fortaleza,2025-01-05,97
+Fortaleza,2025-01-12,93
+Fortaleza,2025-01-19,130
+Fortaleza,2025-01-26,135
+Fortaleza,2025-02-02,143
+Fortaleza,2025-02-09,177
+Fortaleza,2025-02-16,165
+Fortaleza,2025-02-23,118
+Fortaleza,2025-03-02,188
+Fortaleza,2025-03-09,212
+Fortaleza,2025-03-16,281
+Fortaleza,2025-03-23,212
+Fortaleza,2025-03-30,191
+Fortaleza,2025-04-06,131
+Fortaleza,2025-04-13,149
+Fortaleza,2025-04-20,161
+Fortaleza,2025-04-27,174
+Fortaleza,2025-05-04,161
+Fortaleza,2025-05-11,186
+Fortaleza,2025-05-18,189
+Fortaleza,2025-05-25,167
+Fortaleza,2025-06-01,109
+Fortaleza,2025-06-08,103
+Fortaleza,2025-06-15,109
+Fortaleza,2025-06-22,114
+Fortaleza,2025-06-29,123
+Fortaleza,2025-07-06,127
+Fortaleza,2025-07-13,116
+Fortaleza,2025-07-20,101
+Fortaleza,2025-07-27,106
+Fortaleza,2025-08-03,97
+Fortaleza,2025-08-10,88
+Fortaleza,2025-08-17,96
+Fortaleza,2025-08-24,78
+Fortaleza,2025-08-31,84
+Fortaleza,2025-09-07,83
+Fortaleza,2025-09-14,76
+Fortaleza,2025-09-21,61
+Fortaleza,2025-09-28,80
+Fortaleza,2025-10-05,81
+Fortaleza,2025-10-12,59
+Fortaleza,2025-10-19,53
+Fortaleza,2025-10-26,45
+Fortaleza,2025-11-02,73
+Fortaleza,2025-11-09,55
+Fortaleza,2025-11-16,51
+Fortaleza,2025-11-23,44
+Fortaleza,2025-11-30,76
+Fortaleza,2025-12-07,76
+Fortaleza,2025-12-14,51
+Fortaleza,2025-12-21,46
+Fortaleza,2025-12-28,56
+Fortaleza,2026-01-04,70
+Fortaleza,2026-01-11,61
+Fortaleza,2026-01-18,70
+Fortaleza,2026-01-25,73
+Fortaleza,2026-02-01,98
+Fortaleza,2026-02-08,106
+Fortaleza,2026-02-15,127
+Fortaleza,2026-02-22,110
+Fortaleza,2026-03-01,131
+Fortaleza,2026-03-08,99
+Fortaleza,2026-03-15,63
+Fortaleza,2026-03-22,54
+Fortaleza,2026-03-29,61
+Fortaleza,2026-04-05,58
+Fortaleza,2026-04-12,66
+Fortaleza,2026-04-19,90
+Fortaleza,2026-04-26,92
+Fortaleza,2026-05-03,119
+Fortaleza,2026-05-10,125
+Fortaleza,2026-05-17,166
+Fortaleza,2026-05-24,245
+Fortaleza,2026-05-31,254
+Fortaleza,2026-06-07,285
+Fortaleza,2026-06-14,280
+Fortaleza,2026-06-21,260
+Fortaleza,2026-06-28,236
+Fortaleza,2026-07-05,256
+Fortaleza,2026-07-12,248
+Fortaleza,2026-07-19,274
+Fortaleza,2026-07-26,258
+Fortaleza,2026-08-02,233
+Fortaleza,2026-08-09,240
+Fortaleza,2026-08-16,238
+Fortaleza,2026-08-23,201
+Fortaleza,2026-08-30,194
+Fortaleza,2026-09-06,151
+Fortaleza,2026-09-13,180
+Fortaleza,2026-09-20,145
+Fortaleza,2026-09-27,126
+Fortaleza,2026-10-04,120
+Fortaleza,2026-10-11,117
+Recife,2010-01-03,32
+Recife,2010-01-10,28
+Recife,2010-01-17,34
+Recife,2010-01-24,32
+Recife,2010-01-31,62
+Recife,2010-02-07,37
+Recife,2010-02-14,63
+Recife,2010-02-21,84
+Recife,2010-02-28,113
+Recife,2010-03-07,124
+Recife,2010-03-14,136
+Recife,2010-03-21,134
+Recife,2010-03-28,154
+Recife,2010-04-04,203
+Recife,2010-04-11,222
+Recife,2010-04-18,281
+Recife,2010-04-25,375
+Recife,2010-05-02,417
+Recife,2010-05-09,621
+Recife,2010-05-16,698
+Recife,2010-05-23,918
+Recife,2010-05-30,1157
+Recife,2010-06-06,1078
+Recife,2010-06-13,889
+Recife,2010-06-20,1023
+Recife,2010-06-27,1305
+Recife,2010-07-04,1118
+Recife,2010-07-11,1029
+Recife,2010-07-18,1042
+Recife,2010-07-25,862
+Recife,2010-08-01,757
+Recife,2010-08-08,650
+Recife,2010-08-15,450
+Recife,2010-08-22,370
+Recife,2010-08-29,255
+Recife,2010-09-05,271
+Recife,2010-09-12,187
+Recife,2010-09-19,175
+Recife,2010-09-26,129
+Recife,2010-10-03,98
+Recife,2010-10-10,95
+Recife,2010-10-17,105
+Recife,2010-10-24,84
+Recife,2010-10-31,83
+Recife,2010-11-07,78
+Recife,2010-11-14,90
+Recife,2010-11-21,73
+Recife,2010-11-28,65
+Recife,2010-12-05,79
+Recife,2010-12-12,72
+Recife,2010-12-19,71
+Recife,2010-12-26,104
+Recife,2011-01-02,46
+Recife,2011-01-09,61
+Recife,2011-01-16,46
+Recife,2011-01-23,58
+Recife,2011-01-30,97
+Recife,2011-02-06,114
+Recife,2011-02-13,148
+Recife,2011-02-20,130
+Recife,2011-02-27,146
+Recife,2011-03-06,179
+Recife,2011-03-13,222
+Recife,2011-03-20,234
+Recife,2011-03-27,287
+Recife,2011-04-03,222
+Recife,2011-04-10,220
+Recife,2011-04-17,249
+Recife,2011-04-24,225
+Recife,2011-05-01,261
+Recife,2011-05-08,316
+Recife,2011-05-15,293
+Recife,2011-05-22,291
+Recife,2011-05-29,347
+Recife,2011-06-05,315
+Recife,2011-06-12,244
+Recife,2011-06-19,243
+Recife,2011-06-26,244
+Recife,2011-07-03,228
+Recife,2011-07-10,221
+Recife,2011-07-17,216
+Recife,2011-07-24,204
+Recife,2011-07-31,253
+Recife,2011-08-07,247
+Recife,2011-08-14,235
+Recife,2011-08-21,204
+Recife,2011-08-28,172
+Recife,2011-09-04,216
+Recife,2011-09-11,187
+Recife,2011-09-18,221
+Recife,2011-09-25,213
+Recife,2011-10-02,205
+Recife,2011-10-09,262
+Recife,2011-10-16,222
+Recife,2011-10-23,235
+Recife,2011-10-30,293
+Recife,2011-11-06,319
+Recife,2011-11-13,354
+Recife,2011-11-20,344
+Recife,2011-11-27,412
+Recife,2011-12-04,425
+Recife,2011-12-11,509
+Recife,2011-12-18,449
+Recife,2011-12-25,423
+Recife,2012-01-01,786
+Recife,2012-01-08,614
+Recife,2012-01-15,599
+Recife,2012-01-22,638
+Recife,2012-01-29,785
+Recife,2012-02-05,901
+Recife,2012-02-12,749
+Recife,2012-02-19,959
+Recife,2012-02-26,1131
+Recife,2012-03-04,1082
+Recife,2012-03-11,1217
+Recife,2012-03-18,1180
+Recife,2012-03-25,860
+Recife,2012-04-01,857
+Recife,2012-04-08,882
+Recife,2012-04-15,702
+Recife,2012-04-22,531
+Recife,2012-04-29,514
+Recife,2012-05-06,365
+Recife,2012-05-13,315
+Recife,2012-05-20,301
+Recife,2012-05-27,255
+Recife,2012-06-03,187
+Recife,2012-06-10,307
+Recife,2012-06-17,197
+Recife,2012-06-24,164
+Recife,2012-07-01,152
+Recife,2012-07-08,156
+Recife,2012-07-15,167
+Recife,2012-07-22,142
+Recife,2012-07-29,99
+Recife,2012-08-05,84
+Recife,2012-08-12,77
+Recife,2012-08-19,145
+Recife,2012-08-26,69
+Recife,2012-09-02,53
+Recife,2012-09-09,64
+Recife,2012-09-16,60
+Recife,2012-09-23,36
+Recife,2012-09-30,41
+Recife,2012-10-07,37
+Recife,2012-10-14,37
+Recife,2012-10-21,52
+Recife,2012-10-28,50
+Recife,2012-11-04,39
+Recife,2012-11-11,39
+Recife,2012-11-18,45
+Recife,2012-11-25,27
+Recife,2012-12-02,34
+Recife,2012-12-09,46
+Recife,2012-12-16,27
+Recife,2012-12-23,29
+Recife,2012-12-30,46
+Recife,2013-01-06,51
+Recife,2013-01-13,56
+Recife,2013-01-20,51
+Recife,2013-01-27,49
+Recife,2013-02-03,55
+Recife,2013-02-10,79
+Recife,2013-02-17,77
+Recife,2013-02-24,101
+Recife,2013-03-03,94
+Recife,2013-03-10,113
+Recife,2013-03-17,122
+Recife,2013-03-24,141
+Recife,2013-03-31,228
+Recife,2013-04-07,227
+Recife,2013-04-14,233
+Recife,2013-04-21,268
+Recife,2013-04-28,234
+Recife,2013-05-05,262
+Recife,2013-05-12,196
+Recife,2013-05-19,183
+Recife,2013-05-26,180
+Recife,2013-06-02,164
+Recife,2013-06-09,123
+Recife,2013-06-16,90
+Recife,2013-06-23,91
+Recife,2013-06-30,94
+Recife,2013-07-07,55
+Recife,2013-07-14,76
+Recife,2013-07-21,84
+Recife,2013-07-28,88
+Recife,2013-08-04,78
+Recife,2013-08-11,54
+Recife,2013-08-18,73
+Recife,2013-08-25,70
+Recife,2013-09-01,33
+Recife,2013-09-08,49
+Recife,2013-09-15,47
+Recife,2013-09-22,52
+Recife,2013-09-29,80
+Recife,2013-10-06,65
+Recife,2013-10-13,40
+Recife,2013-10-20,84
+Recife,2013-10-27,51
+Recife,2013-11-03,54
+Recife,2013-11-10,42
+Recife,2013-11-17,71
+Recife,2013-11-24,41
+Recife,2013-12-01,52
+Recife,2013-12-08,46
+Recife,2013-12-15,35
+Recife,2013-12-22,39
+Recife,2013-12-29,34
+Recife,2014-01-05,42
+Recife,2014-01-12,43
+Recife,2014-01-19,72
+Recife,2014-01-26,62
+Recife,2014-02-02,52
+Recife,2014-02-09,63
+Recife,2014-02-16,68
+Recife,2014-02-23,56
+Recife,2014-03-02,56
+Recife,2014-03-09,72
+Recife,2014-03-16,70
+Recife,2014-03-23,60
+Recife,2014-03-30,59
+Recife,2014-04-06,79
+Recife,2014-04-13,57
+Recife,2014-04-20,87
+Recife,2014-04-27,84
+Recife,2014-05-04,144
+Recife,2014-05-11,133
+Recife,2014-05-18,126
+Recife,2014-05-25,121
+Recife,2014-06-01,172
+Recife,2014-06-08,120
+Recife,2014-06-15,86
+Recife,2014-06-22,80
+Recife,2014-06-29,81
+Recife,2014-07-06,107
+Recife,2014-07-13,69
+Recife,2014-07-20,89
+Recife,2014-07-27,66
+Recife,2014-08-03,63
+Recife,2014-08-10,68
+Recife,2014-08-17,47
+Recife,2014-08-24,37
+Recife,2014-08-31,75
+Recife,2014-09-07,63
+Recife,2014-09-14,68
+Recife,2014-09-21,65
+Recife,2014-09-28,50
+Recife,2014-10-05,68
+Recife,2014-10-12,62
+Recife,2014-10-19,81
+Recife,2014-10-26,58
+Recife,2014-11-02,90
+Recife,2014-11-09,81
+Recife,2014-11-16,116
+Recife,2014-11-23,135
+Recife,2014-11-30,137
+Recife,2014-12-07,179
+Recife,2014-12-14,179
+Recife,2014-12-21,149
+Recife,2014-12-28,117
+Recife,2015-01-04,355
+Recife,2015-01-11,461
+Recife,2015-01-18,515
+Recife,2015-01-25,578
+Recife,2015-02-01,590
+Recife,2015-02-08,543
+Recife,2015-02-15,646
+Recife,2015-02-22,892
+Recife,2015-03-01,1397
+Recife,2015-03-08,1576
+Recife,2015-03-15,1781
+Recife,2015-03-22,1791
+Recife,2015-03-29,1959
+Recife,2015-04-05,1602
+Recife,2015-04-12,1547
+Recife,2015-04-19,1661
+Recife,2015-04-26,1199
+Recife,2015-05-03,1020
+Recife,2015-05-10,812
+Recife,2015-05-17,655
+Recife,2015-05-24,450
+Recife,2015-05-31,517
+Recife,2015-06-07,525
+Recife,2015-06-14,406
+Recife,2015-06-21,386
+Recife,2015-06-28,535
+Recife,2015-07-05,554
+Recife,2015-07-12,281
+Recife,2015-07-19,443
+Recife,2015-07-26,301
+Recife,2015-08-02,430
+Recife,2015-08-09,307
+Recife,2015-08-16,531
+Recife,2015-08-23,604
+Recife,2015-08-30,535
+Recife,2015-09-06,471
+Recife,2015-09-13,252
+Recife,2015-09-20,344
+Recife,2015-09-27,508
+Recife,2015-10-04,560
+Recife,2015-10-11,588
+Recife,2015-10-18,655
+Recife,2015-10-25,619
+Recife,2015-11-01,925
+Recife,2015-11-08,1071
+Recife,2015-11-15,1133
+Recife,2015-11-22,1094
+Recife,2015-11-29,1340
+Recife,2015-12-06,1125
+Recife,2015-12-13,967
+Recife,2015-12-20,787
+Recife,2015-12-27,537
+Recife,2016-01-03,1245
+Recife,2016-01-10,1438
+Recife,2016-01-17,1317
+Recife,2016-01-24,1682
+Recife,2016-01-31,1879
+Recife,2016-02-07,2044
+Recife,2016-02-14,2072
+Recife,2016-02-21,1578
+Recife,2016-02-28,1267
+Recife,2016-03-06,985
+Recife,2016-03-13,786
+Recife,2016-03-20,757
+Recife,2016-03-27,606
+Recife,2016-04-03,621
+Recife,2016-04-10,482
+Recife,2016-04-17,487
+Recife,2016-04-24,341
+Recife,2016-05-01,312
+Recife,2016-05-08,356
+Recife,2016-05-15,353
+Recife,2016-05-22,263
+Recife,2016-05-29,236
+Recife,2016-06-05,297
+Recife,2016-06-12,238
+Recife,2016-06-19,226
+Recife,2016-06-26,186
+Recife,2016-07-03,168
+Recife,2016-07-10,133
+Recife,2016-07-17,95
+Recife,2016-07-24,112
+Recife,2016-07-31,123
+Recife,2016-08-07,139
+Recife,2016-08-14,122
+Recife,2016-08-21,102
+Recife,2016-08-28,71
+Recife,2016-09-04,76
+Recife,2016-09-11,96
+Recife,2016-09-18,75
+Recife,2016-09-25,94
+Recife,2016-10-02,90
+Recife,2016-10-09,80
+Recife,2016-10-16,85
+Recife,2016-10-23,73
+Recife,2016-10-30,61
+Recife,2016-11-06,68
+Recife,2016-11-13,72
+Recife,2016-11-20,71
+Recife,2016-11-27,57
+Recife,2016-12-04,69
+Recife,2016-12-11,67
+Recife,2016-12-18,64
+Recife,2016-12-25,404
+Recife,2017-01-01,60
+Recife,2017-01-08,84
+Recife,2017-01-15,53
+Recife,2017-01-22,63
+Recife,2017-01-29,83
+Recife,2017-02-05,107
+Recife,2017-02-12,109
+Recife,2017-02-19,81
+Recife,2017-02-26,69
+Recife,2017-03-05,116
+Recife,2017-03-12,95
+Recife,2017-03-19,131
+Recife,2017-03-26,116
+Recife,2017-04-02,97
+Recife,2017-04-09,61
+Recife,2017-04-16,118
+Recife,2017-04-23,74
+Recife,2017-04-30,91
+Recife,2017-05-07,106
+Recife,2017-05-14,95
+Recife,2017-05-21,73
+Recife,2017-05-28,70
+Recife,2017-06-04,114
+Recife,2017-06-11,91
+Recife,2017-06-18,63
+Recife,2017-06-25,67
+Recife,2017-07-02,46
+Recife,2017-07-09,50
+Recife,2017-07-16,57
+Recife,2017-07-23,54
+Recife,2017-07-30,90
+Recife,2017-08-06,90
+Recife,2017-08-13,63
+Recife,2017-08-20,61
+Recife,2017-08-27,55
+Recife,2017-09-03,63
+Recife,2017-09-10,56
+Recife,2017-09-17,41
+Recife,2017-09-24,111
+Recife,2017-10-01,43
+Recife,2017-10-08,53
+Recife,2017-10-15,50
+Recife,2017-10-22,50
+Recife,2017-10-29,56
+Recife,2017-11-05,46
+Recife,2017-11-12,26
+Recife,2017-11-19,47
+Recife,2017-11-26,33
+Recife,2017-12-03,43
+Recife,2017-12-10,39
+Recife,2017-12-17,38
+Recife,2017-12-24,39
+Recife,2017-12-31,44
+Recife,2018-01-07,26
+Recife,2018-01-14,38
+Recife,2018-01-21,39
+Recife,2018-01-28,55
+Recife,2018-02-04,41
+Recife,2018-02-11,63
+Recife,2018-02-18,58
+Recife,2018-02-25,78
+Recife,2018-03-04,75
+Recife,2018-03-11,77
+Recife,2018-03-18,73
+Recife,2018-03-25,86
+Recife,2018-04-01,129
+Recife,2018-04-08,138
+Recife,2018-04-15,148
+Recife,2018-04-22,141
+Recife,2018-04-29,143
+Recife,2018-05-06,181
+Recife,2018-05-13,127
+Recife,2018-05-20,98
+Recife,2018-05-27,109
+Recife,2018-06-03,120
+Recife,2018-06-10,113
+Recife,2018-06-17,87
+Recife,2018-06-24,82
+Recife,2018-07-01,109
+Recife,2018-07-08,77
+Recife,2018-07-15,101
+Recife,2018-07-22,96
+Recife,2018-07-29,93
+Recife,2018-08-05,70
+Recife,2018-08-12,72
+Recife,2018-08-19,95
+Recife,2018-08-26,57
+Recife,2018-09-02,53
+Recife,2018-09-09,87
+Recife,2018-09-16,58
+Recife,2018-09-23,57
+Recife,2018-09-30,70
+Recife,2018-10-07,48
+Recife,2018-10-14,57
+Recife,2018-10-21,76
+Recife,2018-10-28,50
+Recife,2018-11-04,73
+Recife,2018-11-11,51
+Recife,2018-11-18,60
+Recife,2018-11-25,60
+Recife,2018-12-02,71
+Recife,2018-12-09,62
+Recife,2018-12-16,36
+Recife,2018-12-23,37
+Recife,2018-12-30,67
+Recife,2019-01-06,45
+Recife,2019-01-13,37
+Recife,2019-01-20,48
+Recife,2019-01-27,45
+Recife,2019-02-03,75
+Recife,2019-02-10,122
+Recife,2019-02-17,85
+Recife,2019-02-24,96
+Recife,2019-03-03,102
+Recife,2019-03-10,134
+Recife,2019-03-17,115
+Recife,2019-03-24,158
+Recife,2019-03-31,166
+Recife,2019-04-07,216
+Recife,2019-04-14,218
+Recife,2019-04-21,230
+Recife,2019-04-28,319
+Recife,2019-05-05,289
+Recife,2019-05-12,344
+Recife,2019-05-19,363
+Recife,2019-05-26,340
+Recife,2019-06-02,314
+Recife,2019-06-09,279
+Recife,2019-06-16,263
+Recife,2019-06-23,301
+Recife,2019-06-30,327
+Recife,2019-07-07,329
+Recife,2019-07-14,332
+Recife,2019-07-21,247
+Recife,2019-07-28,252
+Recife,2019-08-04,266
+Recife,2019-08-11,266
+Recife,2019-08-18,371
+Recife,2019-08-25,254
+Recife,2019-09-01,273
+Recife,2019-09-08,315
+Recife,2019-09-15,255
+Recife,2019-09-22,252
+Recife,2019-09-29,269
+Recife,2019-10-06,234
+Recife,2019-10-13,231
+Recife,2019-10-20,156
+Recife,2019-10-27,179
+Recife,2019-11-03,159
+Recife,2019-11-10,149
+Recife,2019-11-17,107
+Recife,2019-11-24,81
+Recife,2019-12-01,83
+Recife,2019-12-08,74
+Recife,2019-12-15,62
+Recife,2019-12-22,41
+Recife,2019-12-29,37
+Recife,2020-01-05,80
+Recife,2020-01-12,77
+Recife,2020-01-19,75
+Recife,2020-01-26,57
+Recife,2020-02-02,66
+Recife,2020-02-09,76
+Recife,2020-02-16,65
+Recife,2020-02-23,87
+Recife,2020-03-01,94
+Recife,2020-03-08,68
+Recife,2020-03-15,46
+Recife,2020-03-22,23
+Recife,2020-03-29,20
+Recife,2020-04-05,23
+Recife,2020-04-12,33
+Recife,2020-04-19,20
+Recife,2020-04-26,28
+Recife,2020-05-03,26
+Recife,2020-05-10,38
+Recife,2020-05-17,30
+Recife,2020-05-24,45
+Recife,2020-05-31,83
+Recife,2020-06-07,104
+Recife,2020-06-14,131
+Recife,2020-06-21,160
+Recife,2020-06-28,206
+Recife,2020-07-05,208
+Recife,2020-07-12,189
+Recife,2020-07-19,232
+Recife,2020-07-26,175
+Recife,2020-08-02,156
+Recife,2020-08-09,145
+Recife,2020-08-16,140
+Recife,2020-08-23,124
+Recife,2020-08-30,131
+Recife,2020-09-06,136
+Recife,2020-09-13,119
+Recife,2020-09-20,133
+Recife,2020-09-27,102
+Recife,2020-10-04,80
+Recife,2020-10-11,74
+Recife,2020-10-18,111
+Recife,2020-10-25,79
+Recife,2020-11-01,71
+Recife,2020-11-08,71
+Recife,2020-11-15,50
+Recife,2020-11-22,39
+Recife,2020-11-29,27
+Recife,2020-12-06,41
+Recife,2020-12-13,47
+Recife,2020-12-20,32
+Recife,2020-12-27,21
+Recife,2021-01-03,39
+Recife,2021-01-10,33
+Recife,2021-01-17,46
+Recife,2021-01-24,57
+Recife,2021-01-31,63
+Recife,2021-02-07,60
+Recife,2021-02-14,56
+Recife,2021-02-21,56
+Recife,2021-02-28,72
+Recife,2021-03-07,94
+Recife,2021-03-14,71
+Recife,2021-03-21,86
+Recife,2021-03-28,125
+Recife,2021-04-04,160
+Recife,2021-04-11,182
+Recife,2021-04-18,288
+Recife,2021-04-25,355
+Recife,2021-05-02,445
+Recife,2021-05-09,672
+Recife,2021-05-16,923
+Recife,2021-05-23,1011
+Recife,2021-05-30,1010
+Recife,2021-06-06,847
+Recife,2021-06-13,671
+Recife,2021-06-20,666
+Recife,2021-06-27,616
+Recife,2021-07-04,562
+Recife,2021-07-11,499
+Recife,2021-07-18,417
+Recife,2021-07-25,390
+Recife,2021-08-01,353
+Recife,2021-08-08,310
+Recife,2021-08-15,256
+Recife,2021-08-22,295
+Recife,2021-08-29,201
+Recife,2021-09-05,220
+Recife,2021-09-12,152
+Recife,2021-09-19,111
+Recife,2021-09-26,101
+Recife,2021-10-03,97
+Recife,2021-10-10,105
+Recife,2021-10-17,83
+Recife,2021-10-24,86
+Recife,2021-10-31,57
+Recife,2021-11-07,62
+Recife,2021-11-14,42
+Recife,2021-11-21,47
+Recife,2021-11-28,53
+Recife,2021-12-05,31
+Recife,2021-12-12,48
+Recife,2021-12-19,9
+Recife,2021-12-26,2
+Recife,2022-01-02,31
+Recife,2022-01-09,24
+Recife,2022-01-16,37
+Recife,2022-01-23,35
+Recife,2022-01-30,25
+Recife,2022-02-06,30
+Recife,2022-02-13,27
+Recife,2022-02-20,37
+Recife,2022-02-27,43
+Recife,2022-03-06,34
+Recife,2022-03-13,57
+Recife,2022-03-20,48
+Recife,2022-03-27,66
+Recife,2022-04-03,78
+Recife,2022-04-10,69
+Recife,2022-04-17,77
+Recife,2022-04-24,93
+Recife,2022-05-01,101
+Recife,2022-05-08,115
+Recife,2022-05-15,104
+Recife,2022-05-22,104
+Recife,2022-05-29,109
+Recife,2022-06-05,151
+Recife,2022-06-12,126
+Recife,2022-06-19,90
+Recife,2022-06-26,126
+Recife,2022-07-03,114
+Recife,2022-07-10,114
+Recife,2022-07-17,111
+Recife,2022-07-24,122
+Recife,2022-07-31,157
+Recife,2022-08-07,150
+Recife,2022-08-14,116
+Recife,2022-08-21,106
+Recife,2022-08-28,104
+Recife,2022-09-04,76
+Recife,2022-09-11,77
+Recife,2022-09-18,59
+Recife,2022-09-25,56
+Recife,2022-10-02,55
+Recife,2022-10-09,59
+Recife,2022-10-16,58
+Recife,2022-10-23,52
+Recife,2022-10-30,59
+Recife,2022-11-06,25
+Recife,2022-11-13,26
+Recife,2022-11-20,10
+Recife,2022-11-27,25
+Recife,2022-12-04,19
+Recife,2022-12-11,8
+Recife,2022-12-18,7
+Recife,2022-12-25,33
+Recife,2023-01-01,70
+Recife,2023-01-08,56
+Recife,2023-01-15,78
+Recife,2023-01-22,65
+Recife,2023-01-29,77
+Recife,2023-02-05,50
+Recife,2023-02-12,74
+Recife,2023-02-19,102
+Recife,2023-02-26,109
+Recife,2023-03-05,191
+Recife,2023-03-12,251
+Recife,2023-03-19,206
+Recife,2023-03-26,177
+Recife,2023-04-02,140
+Recife,2023-04-09,144
+Recife,2023-04-16,133
+Recife,2023-04-23,117
+Recife,2023-04-30,107
+Recife,2023-05-07,96
+Recife,2023-05-14,96
+Recife,2023-05-21,64
+Recife,2023-05-28,77
+Recife,2023-06-04,56
+Recife,2023-06-11,77
+Recife,2023-06-18,54
+Recife,2023-06-25,64
+Recife,2023-07-02,86
+Recife,2023-07-09,89
+Recife,2023-07-16,93
+Recife,2023-07-23,80
+Recife,2023-07-30,136
+Recife,2023-08-06,112
+Recife,2023-08-13,115
+Recife,2023-08-20,108
+Recife,2023-08-27,88
+Recife,2023-09-03,80
+Recife,2023-09-10,91
+Recife,2023-09-17,88
+Recife,2023-09-24,92
+Recife,2023-10-01,73
+Recife,2023-10-08,93
+Recife,2023-10-15,111
+Recife,2023-10-22,61
+Recife,2023-10-29,56
+Recife,2023-11-05,60
+Recife,2023-11-12,43
+Recife,2023-11-19,61
+Recife,2023-11-26,56
+Recife,2023-12-03,32
+Recife,2023-12-10,32
+Recife,2023-12-17,31
+Recife,2023-12-24,42
+Recife,2023-12-31,93
+Recife,2024-01-07,85
+Recife,2024-01-14,90
+Recife,2024-01-21,120
+Recife,2024-01-28,164
+Recife,2024-02-04,242
+Recife,2024-02-11,472
+Recife,2024-02-18,765
+Recife,2024-02-25,966
+Recife,2024-03-03,960
+Recife,2024-03-10,904
+Recife,2024-03-17,808
+Recife,2024-03-24,544
+Recife,2024-03-31,640
+Recife,2024-04-07,599
+Recife,2024-04-14,560
+Recife,2024-04-21,496
+Recife,2024-04-28,353
+Recife,2024-05-05,335
+Recife,2024-05-12,349
+Recife,2024-05-19,317
+Recife,2024-05-26,334
+Recife,2024-06-02,310
+Recife,2024-06-09,352
+Recife,2024-06-16,294
+Recife,2024-06-23,359
+Recife,2024-06-30,308
+Recife,2024-07-07,231
+Recife,2024-07-14,187
+Recife,2024-07-21,207
+Recife,2024-07-28,181
+Recife,2024-08-04,148
+Recife,2024-08-11,170
+Recife,2024-08-18,177
+Recife,2024-08-25,112
+Recife,2024-09-01,123
+Recife,2024-09-08,105
+Recife,2024-09-15,123
+Recife,2024-09-22,110
+Recife,2024-09-29,131
+Recife,2024-10-06,146
+Recife,2024-10-13,130
+Recife,2024-10-20,147
+Recife,2024-10-27,193
+Recife,2024-11-03,173
+Recife,2024-11-10,181
+Recife,2024-11-17,141
+Recife,2024-11-24,141
+Recife,2024-12-01,112
+Recife,2024-12-08,147
+Recife,2024-12-15,120
+Recife,2024-12-22,121
+Recife,2024-12-29,162
+Recife,2025-01-05,208
+Recife,2025-01-12,207
+Recife,2025-01-19,175
+Recife,2025-01-26,189
+Recife,2025-02-02,218
+Recife,2025-02-09,243
+Recife,2025-02-16,255
+Recife,2025-02-23,200
+Recife,2025-03-02,184
+Recife,2025-03-09,286
+Recife,2025-03-16,311
+Recife,2025-03-23,329
+Recife,2025-03-30,321
+Recife,2025-04-06,281
+Recife,2025-04-13,240
+Recife,2025-04-20,269
+Recife,2025-04-27,251
+Recife,2025-05-04,261
+Recife,2025-05-11,203
+Recife,2025-05-18,213
+Recife,2025-05-25,266
+Recife,2025-06-01,225
+Recife,2025-06-08,247
+Recife,2025-06-15,210
+Recife,2025-06-22,252
+Recife,2025-06-29,316
+Recife,2025-07-06,351
+Recife,2025-07-13,350
+Recife,2025-07-20,364
+Recife,2025-07-27,413
+Recife,2025-08-03,442
+Recife,2025-08-10,449
+Recife,2025-08-17,453
+Recife,2025-08-24,440
+Recife,2025-08-31,416
+Recife,2025-09-07,414
+Recife,2025-09-14,424
+Recife,2025-09-21,354
+Recife,2025-09-28,330
+Recife,2025-10-05,324
+Recife,2025-10-12,296
+Recife,2025-10-19,325
+Recife,2025-10-26,276
+Recife,2025-11-02,277
+Recife,2025-11-09,264
+Recife,2025-11-16,205
+Recife,2025-11-23,239
+Recife,2025-11-30,275
+Recife,2025-12-07,207
+Recife,2025-12-14,174
+Recife,2025-12-21,117
+Recife,2025-12-28,195
+Recife,2026-01-04,240
+Recife,2026-01-11,186
+Recife,2026-01-18,214
+Recife,2026-01-25,214
+Recife,2026-02-01,273
+Recife,2026-02-08,261
+Recife,2026-02-15,384
+Recife,2026-02-22,309
+Recife,2026-03-01,273
+Recife,2026-03-08,226
+Recife,2026-03-15,202
+Recife,2026-03-22,164
+Recife,2026-03-29,195
+Recife,2026-04-05,243
+Recife,2026-04-12,210
+Recife,2026-04-19,221
+Recife,2026-04-26,203
+Recife,2026-05-03,239
+Recife,2026-05-10,265
+Recife,2026-05-17,295
+Recife,2026-05-24,278
+Recife,2026-05-31,323
+Recife,2026-06-07,358
+Recife,2026-06-14,323
+Recife,2026-06-21,253
+Recife,2026-06-28,366
+Recife,2026-07-05,347
+Recife,2026-07-12,303
+Recife,2026-07-19,313
+Recife,2026-07-26,319
+Recife,2026-08-02,319
+Recife,2026-08-09,305
+Recife,2026-08-16,285
+Recife,2026-08-23,258
+Recife,2026-08-30,266
+Recife,2026-09-06,267
+Recife,2026-09-13,258
+Recife,2026-09-20,250
+Recife,2026-09-27,207
+Recife,2026-10-04,188
+Recife,2026-10-11,179
+Brasília,2010-01-03,147
+Brasília,2010-01-10,275
+Brasília,2010-01-17,356
+Brasília,2010-01-24,461
+Brasília,2010-01-31,574
+Brasília,2010-02-07,625
+Brasília,2010-02-14,828
+Brasília,2010-02-21,1127
+Brasília,2010-02-28,1232
+Brasília,2010-03-07,1072
+Brasília,2010-03-14,1184
+Brasília,2010-03-21,1116
+Brasília,2010-03-28,1042
+Brasília,2010-04-04,1193
+Brasília,2010-04-11,1022
+Brasília,2010-04-18,878
+Brasília,2010-04-25,969
+Brasília,2010-05-02,1095
+Brasília,2010-05-09,864
+Brasília,2010-05-16,750
+Brasília,2010-05-23,683
+Brasília,2010-05-30,460
+Brasília,2010-06-06,282
+Brasília,2010-06-13,237
+Brasília,2010-06-20,150
+Brasília,2010-06-27,147
+Brasília,2010-07-04,108
+Brasília,2010-07-11,106
+Brasília,2010-07-18,88
+Brasília,2010-07-25,69
+Brasília,2010-08-01,73
+Brasília,2010-08-08,72
+Brasília,2010-08-15,49
+Brasília,2010-08-22,55
+Brasília,2010-08-29,39
+Brasília,2010-09-05,58
+Brasília,2010-09-12,69
+Brasília,2010-09-19,92
+Brasília,2010-09-26,111
+Brasília,2010-10-03,79
+Brasília,2010-10-10,60
+Brasília,2010-10-17,56
+Brasília,2010-10-24,52
+Brasília,2010-10-31,57
+Brasília,2010-11-07,36
+Brasília,2010-11-14,49
+Brasília,2010-11-21,35
+Brasília,2010-11-28,46
+Brasília,2010-12-05,49
+Brasília,2010-12-12,56
+Brasília,2010-12-19,62
+Brasília,2010-12-26,91
+Brasília,2011-01-02,99
+Brasília,2011-01-09,116
+Brasília,2011-01-16,155
+Brasília,2011-01-23,140
+Brasília,2011-01-30,179
+Brasília,2011-02-06,192
+Brasília,2011-02-13,190
+Brasília,2011-02-20,195
+Brasília,2011-02-27,221
+Brasília,2011-03-06,270
+Brasília,2011-03-13,264
+Brasília,2011-03-20,299
+Brasília,2011-03-27,311
+Brasília,2011-04-03,290
+Brasília,2011-04-10,307
+Brasília,2011-04-17,262
+Brasília,2011-04-24,266
+Brasília,2011-05-01,278
+Brasília,2011-05-08,271
+Brasília,2011-05-15,212
+Brasília,2011-05-22,155
+Brasília,2011-05-29,110
+Brasília,2011-06-05,101
+Brasília,2011-06-12,87
+Brasília,2011-06-19,70
+Brasília,2011-06-26,41
+Brasília,2011-07-03,56
+Brasília,2011-07-10,58
+Brasília,2011-07-17,69
+Brasília,2011-07-24,74
+Brasília,2011-07-31,72
+Brasília,2011-08-07,63
+Brasília,2011-08-14,55
+Brasília,2011-08-21,66
+Brasília,2011-08-28,79
+Brasília,2011-09-04,58
+Brasília,2011-09-11,78
+Brasília,2011-09-18,93
+Brasília,2011-09-25,97
+Brasília,2011-10-02,76
+Brasília,2011-10-09,90
+Brasília,2011-10-16,74
+Brasília,2011-10-23,70
+Brasília,2011-10-30,86
+Brasília,2011-11-06,83
+Brasília,2011-11-13,64
+Brasília,2011-11-20,64
+Brasília,2011-11-27,67
+Brasília,2011-12-04,108
+Brasília,2011-12-11,86
+Brasília,2011-12-18,56
+Brasília,2011-12-25,76
+Brasília,2012-01-01,121
+Brasília,2012-01-08,100
+Brasília,2012-01-15,105
+Brasília,2012-01-22,84
+Brasília,2012-01-29,91
+Brasília,2012-02-05,104
+Brasília,2012-02-12,66
+Brasília,2012-02-19,102
+Brasília,2012-02-26,115
+Brasília,2012-03-04,121
+Brasília,2012-03-11,122
+Brasília,2012-03-18,99
+Brasília,2012-03-25,126
+Brasília,2012-04-01,96
+Brasília,2012-04-08,125
+Brasília,2012-04-15,120
+Brasília,2012-04-22,98
+Brasília,2012-04-29,109
+Brasília,2012-05-06,129
+Brasília,2012-05-13,95
+Brasília,2012-05-20,89
+Brasília,2012-05-27,85
+Brasília,2012-06-03,74
+Brasília,2012-06-10,87
+Brasília,2012-06-17,63
+Brasília,2012-06-24,49
+Brasília,2012-07-01,63
+Brasília,2012-07-08,58
+Brasília,2012-07-15,53
+Brasília,2012-07-22,50
+Brasília,2012-07-29,49
+Brasília,2012-08-05,36
+Brasília,2012-08-12,44
+Brasília,2012-08-19,43
+Brasília,2012-08-26,42
+Brasília,2012-09-02,49
+Brasília,2012-09-09,56
+Brasília,2012-09-16,47
+Brasília,2012-09-23,47
+Brasília,2012-09-30,41
+Brasília,2012-10-07,48
+Brasília,2012-10-14,62
+Brasília,2012-10-21,28
+Brasília,2012-10-28,32
+Brasília,2012-11-04,35
+Brasília,2012-11-11,34
+Brasília,2012-11-18,54
+Brasília,2012-11-25,58
+Brasília,2012-12-02,39
+Brasília,2012-12-09,51
+Brasília,2012-12-16,56
+Brasília,2012-12-23,76
+Brasília,2012-12-30,226
+Brasília,2013-01-06,210
+Brasília,2013-01-13,207
+Brasília,2013-01-20,232
+Brasília,2013-01-27,323
+Brasília,2013-02-03,286
+Brasília,2013-02-10,397
+Brasília,2013-02-17,478
+Brasília,2013-02-24,611
+Brasília,2013-03-03,627
+Brasília,2013-03-10,873
+Brasília,2013-03-17,1055
+Brasília,2013-03-24,1026
+Brasília,2013-03-31,1333
+Brasília,2013-04-07,1519
+Brasília,2013-04-14,1517
+Brasília,2013-04-21,1374
+Brasília,2013-04-28,1310
+Brasília,2013-05-05,1332
+Brasília,2013-05-12,1393
+Brasília,2013-05-19,1238
+Brasília,2013-05-26,935
+Brasília,2013-06-02,966
+Brasília,2013-06-09,846
+Brasília,2013-06-16,587
+Brasília,2013-06-23,639
+Brasília,2013-06-30,525
+Brasília,2013-07-07,394
+Brasília,2013-07-14,398
+Brasília,2013-07-21,370
+Brasília,2013-07-28,382
+Brasília,2013-08-04,269
+Brasília,2013-08-11,217
+Brasília,2013-08-18,237
+Brasília,2013-08-25,162
+Brasília,2013-09-01,146
+Brasília,2013-09-08,155
+Brasília,2013-09-15,187
+Brasília,2013-09-22,136
+Brasília,2013-09-29,103
+Brasília,2013-10-06,89
+Brasília,2013-10-13,110
+Brasília,2013-10-20,128
+Brasília,2013-10-27,159
+Brasília,2013-11-03,105
+Brasília,2013-11-10,119
+Brasília,2013-11-17,128
+Brasília,2013-11-24,135
+Brasília,2013-12-01,108
+Brasília,2013-12-08,198
+Brasília,2013-12-15,116
+Brasília,2013-12-22,111
+Brasília,2013-12-29,123
+Brasília,2014-01-05,210
+Brasília,2014-01-12,252
+Brasília,2014-01-19,311
+Brasília,2014-01-26,342
+Brasília,2014-02-02,888
+Brasília,2014-02-09,444
+Brasília,2014-02-16,446
+Brasília,2014-02-23,428
+Brasília,2014-03-02,474
+Brasília,2014-03-09,601
+Brasília,2014-03-16,561
+Brasília,2014-03-23,621
+Brasília,2014-03-30,714
+Brasília,2014-04-06,863
+Brasília,2014-04-13,847
+Brasília,2014-04-20,1055
+Brasília,2014-04-27,1093
+Brasília,2014-05-04,1189
+Brasília,2014-05-11,1199
+Brasília,2014-05-18,1157
+Brasília,2014-05-25,1061
+Brasília,2014-06-01,904
+Brasília,2014-06-08,642
+Brasília,2014-06-15,491
+Brasília,2014-06-22,399
+Brasília,2014-06-29,352
+Brasília,2014-07-06,391
+Brasília,2014-07-13,291
+Brasília,2014-07-20,231
+Brasília,2014-07-27,191
+Brasília,2014-08-03,116
+Brasília,2014-08-10,85
+Brasília,2014-08-17,64
+Brasília,2014-08-24,43
+Brasília,2014-08-31,60
+Brasília,2014-09-07,41
+Brasília,2014-09-14,43
+Brasília,2014-09-21,60
+Brasília,2014-09-28,53
+Brasília,2014-10-05,42
+Brasília,2014-10-12,42
+Brasília,2014-10-19,41
+Brasília,2014-10-26,48
+Brasília,2014-11-02,55
+Brasília,2014-11-09,74
+Brasília,2014-11-16,95
+Brasília,2014-11-23,37
+Brasília,2014-11-30,51
+Brasília,2014-12-07,44
+Brasília,2014-12-14,52
+Brasília,2014-12-21,46
+Brasília,2014-12-28,41
+Brasília,2015-01-04,115
+Brasília,2015-01-11,87
+Brasília,2015-01-18,111
+Brasília,2015-01-25,166
+Brasília,2015-02-01,214
+Brasília,2015-02-08,181
+Brasília,2015-02-15,254
+Brasília,2015-02-22,284
+Brasília,2015-03-01,327
+Brasília,2015-03-08,300
+Brasília,2015-03-15,348
+Brasília,2015-03-22,369
+Brasília,2015-03-29,403
+Brasília,2015-04-05,665
+Brasília,2015-04-12,778
+Brasília,2015-04-19,799
+Brasília,2015-04-26,887
+Brasília,2015-05-03,972
+Brasília,2015-05-10,713
+Brasília,2015-05-17,624
+Brasília,2015-05-24,512
+Brasília,2015-05-31,485
+Brasília,2015-06-07,448
+Brasília,2015-06-14,364
+Brasília,2015-06-21,243
+Brasília,2015-06-28,208
+Brasília,2015-07-05,130
+Brasília,2015-07-12,120
+Brasília,2015-07-19,132
+Brasília,2015-07-26,78
+Brasília,2015-08-02,55
+Brasília,2015-08-09,117
+Brasília,2015-08-16,91
+Brasília,2015-08-23,50
+Brasília,2015-08-30,43
+Brasília,2015-09-06,22
+Brasília,2015-09-13,32
+Brasília,2015-09-20,19
+Brasília,2015-09-27,45
+Brasília,2015-10-04,73
+Brasília,2015-10-11,24
+Brasília,2015-10-18,19
+Brasília,2015-10-25,36
+Brasília,2015-11-01,52
+Brasília,2015-11-08,132
+Brasília,2015-11-15,118
+Brasília,2015-11-22,78
+Brasília,2015-11-29,109
+Brasília,2015-12-06,149
+Brasília,2015-12-13,208
+Brasília,2015-12-20,210
+Brasília,2015-12-27,175
+Brasília,2016-01-03,621
+Brasília,2016-01-10,641
+Brasília,2016-01-17,745
+Brasília,2016-01-24,797
+Brasília,2016-01-31,1268
+Brasília,2016-02-07,1762
+Brasília,2016-02-14,1771
+Brasília,2016-02-21,1310
+Brasília,2016-02-28,1325
+Brasília,2016-03-06,1477
+Brasília,2016-03-13,1545
+Brasília,2016-03-20,1234
+Brasília,2016-03-27,1189
+Brasília,2016-04-03,1088
+Brasília,2016-04-10,996
+Brasília,2016-04-17,781
+Brasília,2016-04-24,674
+Brasília,2016-05-01,635
+Brasília,2016-05-08,585
+Brasília,2016-05-15,405
+Brasília,2016-05-22,299
+Brasília,2016-05-29,294
+Brasília,2016-06-05,268
+Brasília,2016-06-12,190
+Brasília,2016-06-19,147
+Brasília,2016-06-26,118
+Brasília,2016-07-03,100
+Brasília,2016-07-10,95
+Brasília,2016-07-17,130
+Brasília,2016-07-24,91
+Brasília,2016-07-31,47
+Brasília,2016-08-07,40
+Brasília,2016-08-14,46
+Brasília,2016-08-21,49
+Brasília,2016-08-28,34
+Brasília,2016-09-04,30
+Brasília,2016-09-11,53
+Brasília,2016-09-18,25
+Brasília,2016-09-25,44
+Brasília,2016-10-02,33
+Brasília,2016-10-09,32
+Brasília,2016-10-16,49
+Brasília,2016-10-23,28
+Brasília,2016-10-30,66
+Brasília,2016-11-06,34
+Brasília,2016-11-13,46
+Brasília,2016-11-20,66
+Brasília,2016-11-27,55
+Brasília,2016-12-04,72
+Brasília,2016-12-11,67
+Brasília,2016-12-18,63
+Brasília,2016-12-25,201
+Brasília,2017-01-01,95
+Brasília,2017-01-08,91
+Brasília,2017-01-15,103
+Brasília,2017-01-22,106
+Brasília,2017-01-29,141
+Brasília,2017-02-05,116
+Brasília,2017-02-12,130
+Brasília,2017-02-19,98
+Brasília,2017-02-26,141
+Brasília,2017-03-05,189
+Brasília,2017-03-12,224
+Brasília,2017-03-19,245
+Brasília,2017-03-26,261
+Brasília,2017-04-02,252
+Brasília,2017-04-09,218
+Brasília,2017-04-16,202
+Brasília,2017-04-23,244
+Brasília,2017-04-30,260
+Brasília,2017-05-07,252
+Brasília,2017-05-14,277
+Brasília,2017-05-21,336
+Brasília,2017-05-28,321
+Brasília,2017-06-04,277
+Brasília,2017-06-11,240
+Brasília,2017-06-18,180
+Brasília,2017-06-25,158
+Brasília,2017-07-02,90
+Brasília,2017-07-09,53
+Brasília,2017-07-16,44
+Brasília,2017-07-23,45
+Brasília,2017-07-30,37
+Brasília,2017-08-06,43
+Brasília,2017-08-13,55
+Brasília,2017-08-20,42
+Brasília,2017-08-27,44
+Brasília,2017-09-03,53
+Brasília,2017-09-10,68
+Brasília,2017-09-17,52
+Brasília,2017-09-24,43
+Brasília,2017-10-01,61
+Brasília,2017-10-08,50
+Brasília,2017-10-15,44
+Brasília,2017-10-22,39
+Brasília,2017-10-29,41
+Brasília,2017-11-05,52
+Brasília,2017-11-12,58
+Brasília,2017-11-19,44
+Brasília,2017-11-26,42
+Brasília,2017-12-03,49
+Brasília,2017-12-10,65
+Brasília,2017-12-17,66
+Brasília,2017-12-24,51
+Brasília,2017-12-31,101
+Brasília,2018-01-07,82
+Brasília,2018-01-14,88
+Brasília,2018-01-21,59
+Brasília,2018-01-28,76
+Brasília,2018-02-04,83
+Brasília,2018-02-11,77
+Brasília,2018-02-18,65
+Brasília,2018-02-25,88
+Brasília,2018-03-04,105
+Brasília,2018-03-11,133
+Brasília,2018-03-18,103
+Brasília,2018-03-25,111
+Brasília,2018-04-01,150
+Brasília,2018-04-08,151
+Brasília,2018-04-15,148
+Brasília,2018-04-22,132
+Brasília,2018-04-29,99
+Brasília,2018-05-06,135
+Brasília,2018-05-13,103
+Brasília,2018-05-20,63
+Brasília,2018-05-27,76
+Brasília,2018-06-03,62
+Brasília,2018-06-10,70
+Brasília,2018-06-17,73
+Brasília,2018-06-24,73
+Brasília,2018-07-01,41
+Brasília,2018-07-08,52
+Brasília,2018-07-15,47
+Brasília,2018-07-22,37
+Brasília,2018-07-29,30
+Brasília,2018-08-05,27
+Brasília,2018-08-12,46
+Brasília,2018-08-19,38
+Brasília,2018-08-26,44
+Brasília,2018-09-02,52
+Brasília,2018-09-09,44
+Brasília,2018-09-16,48
+Brasília,2018-09-23,48
+Brasília,2018-09-30,45
+Brasília,2018-10-07,70
+Brasília,2018-10-14,57
+Brasília,2018-10-21,69
+Brasília,2018-10-28,74
+Brasília,2018-11-04,57
+Brasília,2018-11-11,64
+Brasília,2018-11-18,97
+Brasília,2018-11-25,100
+Brasília,2018-12-02,108
+Brasília,2018-12-09,117
+Brasília,2018-12-16,147
+Brasília,2018-12-23,130
+Brasília,2018-12-30,230
+Brasília,2019-01-06,169
+Brasília,2019-01-13,201
+Brasília,2019-01-20,285
+Brasília,2019-01-27,470
+Brasília,2019-02-03,573
+Brasília,2019-02-10,593
+Brasília,2019-02-17,779
+Brasília,2019-02-24,841
+Brasília,2019-03-03,890
+Brasília,2019-03-10,1168
+Brasília,2019-03-17,1637
+Brasília,2019-03-24,1703
+Brasília,2019-03-31,1776
+Brasília,2019-04-07,1787
+Brasília,2019-04-14,1696
+Brasília,2019-04-21,2246
+Brasília,2019-04-28,2286
+Brasília,2019-05-05,2313
+Brasília,2019-05-12,2951
+Brasília,2019-05-19,3445
+Brasília,2019-05-26,3883
+Brasília,2019-06-02,3349
+Brasília,2019-06-09,2577
+Brasília,2019-06-16,1602
+Brasília,2019-06-23,1104
+Brasília,2019-06-30,787
+Brasília,2019-07-07,400
+Brasília,2019-07-14,322
+Brasília,2019-07-21,247
+Brasília,2019-07-28,249
+Brasília,2019-08-04,183
+Brasília,2019-08-11,179
+Brasília,2019-08-18,150
+Brasília,2019-08-25,116
+Brasília,2019-09-01,141
+Brasília,2019-09-08,147
+Brasília,2019-09-15,157
+Brasília,2019-09-22,195
+Brasília,2019-09-29,191
+Brasília,2019-10-06,196
+Brasília,2019-10-13,189
+Brasília,2019-10-20,188
+Brasília,2019-10-27,210
+Brasília,2019-11-03,156
+Brasília,2019-11-10,187
+Brasília,2019-11-17,175
+Brasília,2019-11-24,160
+Brasília,2019-12-01,206
+Brasília,2019-12-08,203
+Brasília,2019-12-15,214
+Brasília,2019-12-22,147
+Brasília,2019-12-29,228
+Brasília,2020-01-05,480
+Brasília,2020-01-12,739
+Brasília,2020-01-19,926
+Brasília,2020-01-26,920
+Brasília,2020-02-02,1196
+Brasília,2020-02-09,1454
+Brasília,2020-02-16,2169
+Brasília,2020-02-23,2585
+Brasília,2020-03-01,3110
+Brasília,2020-03-08,3189
+Brasília,2020-03-15,2608
+Brasília,2020-03-22,2347
+Brasília,2020-03-29,2624
+Brasília,2020-04-05,3635
+Brasília,2020-04-12,3674
+Brasília,2020-04-19,3452
+Brasília,2020-04-26,3737
+Brasília,2020-05-03,3277
+Brasília,2020-05-10,2813
+Brasília,2020-05-17,2402
+Brasília,2020-05-24,2099
+Brasília,2020-05-31,1787
+Brasília,2020-06-07,1410
+Brasília,2020-06-14,944
+Brasília,2020-06-21,812
+Brasília,2020-06-28,820
+Brasília,2020-07-05,619
+Brasília,2020-07-12,588
+Brasília,2020-07-19,509
+Brasília,2020-07-26,409
+Brasília,2020-08-02,286
+Brasília,2020-08-09,342
+Brasília,2020-08-16,322
+Brasília,2020-08-23,296
+Brasília,2020-08-30,349
+Brasília,2020-09-06,356
+Brasília,2020-09-13,364
+Brasília,2020-09-20,306
+Brasília,2020-09-27,301
+Brasília,2020-10-04,287
+Brasília,2020-10-11,272
+Brasília,2020-10-18,215
+Brasília,2020-10-25,215
+Brasília,2020-11-01,314
+Brasília,2020-11-08,299
+Brasília,2020-11-15,280
+Brasília,2020-11-22,305
+Brasília,2020-11-29,465
+Brasília,2020-12-06,415
+Brasília,2020-12-13,447
+Brasília,2020-12-20,407
+Brasília,2020-12-27,300
+Brasília,2021-01-03,454
+Brasília,2021-01-10,411
+Brasília,2021-01-17,420
+Brasília,2021-01-24,378
+Brasília,2021-01-31,443
+Brasília,2021-02-07,478
+Brasília,2021-02-14,639
+Brasília,2021-02-21,552
+Brasília,2021-02-28,739
+Brasília,2021-03-07,577
+Brasília,2021-03-14,592
+Brasília,2021-03-21,574
+Brasília,2021-03-28,668
+Brasília,2021-04-04,791
+Brasília,2021-04-11,833
+Brasília,2021-04-18,968
+Brasília,2021-04-25,896
+Brasília,2021-05-02,986
+Brasília,2021-05-09,1002
+Brasília,2021-05-16,971
+Brasília,2021-05-23,895
+Brasília,2021-05-30,920
+Brasília,2021-06-06,799
+Brasília,2021-06-13,688
+Brasília,2021-06-20,544
+Brasília,2021-06-27,489
+Brasília,2021-07-04,361
+Brasília,2021-07-11,289
+Brasília,2021-07-18,282
+Brasília,2021-07-25,249
+Brasília,2021-08-01,262
+Brasília,2021-08-08,223
+Brasília,2021-08-15,159
+Brasília,2021-08-22,145
+Brasília,2021-08-29,189
+Brasília,2021-09-05,175
+Brasília,2021-09-12,193
+Brasília,2021-09-19,180
+Brasília,2021-09-26,193
+Brasília,2021-10-03,157
+Brasília,2021-10-10,126
+Brasília,2021-10-17,139
+Brasília,2021-10-24,140
+Brasília,2021-10-31,144
+Brasília,2021-11-07,226
+Brasília,2021-11-14,259
+Brasília,2021-11-21,305
+Brasília,2021-11-28,371
+Brasília,2021-12-05,479
+Brasília,2021-12-12,556
+Brasília,2021-12-19,591
+Brasília,2021-12-26,271
+Brasília,2022-01-02,977
+Brasília,2022-01-09,1008
+Brasília,2022-01-16,1149
+Brasília,2022-01-23,1383
+Brasília,2022-01-30,1524
+Brasília,2022-02-06,1787
+Brasília,2022-02-13,1721
+Brasília,2022-02-20,1869
+Brasília,2022-02-27,2264
+Brasília,2022-03-06,2708
+Brasília,2022-03-13,3060
+Brasília,2022-03-20,3726
+Brasília,2022-03-27,4199
+Brasília,2022-04-03,4321
+Brasília,2022-04-10,4254
+Brasília,2022-04-17,5023
+Brasília,2022-04-24,4578
+Brasília,2022-05-01,3859
+Brasília,2022-05-08,3497
+Brasília,2022-05-15,3489
+Brasília,2022-05-22,2557
+Brasília,2022-05-29,2325
+Brasília,2022-06-05,1950
+Brasília,2022-06-12,1596
+Brasília,2022-06-19,1455
+Brasília,2022-06-26,1162
+Brasília,2022-07-03,810
+Brasília,2022-07-10,689
+Brasília,2022-07-17,581
+Brasília,2022-07-24,576
+Brasília,2022-07-31,515
+Brasília,2022-08-07,564
+Brasília,2022-08-14,619
+Brasília,2022-08-21,571
+Brasília,2022-08-28,625
+Brasília,2022-09-04,639
+Brasília,2022-09-11,671
+Brasília,2022-09-18,627
+Brasília,2022-09-25,701
+Brasília,2022-10-02,613
+Brasília,2022-10-09,649
+Brasília,2022-10-16,698
+Brasília,2022-10-23,592
+Brasília,2022-10-30,510
+Brasília,2022-11-06,559
+Brasília,2022-11-13,688
+Brasília,2022-11-20,775
+Brasília,2022-11-27,889
+Brasília,2022-12-04,1050
+Brasília,2022-12-11,1003
+Brasília,2022-12-18,889
+Brasília,2022-12-25,802
+Brasília,2023-01-01,1013
+Brasília,2023-01-08,1001
+Brasília,2023-01-15,1183
+Brasília,2023-01-22,1021
+Brasília,2023-01-29,1260
+Brasília,2023-02-05,1345
+Brasília,2023-02-12,1174
+Brasília,2023-02-19,1211
+Brasília,2023-02-26,1208
+Brasília,2023-03-05,1330
+Brasília,2023-03-12,1298
+Brasília,2023-03-19,1529
+Brasília,2023-03-26,1506
+Brasília,2023-04-02,1303
+Brasília,2023-04-09,1562
+Brasília,2023-04-16,1410
+Brasília,2023-04-23,1281
+Brasília,2023-04-30,1427
+Brasília,2023-05-07,1245
+Brasília,2023-05-14,1256
+Brasília,2023-05-21,957
+Brasília,2023-05-28,959
+Brasília,2023-06-04,874
+Brasília,2023-06-11,918
+Brasília,2023-06-18,759
+Brasília,2023-06-25,614
+Brasília,2023-07-02,651
+Brasília,2023-07-09,667
+Brasília,2023-07-16,560
+Brasília,2023-07-23,488
+Brasília,2023-07-30,568
+Brasília,2023-08-06,489
+Brasília,2023-08-13,547
+Brasília,2023-08-20,502
+Brasília,2023-08-27,548
+Brasília,2023-09-03,569
+Brasília,2023-09-10,650
+Brasília,2023-09-17,551
+Brasília,2023-09-24,525
+Brasília,2023-10-01,522
+Brasília,2023-10-08,398
+Brasília,2023-10-15,534
+Brasília,2023-10-22,415
+Brasília,2023-10-29,486
+Brasília,2023-11-05,626
+Brasília,2023-11-12,695
+Brasília,2023-11-19,1134
+Brasília,2023-11-26,1413
+Brasília,2023-12-03,1823
+Brasília,2023-12-10,2627
+Brasília,2023-12-17,2988
+Brasília,2023-12-24,3937
+Brasília,2023-12-31,9340
+Brasília,2024-01-07,9782
+Brasília,2024-01-14,15007
+Brasília,2024-01-21,21998
+Brasília,2024-01-28,25623
+Brasília,2024-02-04,24198
+Brasília,2024-02-11,23969
+Brasília,2024-02-18,25714
+Brasília,2024-02-25,24823
+Brasília,2024-03-03,21609
+Brasília,2024-03-10,19376
+Brasília,2024-03-17,17439
+Brasília,2024-03-24,11654
+Brasília,2024-03-31,11954
+Brasília,2024-04-07,10739
+Brasília,2024-04-14,8542
+Brasília,2024-04-21,6230
+Brasília,2024-04-28,4951
+Brasília,2024-05-05,4384
+Brasília,2024-05-12,3822
+Brasília,2024-05-19,3503
+Brasília,2024-05-26,2501
+Brasília,2024-06-02,1730
+Brasília,2024-06-09,1161
+Brasília,2024-06-16,805
+Brasília,2024-06-23,423
+Brasília,2024-06-30,465
+Brasília,2024-07-07,409
+Brasília,2024-07-14,327
+Brasília,2024-07-21,312
+Brasília,2024-07-28,305
+Brasília,2024-08-04,359
+Brasília,2024-08-11,377
+Brasília,2024-08-18,340
+Brasília,2024-08-25,292
+Brasília,2024-09-01,294
+Brasília,2024-09-08,304
+Brasília,2024-09-15,308
+Brasília,2024-09-22,302
+Brasília,2024-09-29,298
+Brasília,2024-10-06,324
+Brasília,2024-10-13,347
+Brasília,2024-10-20,411
+Brasília,2024-10-27,516
+Brasília,2024-11-03,667
+Brasília,2024-11-10,634
+Brasília,2024-11-17,769
+Brasília,2024-11-24,604
+Brasília,2024-12-01,742
+Brasília,2024-12-08,662
+Brasília,2024-12-15,555
+Brasília,2024-12-22,457
+Brasília,2024-12-29,683
+Brasília,2025-01-05,751
+Brasília,2025-01-12,721
+Brasília,2025-01-19,803
+Brasília,2025-01-26,815
+Brasília,2025-02-02,947
+Brasília,2025-02-09,825
+Brasília,2025-02-16,852
+Brasília,2025-02-23,679
+Brasília,2025-03-02,725
+Brasília,2025-03-09,836
+Brasília,2025-03-16,712
+Brasília,2025-03-23,598
+Brasília,2025-03-30,620
+Brasília,2025-04-06,562
+Brasília,2025-04-13,519
+Brasília,2025-04-20,655
+Brasília,2025-04-27,663
+Brasília,2025-05-04,746
+Brasília,2025-05-11,504
+Brasília,2025-05-18,524
+Brasília,2025-05-25,429
+Brasília,2025-06-01,469
+Brasília,2025-06-08,340
+Brasília,2025-06-15,313
+Brasília,2025-06-22,285
+Brasília,2025-06-29,345
+Brasília,2025-07-06,303
+Brasília,2025-07-13,260
+Brasília,2025-07-20,255
+Brasília,2025-07-27,249
+Brasília,2025-08-03,237
+Brasília,2025-08-10,357
+Brasília,2025-08-17,324
+Brasília,2025-08-24,349
+Brasília,2025-08-31,435
+Brasília,2025-09-07,404
+Brasília,2025-09-14,388
+Brasília,2025-09-21,397
+Brasília,2025-09-28,470
+Brasília,2025-10-05,338
+Brasília,2025-10-12,356
+Brasília,2025-10-19,351
+Brasília,2025-10-26,317
+Brasília,2025-11-02,317
+Brasília,2025-11-09,352
+Brasília,2025-11-16,306
+Brasília,2025-11-23,283
+Brasília,2025-11-30,366
+Brasília,2025-12-07,335
+Brasília,2025-12-14,290
+Brasília,2025-12-21,258
+Brasília,2025-12-28,305
+Brasília,2026-01-04,336
+Brasília,2026-01-11,274
+Brasília,2026-01-18,246
+Brasília,2026-01-25,272
+Brasília,2026-02-01,362
+Brasília,2026-02-08,339
+Brasília,2026-02-15,373
+Brasília,2026-02-22,329
+Brasília,2026-03-01,459
+Brasília,2026-03-08,365
+Brasília,2026-03-15,360
+Brasília,2026-03-22,390
+Brasília,2026-03-29,381
+Brasília,2026-04-05,439
+Brasília,2026-04-12,461
+Brasília,2026-04-19,398
+Brasília,2026-04-26,403
+Brasília,2026-05-03,427
+Brasília,2026-05-10,430
+Brasília,2026-05-17,411
+Brasília,2026-05-24,357
+Brasília,2026-05-31,331
+Brasília,2026-06-07,335
+Brasília,2026-06-14,390
+Brasília,2026-06-21,329
+Brasília,2026-06-28,299
+Brasília,2026-07-05,280
+Brasília,2026-07-12,232
+Brasília,2026-07-19,224
+Brasília,2026-07-26,197
+Brasília,2026-08-02,236
+Brasília,2026-08-09,231
+Brasília,2026-08-16,282
+Brasília,2026-08-23,244
+Brasília,2026-08-30,265
+Brasília,2026-09-06,229
+Brasília,2026-09-13,261
+Brasília,2026-09-20,202
+Brasília,2026-09-27,248
+Brasília,2026-10-04,238
+Brasília,2026-10-11,268
+Curitiba,2010-01-03,22
+Curitiba,2010-01-10,12
+Curitiba,2010-01-17,7
+Curitiba,2010-01-24,12
+Curitiba,2010-01-31,18
+Curitiba,2010-02-07,16
+Curitiba,2010-02-14,23
+Curitiba,2010-02-21,23
+Curitiba,2010-02-28,14
+Curitiba,2010-03-07,11
+Curitiba,2010-03-14,21
+Curitiba,2010-03-21,15
+Curitiba,2010-03-28,18
+Curitiba,2010-04-04,12
+Curitiba,2010-04-11,13
+Curitiba,2010-04-18,11
+Curitiba,2010-04-25,9
+Curitiba,2010-05-02,8
+Curitiba,2010-05-09,10
+Curitiba,2010-05-16,8
+Curitiba,2010-05-23,3
+Curitiba,2010-05-30,5
+Curitiba,2010-06-06,7
+Curitiba,2010-06-13,7
+Curitiba,2010-06-20,6
+Curitiba,2010-06-27,3
+Curitiba,2010-07-04,6
+Curitiba,2010-07-11,3
+Curitiba,2010-07-18,6
+Curitiba,2010-07-25,4
+Curitiba,2010-08-01,0
+Curitiba,2010-08-08,3
+Curitiba,2010-08-15,1
+Curitiba,2010-08-22,4
+Curitiba,2010-08-29,4
+Curitiba,2010-09-05,8
+Curitiba,2010-09-12,5
+Curitiba,2010-09-19,2
+Curitiba,2010-09-26,5
+Curitiba,2010-10-03,3
+Curitiba,2010-10-10,3
+Curitiba,2010-10-17,3
+Curitiba,2010-10-24,3
+Curitiba,2010-10-31,6
+Curitiba,2010-11-07,2
+Curitiba,2010-11-14,3
+Curitiba,2010-11-21,11
+Curitiba,2010-11-28,3
+Curitiba,2010-12-05,5
+Curitiba,2010-12-12,4
+Curitiba,2010-12-19,6
+Curitiba,2010-12-26,10
+Curitiba,2011-01-02,20
+Curitiba,2011-01-09,20
+Curitiba,2011-01-16,12
+Curitiba,2011-01-23,16
+Curitiba,2011-01-30,31
+Curitiba,2011-02-06,30
+Curitiba,2011-02-13,29
+Curitiba,2011-02-20,27
+Curitiba,2011-02-27,27
+Curitiba,2011-03-06,43
+Curitiba,2011-03-13,33
+Curitiba,2011-03-20,30
+Curitiba,2011-03-27,33
+Curitiba,2011-04-03,32
+Curitiba,2011-04-10,15
+Curitiba,2011-04-17,18
+Curitiba,2011-04-24,29
+Curitiba,2011-05-01,19
+Curitiba,2011-05-08,12
+Curitiba,2011-05-15,8
+Curitiba,2011-05-22,7
+Curitiba,2011-05-29,13
+Curitiba,2011-06-05,5
+Curitiba,2011-06-12,10
+Curitiba,2011-06-19,6
+Curitiba,2011-06-26,2
+Curitiba,2011-07-03,2
+Curitiba,2011-07-10,6
+Curitiba,2011-07-17,7
+Curitiba,2011-07-24,7
+Curitiba,2011-07-31,2
+Curitiba,2011-08-07,3
+Curitiba,2011-08-14,4
+Curitiba,2011-08-21,6
+Curitiba,2011-08-28,2
+Curitiba,2011-09-04,2
+Curitiba,2011-09-11,9
+Curitiba,2011-09-18,3
+Curitiba,2011-09-25,6
+Curitiba,2011-10-02,10
+Curitiba,2011-10-09,6
+Curitiba,2011-10-16,10
+Curitiba,2011-10-23,3
+Curitiba,2011-10-30,3
+Curitiba,2011-11-06,6
+Curitiba,2011-11-13,7
+Curitiba,2011-11-20,12
+Curitiba,2011-11-27,5
+Curitiba,2011-12-04,6
+Curitiba,2011-12-11,9
+Curitiba,2011-12-18,17
+Curitiba,2011-12-25,13
+Curitiba,2012-01-01,18
+Curitiba,2012-01-08,20
+Curitiba,2012-01-15,12
+Curitiba,2012-01-22,10
+Curitiba,2012-01-29,10
+Curitiba,2012-02-05,9
+Curitiba,2012-02-12,9
+Curitiba,2012-02-19,8
+Curitiba,2012-02-26,16
+Curitiba,2012-03-04,4
+Curitiba,2012-03-11,10
+Curitiba,2012-03-18,7
+Curitiba,2012-03-25,12
+Curitiba,2012-04-01,11
+Curitiba,2012-04-08,6
+Curitiba,2012-04-15,9
+Curitiba,2012-04-22,5
+Curitiba,2012-04-29,7
+Curitiba,2012-05-06,6
+Curitiba,2012-05-13,12
+Curitiba,2012-05-20,5
+Curitiba,2012-05-27,3
+Curitiba,2012-06-03,5
+Curitiba,2012-06-10,5
+Curitiba,2012-06-17,4
+Curitiba,2012-06-24,3
+Curitiba,2012-07-01,0
+Curitiba,2012-07-08,0
+Curitiba,2012-07-15,1
+Curitiba,2012-07-22,2
+Curitiba,2012-07-29,2
+Curitiba,2012-08-05,0
+Curitiba,2012-08-12,1
+Curitiba,2012-08-19,1
+Curitiba,2012-08-26,3
+Curitiba,2012-09-02,4
+Curitiba,2012-09-09,7
+Curitiba,2012-09-16,3
+Curitiba,2012-09-23,2
+Curitiba,2012-09-30,3
+Curitiba,2012-10-07,2
+Curitiba,2012-10-14,5
+Curitiba,2012-10-21,3
+Curitiba,2012-10-28,2
+Curitiba,2012-11-04,4
+Curitiba,2012-11-11,5
+Curitiba,2012-11-18,5
+Curitiba,2012-11-25,2
+Curitiba,2012-12-02,5
+Curitiba,2012-12-09,2
+Curitiba,2012-12-16,3
+Curitiba,2012-12-23,12
+Curitiba,2012-12-30,21
+Curitiba,2013-01-06,35
+Curitiba,2013-01-13,36
+Curitiba,2013-01-20,43
+Curitiba,2013-01-27,36
+Curitiba,2013-02-03,38
+Curitiba,2013-02-10,44
+Curitiba,2013-02-17,63
+Curitiba,2013-02-24,45
+Curitiba,2013-03-03,38
+Curitiba,2013-03-10,38
+Curitiba,2013-03-17,42
+Curitiba,2013-03-24,46
+Curitiba,2013-03-31,67
+Curitiba,2013-04-07,71
+Curitiba,2013-04-14,29
+Curitiba,2013-04-21,26
+Curitiba,2013-04-28,19
+Curitiba,2013-05-05,16
+Curitiba,2013-05-12,15
+Curitiba,2013-05-19,10
+Curitiba,2013-05-26,9
+Curitiba,2013-06-02,9
+Curitiba,2013-06-09,7
+Curitiba,2013-06-16,6
+Curitiba,2013-06-23,5
+Curitiba,2013-06-30,5
+Curitiba,2013-07-07,4
+Curitiba,2013-07-14,3
+Curitiba,2013-07-21,2
+Curitiba,2013-07-28,4
+Curitiba,2013-08-04,3
+Curitiba,2013-08-11,9
+Curitiba,2013-08-18,3
+Curitiba,2013-08-25,4
+Curitiba,2013-09-01,3
+Curitiba,2013-09-08,5
+Curitiba,2013-09-15,3
+Curitiba,2013-09-22,2
+Curitiba,2013-09-29,1
+Curitiba,2013-10-06,1
+Curitiba,2013-10-13,4
+Curitiba,2013-10-20,6
+Curitiba,2013-10-27,7
+Curitiba,2013-11-03,9
+Curitiba,2013-11-10,6
+Curitiba,2013-11-17,11
+Curitiba,2013-11-24,7
+Curitiba,2013-12-01,5
+Curitiba,2013-12-08,4
+Curitiba,2013-12-15,5
+Curitiba,2013-12-22,6
+Curitiba,2013-12-29,11
+Curitiba,2014-01-05,20
+Curitiba,2014-01-12,34
+Curitiba,2014-01-19,24
+Curitiba,2014-01-26,26
+Curitiba,2014-02-02,17
+Curitiba,2014-02-09,12
+Curitiba,2014-02-16,18
+Curitiba,2014-02-23,11
+Curitiba,2014-03-02,18
+Curitiba,2014-03-09,11
+Curitiba,2014-03-16,15
+Curitiba,2014-03-23,12
+Curitiba,2014-03-30,15
+Curitiba,2014-04-06,19
+Curitiba,2014-04-13,17
+Curitiba,2014-04-20,32
+Curitiba,2014-04-27,28
+Curitiba,2014-05-04,27
+Curitiba,2014-05-11,13
+Curitiba,2014-05-18,16
+Curitiba,2014-05-25,13
+Curitiba,2014-06-01,10
+Curitiba,2014-06-08,15
+Curitiba,2014-06-15,11
+Curitiba,2014-06-22,7
+Curitiba,2014-06-29,4
+Curitiba,2014-07-06,10
+Curitiba,2014-07-13,6
+Curitiba,2014-07-20,15
+Curitiba,2014-07-27,9
+Curitiba,2014-08-03,6
+Curitiba,2014-08-10,4
+Curitiba,2014-08-17,9
+Curitiba,2014-08-24,6
+Curitiba,2014-08-31,8
+Curitiba,2014-09-07,12
+Curitiba,2014-09-14,11
+Curitiba,2014-09-21,4
+Curitiba,2014-09-28,6
+Curitiba,2014-10-05,7
+Curitiba,2014-10-12,4
+Curitiba,2014-10-19,7
+Curitiba,2014-10-26,13
+Curitiba,2014-11-02,7
+Curitiba,2014-11-09,3
+Curitiba,2014-11-16,9
+Curitiba,2014-11-23,3
+Curitiba,2014-11-30,6
+Curitiba,2014-12-07,4
+Curitiba,2014-12-14,2
+Curitiba,2014-12-21,8
+Curitiba,2014-12-28,6
+Curitiba,2015-01-04,23
+Curitiba,2015-01-11,22
+Curitiba,2015-01-18,17
+Curitiba,2015-01-25,10
+Curitiba,2015-02-01,14
+Curitiba,2015-02-08,22
+Curitiba,2015-02-15,36
+Curitiba,2015-02-22,34
+Curitiba,2015-03-01,22
+Curitiba,2015-03-08,34
+Curitiba,2015-03-15,47
+Curitiba,2015-03-22,51
+Curitiba,2015-03-29,46
+Curitiba,2015-04-05,80
+Curitiba,2015-04-12,67
+Curitiba,2015-04-19,64
+Curitiba,2015-04-26,63
+Curitiba,2015-05-03,57
+Curitiba,2015-05-10,53
+Curitiba,2015-05-17,50
+Curitiba,2015-05-24,42
+Curitiba,2015-05-31,27
+Curitiba,2015-06-07,37
+Curitiba,2015-06-14,33
+Curitiba,2015-06-21,22
+Curitiba,2015-06-28,19
+Curitiba,2015-07-05,26
+Curitiba,2015-07-12,21
+Curitiba,2015-07-19,26
+Curitiba,2015-07-26,20
+Curitiba,2015-08-02,15
+Curitiba,2015-08-09,25
+Curitiba,2015-08-16,10
+Curitiba,2015-08-23,11
+Curitiba,2015-08-30,14
+Curitiba,2015-09-06,21
+Curitiba,2015-09-13,18
+Curitiba,2015-09-20,16
+Curitiba,2015-09-27,14
+Curitiba,2015-10-04,18
+Curitiba,2015-10-11,11
+Curitiba,2015-10-18,9
+Curitiba,2015-10-25,10
+Curitiba,2015-11-01,18
+Curitiba,2015-11-08,19
+Curitiba,2015-11-15,17
+Curitiba,2015-11-22,12
+Curitiba,2015-11-29,32
+Curitiba,2015-12-06,39
+Curitiba,2015-12-13,62
+Curitiba,2015-12-20,65
+Curitiba,2015-12-27,67
+Curitiba,2016-01-03,324
+Curitiba,2016-01-10,367
+Curitiba,2016-01-17,383
+Curitiba,2016-01-24,382
+Curitiba,2016-01-31,397
+Curitiba,2016-02-07,519
+Curitiba,2016-02-14,534
+Curitiba,2016-02-21,467
+Curitiba,2016-02-28,448
+Curitiba,2016-03-06,411
+Curitiba,2016-03-13,402
+Curitiba,2016-03-20,415
+Curitiba,2016-03-27,502
+Curitiba,2016-04-03,371
+Curitiba,2016-04-10,339
+Curitiba,2016-04-17,270
+Curitiba,2016-04-24,128
+Curitiba,2016-05-01,102
+Curitiba,2016-05-08,85
+Curitiba,2016-05-15,48
+Curitiba,2016-05-22,35
+Curitiba,2016-05-29,32
+Curitiba,2016-06-05,15
+Curitiba,2016-06-12,19
+Curitiba,2016-06-19,18
+Curitiba,2016-06-26,11
+Curitiba,2016-07-03,25
+Curitiba,2016-07-10,20
+Curitiba,2016-07-17,33
+Curitiba,2016-07-24,29
+Curitiba,2016-07-31,22
+Curitiba,2016-08-07,22
+Curitiba,2016-08-14,16
+Curitiba,2016-08-21,19
+Curitiba,2016-08-28,14
+Curitiba,2016-09-04,18
+Curitiba,2016-09-11,30
+Curitiba,2016-09-18,24
+Curitiba,2016-09-25,16
+Curitiba,2016-10-02,16
+Curitiba,2016-10-09,22
+Curitiba,2016-10-16,26
+Curitiba,2016-10-23,23
+Curitiba,2016-10-30,33
+Curitiba,2016-11-06,20
+Curitiba,2016-11-13,40
+Curitiba,2016-11-20,40
+Curitiba,2016-11-27,48
+Curitiba,2016-12-04,54
+Curitiba,2016-12-11,39
+Curitiba,2016-12-18,63
+Curitiba,2016-12-25,147
+Curitiba,2017-01-01,160
+Curitiba,2017-01-08,121
+Curitiba,2017-01-15,161
+Curitiba,2017-01-22,137
+Curitiba,2017-01-29,88
+Curitiba,2017-02-05,90
+Curitiba,2017-02-12,82
+Curitiba,2017-02-19,51
+Curitiba,2017-02-26,69
+Curitiba,2017-03-05,69
+Curitiba,2017-03-12,44
+Curitiba,2017-03-19,31
+Curitiba,2017-03-26,27
+Curitiba,2017-04-02,42
+Curitiba,2017-04-09,38
+Curitiba,2017-04-16,34
+Curitiba,2017-04-23,30
+Curitiba,2017-04-30,22
+Curitiba,2017-05-07,29
+Curitiba,2017-05-14,21
+Curitiba,2017-05-21,24
+Curitiba,2017-05-28,14
+Curitiba,2017-06-04,10
+Curitiba,2017-06-11,11
+Curitiba,2017-06-18,9
+Curitiba,2017-06-25,14
+Curitiba,2017-07-02,8
+Curitiba,2017-07-09,8
+Curitiba,2017-07-16,5
+Curitiba,2017-07-23,19
+Curitiba,2017-07-30,16
+Curitiba,2017-08-06,13
+Curitiba,2017-08-13,11
+Curitiba,2017-08-20,15
+Curitiba,2017-08-27,11
+Curitiba,2017-09-03,18
+Curitiba,2017-09-10,32
+Curitiba,2017-09-17,17
+Curitiba,2017-09-24,17
+Curitiba,2017-10-01,17
+Curitiba,2017-10-08,27
+Curitiba,2017-10-15,29
+Curitiba,2017-10-22,16
+Curitiba,2017-10-29,15
+Curitiba,2017-11-05,20
+Curitiba,2017-11-12,31
+Curitiba,2017-11-19,25
+Curitiba,2017-11-26,25
+Curitiba,2017-12-03,30
+Curitiba,2017-12-10,34
+Curitiba,2017-12-17,18
+Curitiba,2017-12-24,29
+Curitiba,2017-12-31,56
+Curitiba,2018-01-07,52
+Curitiba,2018-01-14,55
+Curitiba,2018-01-21,53
+Curitiba,2018-01-28,42
+Curitiba,2018-02-04,38
+Curitiba,2018-02-11,50
+Curitiba,2018-02-18,34
+Curitiba,2018-02-25,34
+Curitiba,2018-03-04,16
+Curitiba,2018-03-11,27
+Curitiba,2018-03-18,25
+Curitiba,2018-03-25,14
+Curitiba,2018-04-01,27
+Curitiba,2018-04-08,23
+Curitiba,2018-04-15,15
+Curitiba,2018-04-22,20
+Curitiba,2018-04-29,17
+Curitiba,2018-05-06,16
+Curitiba,2018-05-13,13
+Curitiba,2018-05-20,5
+Curitiba,2018-05-27,5
+Curitiba,2018-06-03,4
+Curitiba,2018-06-10,7
+Curitiba,2018-06-17,3
+Curitiba,2018-06-24,3
+Curitiba,2018-07-01,2
+Curitiba,2018-07-08,4
+Curitiba,2018-07-15,6
+Curitiba,2018-07-22,6
+Curitiba,2018-07-29,4
+Curitiba,2018-08-05,5
+Curitiba,2018-08-12,7
+Curitiba,2018-08-19,9
+Curitiba,2018-08-26,5
+Curitiba,2018-09-02,3
+Curitiba,2018-09-09,4
+Curitiba,2018-09-16,8
+Curitiba,2018-09-23,6
+Curitiba,2018-09-30,7
+Curitiba,2018-10-07,10
+Curitiba,2018-10-14,12
+Curitiba,2018-10-21,8
+Curitiba,2018-10-28,5
+Curitiba,2018-11-04,5
+Curitiba,2018-11-11,4
+Curitiba,2018-11-18,22
+Curitiba,2018-11-25,13
+Curitiba,2018-12-02,19
+Curitiba,2018-12-09,15
+Curitiba,2018-12-16,17
+Curitiba,2018-12-23,18
+Curitiba,2018-12-30,45
+Curitiba,2019-01-06,42
+Curitiba,2019-01-13,43
+Curitiba,2019-01-20,49
+Curitiba,2019-01-27,49
+Curitiba,2019-02-03,52
+Curitiba,2019-02-10,41
+Curitiba,2019-02-17,55
+Curitiba,2019-02-24,54
+Curitiba,2019-03-03,81
+Curitiba,2019-03-10,65
+Curitiba,2019-03-17,62
+Curitiba,2019-03-24,46
+Curitiba,2019-03-31,47
+Curitiba,2019-04-07,36
+Curitiba,2019-04-14,43
+Curitiba,2019-04-21,57
+Curitiba,2019-04-28,47
+Curitiba,2019-05-05,36
+Curitiba,2019-05-12,33
+Curitiba,2019-05-19,30
+Curitiba,2019-05-26,34
+Curitiba,2019-06-02,26
+Curitiba,2019-06-09,22
+Curitiba,2019-06-16,28
+Curitiba,2019-06-23,26
+Curitiba,2019-06-30,22
+Curitiba,2019-07-07,15
+Curitiba,2019-07-14,22
+Curitiba,2019-07-21,29
+Curitiba,2019-07-28,19
+Curitiba,2019-08-04,10
+Curitiba,2019-08-11,13
+Curitiba,2019-08-18,15
+Curitiba,2019-08-25,14
+Curitiba,2019-09-01,12
+Curitiba,2019-09-08,7
+Curitiba,2019-09-15,11
+Curitiba,2019-09-22,10
+Curitiba,2019-09-29,17
+Curitiba,2019-10-06,13
+Curitiba,2019-10-13,16
+Curitiba,2019-10-20,21
+Curitiba,2019-10-27,24
+Curitiba,2019-11-03,24
+Curitiba,2019-11-10,19
+Curitiba,2019-11-17,29
+Curitiba,2019-11-24,33
+Curitiba,2019-12-01,21
+Curitiba,2019-12-08,14
+Curitiba,2019-12-15,18
+Curitiba,2019-12-22,29
+Curitiba,2019-12-29,50
+Curitiba,2020-01-05,78
+Curitiba,2020-01-12,58
+Curitiba,2020-01-19,65
+Curitiba,2020-01-26,62
+Curitiba,2020-02-02,69
+Curitiba,2020-02-09,74
+Curitiba,2020-02-16,86
+Curitiba,2020-02-23,80
+Curitiba,2020-03-01,97
+Curitiba,2020-03-08,94
+Curitiba,2020-03-15,60
+Curitiba,2020-03-22,26
+Curitiba,2020-03-29,21
+Curitiba,2020-04-05,17
+Curitiba,2020-04-12,17
+Curitiba,2020-04-19,20
+Curitiba,2020-04-26,19
+Curitiba,2020-05-03,21
+Curitiba,2020-05-10,25
+Curitiba,2020-05-17,16
+Curitiba,2020-05-24,13
+Curitiba,2020-05-31,18
+Curitiba,2020-06-07,11
+Curitiba,2020-06-14,15
+Curitiba,2020-06-21,5
+Curitiba,2020-06-28,5
+Curitiba,2020-07-05,5
+Curitiba,2020-07-12,2
+Curitiba,2020-07-19,6
+Curitiba,2020-07-26,3
+Curitiba,2020-08-02,0
+Curitiba,2020-08-09,0
+Curitiba,2020-08-16,2
+Curitiba,2020-08-23,3
+Curitiba,2020-08-30,0
+Curitiba,2020-09-06,7
+Curitiba,2020-09-13,7
+Curitiba,2020-09-20,5
+Curitiba,2020-09-27,2
+Curitiba,2020-10-04,6
+Curitiba,2020-10-11,4
+Curitiba,2020-10-18,5
+Curitiba,2020-10-25,1
+Curitiba,2020-11-01,2
+Curitiba,2020-11-08,3
+Curitiba,2020-11-15,3
+Curitiba,2020-11-22,3
+Curitiba,2020-11-29,2
+Curitiba,2020-12-06,2
+Curitiba,2020-12-13,4
+Curitiba,2020-12-20,6
+Curitiba,2020-12-27,7
+Curitiba,2021-01-03,10
+Curitiba,2021-01-10,6
+Curitiba,2021-01-17,4
+Curitiba,2021-01-24,6
+Curitiba,2021-01-31,12
+Curitiba,2021-02-07,4
+Curitiba,2021-02-14,5
+Curitiba,2021-02-21,8
+Curitiba,2021-02-28,4
+Curitiba,2021-03-07,10
+Curitiba,2021-03-14,4
+Curitiba,2021-03-21,2
+Curitiba,2021-03-28,9
+Curitiba,2021-04-04,15
+Curitiba,2021-04-11,12
+Curitiba,2021-04-18,8
+Curitiba,2021-04-25,9
+Curitiba,2021-05-02,9
+Curitiba,2021-05-09,3
+Curitiba,2021-05-16,4
+Curitiba,2021-05-23,0
+Curitiba,2021-05-30,3
+Curitiba,2021-06-06,2
+Curitiba,2021-06-13,3
+Curitiba,2021-06-20,0
+Curitiba,2021-06-27,1
+Curitiba,2021-07-04,0
+Curitiba,2021-07-11,0
+Curitiba,2021-07-18,4
+Curitiba,2021-07-25,1
+Curitiba,2021-08-01,0
+Curitiba,2021-08-08,2
+Curitiba,2021-08-15,1
+Curitiba,2021-08-22,2
+Curitiba,2021-08-29,0
+Curitiba,2021-09-05,3
+Curitiba,2021-09-12,1
+Curitiba,2021-09-19,1
+Curitiba,2021-09-26,3
+Curitiba,2021-10-03,3
+Curitiba,2021-10-10,3
+Curitiba,2021-10-17,0
+Curitiba,2021-10-24,2
+Curitiba,2021-10-31,2
+Curitiba,2021-11-07,2
+Curitiba,2021-11-14,3
+Curitiba,2021-11-21,3
+Curitiba,2021-11-28,5
+Curitiba,2021-12-05,2
+Curitiba,2021-12-12,1
+Curitiba,2021-12-19,4
+Curitiba,2021-12-26,2
+Curitiba,2022-01-02,10
+Curitiba,2022-01-09,7
+Curitiba,2022-01-16,5
+Curitiba,2022-01-23,7
+Curitiba,2022-01-30,4
+Curitiba,2022-02-06,4
+Curitiba,2022-02-13,4
+Curitiba,2022-02-20,4
+Curitiba,2022-02-27,17
+Curitiba,2022-03-06,17
+Curitiba,2022-03-13,16
+Curitiba,2022-03-20,19
+Curitiba,2022-03-27,35
+Curitiba,2022-04-03,17
+Curitiba,2022-04-10,40
+Curitiba,2022-04-17,80
+Curitiba,2022-04-24,88
+Curitiba,2022-05-01,89
+Curitiba,2022-05-08,89
+Curitiba,2022-05-15,63
+Curitiba,2022-05-22,59
+Curitiba,2022-05-29,21
+Curitiba,2022-06-05,18
+Curitiba,2022-06-12,21
+Curitiba,2022-06-19,24
+Curitiba,2022-06-26,14
+Curitiba,2022-07-03,24
+Curitiba,2022-07-10,19
+Curitiba,2022-07-17,13
+Curitiba,2022-07-24,10
+Curitiba,2022-07-31,6
+Curitiba,2022-08-07,8
+Curitiba,2022-08-14,9
+Curitiba,2022-08-21,10
+Curitiba,2022-08-28,6
+Curitiba,2022-09-04,1
+Curitiba,2022-09-11,7
+Curitiba,2022-09-18,1
+Curitiba,2022-09-25,8
+Curitiba,2022-10-02,5
+Curitiba,2022-10-09,10
+Curitiba,2022-10-16,14
+Curitiba,2022-10-23,10
+Curitiba,2022-10-30,9
+Curitiba,2022-11-06,8
+Curitiba,2022-11-13,8
+Curitiba,2022-11-20,5
+Curitiba,2022-11-27,6
+Curitiba,2022-12-04,8
+Curitiba,2022-12-11,8
+Curitiba,2022-12-18,7
+Curitiba,2022-12-25,12
+Curitiba,2023-01-01,32
+Curitiba,2023-01-08,12
+Curitiba,2023-01-15,25
+Curitiba,2023-01-22,26
+Curitiba,2023-01-29,28
+Curitiba,2023-02-05,19
+Curitiba,2023-02-12,26
+Curitiba,2023-02-19,32
+Curitiba,2023-02-26,28
+Curitiba,2023-03-05,40
+Curitiba,2023-03-12,49
+Curitiba,2023-03-19,81
+Curitiba,2023-03-26,107
+Curitiba,2023-04-02,144
+Curitiba,2023-04-09,162
+Curitiba,2023-04-16,141
+Curitiba,2023-04-23,165
+Curitiba,2023-04-30,175
+Curitiba,2023-05-07,176
+Curitiba,2023-05-14,156
+Curitiba,2023-05-21,146
+Curitiba,2023-05-28,111
+Curitiba,2023-06-04,89
+Curitiba,2023-06-11,93
+Curitiba,2023-06-18,89
+Curitiba,2023-06-25,60
+Curitiba,2023-07-02,59
+Curitiba,2023-07-09,53
+Curitiba,2023-07-16,34
+Curitiba,2023-07-23,50
+Curitiba,2023-07-30,37
+Curitiba,2023-08-06,28
+Curitiba,2023-08-13,26
+Curitiba,2023-08-20,29
+Curitiba,2023-08-27,15
+Curitiba,2023-09-03,22
+Curitiba,2023-09-10,49
+Curitiba,2023-09-17,40
+Curitiba,2023-09-24,32
+Curitiba,2023-10-01,25
+Curitiba,2023-10-08,24
+Curitiba,2023-10-15,18
+Curitiba,2023-10-22,38
+Curitiba,2023-10-29,27
+Curitiba,2023-11-05,32
+Curitiba,2023-11-12,39
+Curitiba,2023-11-19,38
+Curitiba,2023-11-26,46
+Curitiba,2023-12-03,30
+Curitiba,2023-12-10,30
+Curitiba,2023-12-17,7
+Curitiba,2023-12-24,33
+Curitiba,2023-12-31,187
+Curitiba,2024-01-07,236
+Curitiba,2024-01-14,254
+Curitiba,2024-01-21,334
+Curitiba,2024-01-28,679
+Curitiba,2024-02-04,989
+Curitiba,2024-02-11,1419
+Curitiba,2024-02-18,1712
+Curitiba,2024-02-25,1740
+Curitiba,2024-03-03,1780
+Curitiba,2024-03-10,2219
+Curitiba,2024-03-17,2455
+Curitiba,2024-03-24,2728
+Curitiba,2024-03-31,3065
+Curitiba,2024-04-07,2793
+Curitiba,2024-04-14,2671
+Curitiba,2024-04-21,2620
+Curitiba,2024-04-28,2986
+Curitiba,2024-05-05,3415
+Curitiba,2024-05-12,2979
+Curitiba,2024-05-19,2010
+Curitiba,2024-05-26,1174
+Curitiba,2024-06-02,922
+Curitiba,2024-06-09,1018
+Curitiba,2024-06-16,811
+Curitiba,2024-06-23,592
+Curitiba,2024-06-30,487
+Curitiba,2024-07-07,249
+Curitiba,2024-07-14,246
+Curitiba,2024-07-21,260
+Curitiba,2024-07-28,272
+Curitiba,2024-08-04,232
+Curitiba,2024-08-11,176
+Curitiba,2024-08-18,191
+Curitiba,2024-08-25,143
+Curitiba,2024-09-01,173
+Curitiba,2024-09-08,165
+Curitiba,2024-09-15,134
+Curitiba,2024-09-22,179
+Curitiba,2024-09-29,127
+Curitiba,2024-10-06,106
+Curitiba,2024-10-13,149
+Curitiba,2024-10-20,143
+Curitiba,2024-10-27,130
+Curitiba,2024-11-03,111
+Curitiba,2024-11-10,102
+Curitiba,2024-11-17,116
+Curitiba,2024-11-24,111
+Curitiba,2024-12-01,111
+Curitiba,2024-12-08,130
+Curitiba,2024-12-15,131
+Curitiba,2024-12-22,127
+Curitiba,2024-12-29,211
+Curitiba,2025-01-05,204
+Curitiba,2025-01-12,181
+Curitiba,2025-01-19,249
+Curitiba,2025-01-26,301
+Curitiba,2025-02-02,329
+Curitiba,2025-02-09,425
+Curitiba,2025-02-16,490
+Curitiba,2025-02-23,452
+Curitiba,2025-03-02,448
+Curitiba,2025-03-09,450
+Curitiba,2025-03-16,383
+Curitiba,2025-03-23,392
+Curitiba,2025-03-30,397
+Curitiba,2025-04-06,341
+Curitiba,2025-04-13,279
+Curitiba,2025-04-20,362
+Curitiba,2025-04-27,257
+Curitiba,2025-05-04,306
+Curitiba,2025-05-11,214
+Curitiba,2025-05-18,187
+Curitiba,2025-05-25,124
+Curitiba,2025-06-01,93
+Curitiba,2025-06-08,62
+Curitiba,2025-06-15,55
+Curitiba,2025-06-22,41
+Curitiba,2025-06-29,19
+Curitiba,2025-07-06,28
+Curitiba,2025-07-13,35
+Curitiba,2025-07-20,33
+Curitiba,2025-07-27,32
+Curitiba,2025-08-03,38
+Curitiba,2025-08-10,33
+Curitiba,2025-08-17,23
+Curitiba,2025-08-24,25
+Curitiba,2025-08-31,42
+Curitiba,2025-09-07,43
+Curitiba,2025-09-14,59
+Curitiba,2025-09-21,36
+Curitiba,2025-09-28,54
+Curitiba,2025-10-05,41
+Curitiba,2025-10-12,50
+Curitiba,2025-10-19,61
+Curitiba,2025-10-26,41
+Curitiba,2025-11-02,54
+Curitiba,2025-11-09,65
+Curitiba,2025-11-16,50
+Curitiba,2025-11-23,65
+Curitiba,2025-11-30,67
+Curitiba,2025-12-07,73
+Curitiba,2025-12-14,64
+Curitiba,2025-12-21,77
+Curitiba,2025-12-28,107
+Curitiba,2026-01-04,107
+Curitiba,2026-01-11,132
+Curitiba,2026-01-18,86
+Curitiba,2026-01-25,88
+Curitiba,2026-02-01,105
+Curitiba,2026-02-08,75
+Curitiba,2026-02-15,122
+Curitiba,2026-02-22,82
+Curitiba,2026-03-01,77
+Curitiba,2026-03-08,84
+Curitiba,2026-03-15,119
+Curitiba,2026-03-22,102
+Curitiba,2026-03-29,103
+Curitiba,2026-04-05,74
+Curitiba,2026-04-12,72
+Curitiba,2026-04-19,75
+Curitiba,2026-04-26,35
+Curitiba,2026-05-03,38
+Curitiba,2026-05-10,27
+Curitiba,2026-05-17,19
+Curitiba,2026-05-24,22
+Curitiba,2026-05-31,27
+Curitiba,2026-06-07,15
+Curitiba,2026-06-14,13
+Curitiba,2026-06-21,4
+Curitiba,2026-06-28,14
+Curitiba,2026-07-05,12
+Curitiba,2026-07-12,20
+Curitiba,2026-07-19,14
+Curitiba,2026-07-26,11
+Curitiba,2026-08-02,13
+Curitiba,2026-08-09,12
+Curitiba,2026-08-16,16
+Curitiba,2026-08-23,12
+Curitiba,2026-08-30,19
+Curitiba,2026-09-06,18
+Curitiba,2026-09-13,13
+Curitiba,2026-09-20,14
+Curitiba,2026-09-27,27
+Curitiba,2026-10-04,28
+Curitiba,2026-10-11,32
