@@ -1,0 +1,193 @@
+area,p,d,q,aic,status
+Belo Horizonte,0,0,0,2880.5621188939,converged
+Belo Horizonte,0,0,1,1915.8908811447,converged
+Belo Horizonte,0,0,2,1300.5106635730,converged
+Belo Horizonte,0,1,0,94.8724754921,converged
+Belo Horizonte,0,1,1,58.1098178969,converged
+Belo Horizonte,0,1,2,42.2568217695,converged
+Belo Horizonte,1,0,0,94.3286686832,converged
+Belo Horizonte,1,0,1,55.0521426367,converged
+Belo Horizonte,1,0,2,37.4045560436,converged
+Belo Horizonte,1,1,0,44.6309919701,converged
+Belo Horizonte,1,1,1,-20.6864310863,converged
+Belo Horizonte,1,1,2,-23.8475181307,converged
+Belo Horizonte,2,0,0,39.3050791748,converged
+Belo Horizonte,2,0,1,-70.6922567162,converged
+Belo Horizonte,2,0,2,-74.3937247113,converged
+Belo Horizonte,2,1,0,18.7054434447,converged
+Belo Horizonte,2,1,1,-22.5075381262,converged
+Belo Horizonte,2,1,2,-79.8744848332,converged
+Belo Horizonte,3,0,0,7.7700321341,converged
+Belo Horizonte,3,0,1,-73.0166452582,converged
+Belo Horizonte,3,0,2,-67.1832985899,converged
+Belo Horizonte,3,1,0,-7.9582363935,converged
+Belo Horizonte,3,1,1,-27.5889582467,converged
+Belo Horizonte,3,1,2,-54.2152838411,converged
+Brasília,0,0,0,2856.2106854400,converged
+Brasília,0,0,1,1929.7371696411,converged
+Brasília,0,0,2,1401.6581377773,converged
+Brasília,0,1,0,121.2299747638,converged
+Brasília,0,1,1,123.1226988715,converged
+Brasília,0,1,2,113.2378496736,converged
+Brasília,1,0,0,120.3113164569,converged
+Brasília,1,0,1,122.3014924878,converged
+Brasília,1,0,2,111.3532319902,converged
+Brasília,1,1,0,123.0955580746,converged
+Brasília,1,1,1,124.2635598469,converged
+Brasília,1,1,2,59.3153676716,converged
+Brasília,2,0,0,122.3323736878,converged
+Brasília,2,0,1,123.6567137036,converged
+Brasília,2,0,2,31.9965341858,converged
+Brasília,2,1,0,112.2648710845,converged
+Brasília,2,1,1,69.0025717439,converged
+Brasília,2,1,2,52.1040028349,converged
+Brasília,3,0,0,109.3131105845,converged
+Brasília,3,0,1,42.5097821304,converged
+Brasília,3,0,2,112.0678686176,converged
+Brasília,3,1,0,86.7003593447,converged
+Brasília,3,1,1,60.2926367156,converged
+Brasília,3,1,2,54.1037510017,converged
+Curitiba,0,0,0,2977.0675915954,converged
+Curitiba,0,0,1,2237.3671816090,converged
+Curitiba,0,0,2,1812.3754336060,converged
+Curitiba,0,1,0,1095.3139898935,converged
+Curitiba,0,1,1,1024.7000283448,converged
+Curitiba,0,1,2,1026.5639918572,converged
+Curitiba,1,0,0,1080.8001358483,converged
+Curitiba,1,0,1,1021.4874716822,converged
+Curitiba,1,0,2,1023.0733572645,converged
+Curitiba,1,1,0,1029.5845179149,converged
+Curitiba,1,1,1,1026.5686784490,converged
+Curitiba,1,1,2,1023.7807551115,converged
+Curitiba,2,0,0,1024.1475439101,converged
+Curitiba,2,0,1,1023.0994884226,converged
+Curitiba,2,0,2,1025.1039831782,converged
+Curitiba,2,1,0,1027.5052636252,converged
+Curitiba,2,1,1,1028.5653733640,converged
+Curitiba,2,1,2,1021.5906032488,converged
+Curitiba,3,0,0,1023.5251085972,converged
+Curitiba,3,0,1,1025.0910786450,converged
+Curitiba,3,0,2,1027.0945067399,converged
+Curitiba,3,1,0,1027.3331683239,converged
+Curitiba,3,1,1,1029.2971340460,converged
+Curitiba,3,1,2,1012.8559704001,converged
+Fortaleza,0,0,0,2432.5677212594,converged
+Fortaleza,0,0,1,1589.7861560900,converged
+Fortaleza,0,0,2,1064.2388883404,converged
+Fortaleza,0,1,0,251.1006133263,converged
+Fortaleza,0,1,1,252.9650164940,converged
+Fortaleza,0,1,2,253.8375580829,converged
+Fortaleza,1,0,0,243.9141582542,converged
+Fortaleza,1,0,1,245.1972989307,converged
+Fortaleza,1,0,2,245.0315143161,converged
+Fortaleza,1,1,0,252.9537136893,converged
+Fortaleza,1,1,1,246.5693022428,converged
+Fortaleza,1,1,2,244.3310423491,converged
+Fortaleza,2,0,0,245.1082260396,converged
+Fortaleza,2,0,1,247.5946931542,converged
+Fortaleza,2,0,2,246.8801326299,converged
+Fortaleza,2,1,0,253.4898591404,converged
+Fortaleza,2,1,1,244.9435279614,converged
+Fortaleza,2,1,2,248.1359530566,converged
+Fortaleza,3,0,0,244.0003123972,converged
+Fortaleza,3,0,1,247.0107135034,converged
+Fortaleza,3,0,2,244.5418403073,converged
+Fortaleza,3,1,0,253.4911829765,converged
+Fortaleza,3,1,1,244.4229680070,converged
+Fortaleza,3,1,2,248.8122051434,converged
+Recife,0,0,0,2357.3232457668,converged
+Recife,0,0,1,1582.5535852654,converged
+Recife,0,0,2,1177.4452086040,converged
+Recife,0,1,0,363.4275261593,converged
+Recife,0,1,1,330.9718419833,converged
+Recife,0,1,2,330.0179448176,converged
+Recife,1,0,0,352.0053844356,converged
+Recife,1,0,1,326.2639454846,converged
+Recife,1,0,2,324.1820310023,converged
+Recife,1,1,0,329.2843709536,converged
+Recife,1,1,1,331.2099987911,converged
+Recife,1,1,2,318.8804975623,converged
+Recife,2,0,0,324.0493561192,converged
+Recife,2,0,1,326.0464516805,converged
+Recife,2,0,2,296.3676572754,converged
+Recife,2,1,0,331.1567490728,converged
+Recife,2,1,1,332.1343876661,converged
+Recife,2,1,2,316.8732882472,converged
+Recife,3,0,0,326.0438341456,converged
+Recife,3,0,1,327.3144101887,converged
+Recife,3,0,2,295.2661204537,converged
+Recife,3,1,0,329.1742611322,converged
+Recife,3,1,1,321.9284557075,converged
+Recife,3,1,2,317.0778599478,converged
+Rio de Janeiro,0,0,0,3143.2499583045,converged
+Rio de Janeiro,0,0,1,2253.9741354030,converged
+Rio de Janeiro,0,0,2,1610.4996999439,converged
+Rio de Janeiro,0,1,0,311.0801899902,converged
+Rio de Janeiro,0,1,1,307.9705677418,converged
+Rio de Janeiro,0,1,2,284.5183480318,converged
+Rio de Janeiro,1,0,0,311.8892839155,converged
+Rio de Janeiro,1,0,1,309.6139617595,converged
+Rio de Janeiro,1,0,2,284.7742353237,converged
+Rio de Janeiro,1,1,0,306.0469363087,converged
+Rio de Janeiro,1,1,1,293.2435817401,converged
+Rio de Janeiro,1,1,2,254.4222556481,converged
+Rio de Janeiro,2,0,0,307.9128976376,converged
+Rio de Janeiro,2,0,1,294.9192826154,converged
+Rio de Janeiro,2,0,2,239.7917606265,converged
+Rio de Janeiro,2,1,0,281.1187876119,converged
+Rio de Janeiro,2,1,1,255.3421019002,converged
+Rio de Janeiro,2,1,2,293.9894537190,converged
+Rio de Janeiro,3,0,0,280.5466590577,converged
+Rio de Janeiro,3,0,1,241.3305767952,converged
+Rio de Janeiro,3,0,2,240.5254007858,converged
+Rio de Janeiro,3,1,0,277.7067260639,converged
+Rio de Janeiro,3,1,1,257.2226052466,converged
+Rio de Janeiro,3,1,2,256.7370397033,converged
+Salvador,0,0,0,2284.6381100906,converged
+Salvador,0,0,1,1473.0537246784,converged
+Salvador,0,0,2,1099.3630603567,converged
+Salvador,0,1,0,289.0852366647,converged
+Salvador,0,1,1,258.6594719464,converged
+Salvador,0,1,2,257.4591823011,converged
+Salvador,1,0,0,276.5076010184,converged
+Salvador,1,0,1,253.1839932495,converged
+Salvador,1,0,2,252.9995378722,converged
+Salvador,1,1,0,264.7555275840,converged
+Salvador,1,1,1,258.7652805678,converged
+Salvador,1,1,2,255.0698674881,converged
+Salvador,2,0,0,257.4930985582,converged
+Salvador,2,0,1,253.9963659580,converged
+Salvador,2,0,2,250.4037359394,converged
+Salvador,2,1,0,254.9665804535,converged
+Salvador,2,1,1,256.5894144651,converged
+Salvador,2,1,2,256.9408823978,converged
+Salvador,3,0,0,250.3530929387,converged
+Salvador,3,0,1,250.8638320193,converged
+Salvador,3,0,2,252.0663255643,converged
+Salvador,3,1,0,256.8688118253,converged
+Salvador,3,1,1,256.7121635273,converged
+Salvador,3,1,2,258.8756466432,converged
+São Paulo,0,0,0,3007.2190758425,converged
+São Paulo,0,0,1,2063.9595889735,converged
+São Paulo,0,0,2,1425.8587110291,converged
+São Paulo,0,1,0,215.7066964623,converged
+São Paulo,0,1,1,206.2679080167,converged
+São Paulo,0,1,2,,skipped: ValueError
+São Paulo,1,0,0,216.5460535308,converged
+São Paulo,1,0,1,205.5771667342,converged
+São Paulo,1,0,2,,skipped: ValueError
+São Paulo,1,1,0,204.4520571957,converged
+São Paulo,1,1,1,182.2596473878,converged
+São Paulo,1,1,2,182.7644748126,converged
+São Paulo,2,0,0,203.2034606704,converged
+São Paulo,2,0,1,166.3832038945,converged
+São Paulo,2,0,2,206.2818777682,converged
+São Paulo,2,1,0,200.9057363361,converged
+São Paulo,2,1,1,183.0941534113,converged
+São Paulo,2,1,2,185.9946376706,converged
+São Paulo,3,0,0,197.9037114811,converged
+São Paulo,3,0,1,166.7819533142,converged
+São Paulo,3,0,2,170.3809649624,converged
+São Paulo,3,1,0,194.8037642374,converged
+São Paulo,3,1,1,179.9666616559,converged
+São Paulo,3,1,2,133.1016702535,converged
