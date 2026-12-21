@@ -1,0 +1,6 @@
+check,rows,passed
+actuals_match_panel,1664,True
+future_horizons_match_dates,1664,True
+models_share_cutoffs_and_targets,1664,True
+default_matches_saved_test,416,True
+inverse_transform_applied_once,832,True
