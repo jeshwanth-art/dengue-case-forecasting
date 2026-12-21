@@ -117,3 +117,33 @@ def plot_scores(summary: pd.DataFrame, by_horizon: pd.DataFrame, folder: Path):
     axes[0].legend(fontsize=8, frameon=False)
     fig.tight_layout()
     save_figure(fig, folder / "04_error_by_horizon.png")
+
+
+def plot_revision(summary: pd.DataFrame, draws: pd.DataFrame, bootstrap: pd.DataFrame, folder: Path):
+    """Show pooled and scale-free scores alongside the paired bootstrap interval."""
+    fig, axes = plt.subplots(1, 2, figsize=(12, 4.5))
+    for ax, column, title in zip(axes, ("pooled_rmse", "mean_relative_rmse"),
+                                 ("Pooled RMSE", "Mean relative RMSE")):
+        values = summary[column].to_numpy()
+        ax.scatter(values, range(len(values)), color="#087e8b", zorder=3)
+        ax.set_yticks(range(len(values)), summary.model)
+        ax.invert_yaxis()
+        ax.set_xscale("log")
+        ax.margins(x=0.3, y=0.2)
+        ax.set_title(title)
+        ax.grid(axis="x", alpha=0.25)
+        for i, value in enumerate(values):
+            ax.annotate(f"{value:,.2f}", (value, i), xytext=(6, 5), textcoords="offset points", fontsize=8)
+    fig.tight_layout()
+    save_figure(fig, folder / "07_comparison.png")
+    row = bootstrap.iloc[0]
+    fig, ax = plt.subplots(figsize=(9, 4))
+    ax.hist(draws.rmse_difference, bins=45, color="#087e8b", alpha=0.8)
+    ax.axvspan(row.ci_lower, row.ci_upper, color="#d97706", alpha=0.15, label="95% interval")
+    ax.axvline(0, color="#111827", linestyle="--", label="No difference")
+    ax.axvline(row.difference_arima_minus_naive, color="#d97706", label="Observed difference")
+    ax.set(xlabel="Pooled RMSE difference, ARIMA minus naive", ylabel="Resamples",
+           title="Paired area-origin bootstrap")
+    ax.legend(frameon=False)
+    fig.tight_layout()
+    save_figure(fig, folder / "08_bootstrap.png")

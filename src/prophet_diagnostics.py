@@ -181,6 +181,8 @@ def write_diagnosis(panel: pd.DataFrame, original: pd.DataFrame, points: pd.Data
     test = summary.set_index("period").loc["test"]
     validation = summary.set_index("period").loc["validation"]
     worst = points[points.period.eq("test")].sort_values("forecast", ascending=False).iloc[0]
+    recent = panel[panel.area.eq(worst.area) & (panel.week_start <= pd.Timestamp(worst.origin))]
+    recent = recent.sort_values("week_start").tail(TEST_WEEKS)
     docs = Path("docs")
     docs.mkdir(exist_ok=True)
     text = f"""# Default Prophet diagnosis
@@ -200,7 +202,7 @@ The default model was refitted on expanding history at each origin in the valida
 | Validation | {validation.pooled_rmse:,.2f} | {validation.naive_pooled_rmse:,.2f} | {int(validation.worse_origins)}/{int(validation.origins)} | {validation.top5_sse_share:.1%} |
 | Test | {test.pooled_rmse:,.2f} | {test.naive_pooled_rmse:,.2f} | {int(test.worse_origins)}/{int(test.origins)} | {test.top5_sse_share:.1%} |
 
-The errors are widespread across origins, with a few blocks dominating squared error. The largest test forecast was {worst.forecast:,.0f} cases for {worst.area} on {pd.Timestamp(worst.week_start).date()}, against {worst.actual:,.0f} notified cases. Its log trend at the origin was {worst.log_trend_at_origin:.3f}, the forecast-week trend was {worst.log_trend:.3f}, and the yearly contribution was {worst.log_yearly:.3f}.
+The errors are widespread across origins, with a few blocks dominating squared error. The largest test forecast was {worst.forecast:,.0f} cases for {worst.area} on {pd.Timestamp(worst.week_start).date()}, against {worst.actual:,.0f} notified cases. Its log trend at the origin was {worst.log_trend_at_origin:.3f}, the forecast-week trend was {worst.log_trend:.3f}, and the yearly contribution was {worst.log_yearly:.3f}. On the count-plus-one scale, the yearly term multiplied the trend-only forecast by {np.exp(worst.log_yearly):.2f}. The preceding {len(recent)} weeks included a peak of {recent.cases.max():,.0f} cases, with {recent.cases.iloc[-1]:,.0f} at the origin.
 
 The largest absolute change in the log trend over a test forecast horizon was {test.max_abs_log_trend_change:.3f}. The largest positive yearly contribution was {test.max_log_yearly:.3f} log units. The short-horizon trend extrapolation itself was modest. The fitted trend level and positive seasonal contribution combine before exponentiation, which amplifies high forecasts. The pattern is consistent with a flexible trend and a high-order yearly component responding to irregular epidemic peaks. The decomposition alone cannot establish which component caused the errors.
 

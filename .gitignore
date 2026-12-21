@@ -4,6 +4,7 @@ __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
 results/quick/
+results/reproduction/
 *.log
 .DS_Store
 Thumbs.db

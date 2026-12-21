@@ -18,12 +18,13 @@ def write_csv(frame: pd.DataFrame, path: Path):
     frame.to_csv(path, index=False, float_format="%.10f", date_format="%Y-%m-%d")
 
 
-def run_forecast(quick: bool = False, refresh: bool = False):
-    """Run the complete time-ordered analysis, or a separate smoke test."""
+def run_forecast(quick: bool = False, refresh: bool = False, out: Path | None = None,
+                 panel: pd.DataFrame | None = None):
+    """Run the original comparison into a separate output directory when supplied."""
     import prophet  # noqa: F401 - Prophet is required for the comparison.
 
-    panel = load_panel(refresh=refresh)
-    out = Path("results/quick") if quick else Path("results")
+    panel = load_panel(refresh=refresh) if panel is None else panel
+    out = out or (Path("results/quick") if quick else Path("results"))
     figures = out / "figures"
     forecasts, orders, candidates, failures = backtest(panel, quick=quick)
     by_area, by_horizon, summary = summarize(forecasts)
