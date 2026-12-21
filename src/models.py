@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import logging
 import warnings
 from itertools import product
 
@@ -68,5 +69,21 @@ def arima_forecast(history: np.ndarray, steps: int, order: tuple[int, int, int] 
     if order is None:
         raise ValueError("No converged ARIMA order")
     return back_transform(_fit_arima(history, order).forecast(steps))
+
+
+def prophet_forecast(dates: pd.DatetimeIndex, history: np.ndarray,
+                     future: pd.DatetimeIndex) -> np.ndarray:
+    """Fit Prophet on log counts and return point forecasts for the given dates."""
+    from prophet import Prophet
+
+    logging.getLogger("cmdstanpy").setLevel(logging.CRITICAL)
+    logging.getLogger("prophet").setLevel(logging.CRITICAL)
+    train = pd.DataFrame({"ds": dates, "y": np.log1p(history)})
+    model = Prophet(yearly_seasonality=True, weekly_seasonality=False, daily_seasonality=False)
+    model.fit(train, seed=SEED)
+    # Point forecasts do not need simulated uncertainty intervals.
+    model.uncertainty_samples = 0
+    prediction = model.predict(pd.DataFrame({"ds": future}))["yhat"].to_numpy()
+    return back_transform(prediction)
 
 
