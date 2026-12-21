@@ -43,10 +43,10 @@ def make_session() -> requests.Session:
     return session
 
 
-def fetch_city(session: requests.Session, code: str) -> pd.DataFrame:
+def fetch_range(session: requests.Session, code: str, first: int, last: int) -> pd.DataFrame:
     """Fetch reported cases by epidemiological-week start, excluding submunicipal rows."""
     params = dict(geocode=code, disease="dengue", format="csv", ew_start=1,
-                  ew_end=53, ey_start=FIRST_YEAR, ey_end=LAST_YEAR)
+                  ew_end=53, ey_start=first, ey_end=last)
     response = session.get(API_URL, params=params, timeout=120)
     response.raise_for_status()
     frame = pd.read_csv(io.StringIO(response.content.decode("utf-8-sig")))
@@ -64,6 +64,22 @@ def fetch_city(session: requests.Session, code: str) -> pd.DataFrame:
         raise ValueError(f"Missing or negative case values for {code}")
     if not data["week_start"].dt.dayofweek.eq(6).all():
         raise ValueError(f"Non-Sunday week start for {code}")
+    return data
+
+
+def fetch_city(session: requests.Session, code: str) -> pd.DataFrame:
+    """Retry a failed or truncated multi-year response one year at a time."""
+    try:
+        data = fetch_range(session, code, FIRST_YEAR, LAST_YEAR)
+        years = set(data["week_start"].dt.year)
+        if (set(range(FIRST_YEAR, LAST_YEAR + 1)) <= years and not data.empty
+                and data["week_start"].max() >= SOURCE_CUTOFF - pd.Timedelta(weeks=2)):
+            return data
+    except (requests.RequestException, ValueError):
+        pass
+    parts = [fetch_range(session, code, year, year) for year in range(FIRST_YEAR, LAST_YEAR + 1)]
+    data = pd.concat(parts, ignore_index=True).sort_values("week_start")
+    data.attrs["yearly_recovery"] = True
     return data
 
 
@@ -100,6 +116,9 @@ def download_panel() -> pd.DataFrame:
                 break
             try:
                 data = fetch_city(session, code)
+                if data.attrs.get("yearly_recovery"):
+                    audit.append(dict(area=area, issue="yearly_download", week_start="",
+                                      detail="Recovered a failed or incomplete multi-year response"))
                 if len(data) < MIN_WEEKS:
                     raise ValueError("Insufficient history")
                 # Screen the entire series for conflicting duplicates or long gaps.
@@ -140,4 +159,9 @@ def load_panel(refresh: bool = False) -> pd.DataFrame:
         raise ValueError("Invalid processed panel")
     if (panel["cases"] < 0).any():
         raise ValueError("Negative case count")
-    return panel.sort_values(["area", "week_start"]).reset_index(drop=True)
+    panel = panel.sort_values(["area", "week_start"]).reset_index(drop=True)
+    if AUDIT_PATH.exists():
+        audit = pd.read_csv(AUDIT_PATH)
+        gaps = audit[audit.issue.eq("isolated_gap_interpolated")]
+        panel.attrs["imputed_weeks"] = {(row.area, str(row.week_start)) for row in gaps.itertuples()}
+    return panel

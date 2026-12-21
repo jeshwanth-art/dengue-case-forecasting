@@ -20,9 +20,19 @@ def split_origins(n: int, quick: bool = False) -> list[int]:
     return origins[:3] if quick else origins
 
 
+def history_at_origin(y: np.ndarray, dates: pd.DatetimeIndex, end: int, area: str,
+                      imputed_weeks: set[tuple[str, str]]) -> np.ndarray:
+    """Prevent a boundary interpolation from using an unobserved future week."""
+    history = y[:end].copy()
+    if (area, str(dates[end - 1].date())) in imputed_weeks:
+        history[-1] = history[-2]
+    return history
+
+
 def backtest(panel: pd.DataFrame, quick: bool = False):
     """Fit each model on expanding history and record all forecasts and failures."""
     forecasts, orders, candidates, failures = [], [], [], []
+    imputed_weeks = panel.attrs.get("imputed_weeks", set())
     areas: Iterable[str] = list(panel["area"].drop_duplicates())
     if quick:
         areas = list(areas)[:2]
@@ -31,13 +41,14 @@ def backtest(panel: pd.DataFrame, quick: bool = False):
         dates = pd.DatetimeIndex(data["week_start"])
         y = data["cases"].to_numpy(dtype=float)
         origins = split_origins(len(y), quick)
-        order, search = select_arima_order(y[:origins[0]])
+        initial = history_at_origin(y, dates, origins[0], area, imputed_weeks)
+        order, search = select_arima_order(initial)
         orders.append(dict(area=area, p=order[0] if order else None,
                            d=order[1] if order else None, q=order[2] if order else None))
         candidates.extend(dict(area=area, **row) for row in search)
         print(f"Backtesting {area}, ARIMA {order}, {len(origins)} origins", flush=True)
         for end in origins:
-            history = y[:end]
+            history = history_at_origin(y, dates, end, area, imputed_weeks)
             future = dates[end:end + HORIZON]
             baseline = naive(history, HORIZON)
             for name in MODEL_NAMES:

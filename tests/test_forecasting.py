@@ -4,8 +4,9 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from src.evaluate import backtest, score, split_origins
+from src.evaluate import backtest, history_at_origin, score, split_origins
 from src.models import naive, seasonal_naive
+from src.data import clean_city
 
 
 def test_metrics_exclude_zero_only_from_mape():
@@ -30,6 +31,41 @@ def test_origins_partition_final_year_without_overlap():
     assert origins[0] == 248 and origins[-1] + 4 == 300
     assert np.all(np.diff(origins) == 4)
     assert len(split_origins(300, quick=True)) == 3
+
+
+def test_interpolation_at_origin_does_not_use_future():
+    dates = pd.date_range("2020-01-05", periods=5, freq="7D")
+    history = history_at_origin(np.array([1, 2, 50, 98, 99]), dates, 3, "A",
+                                {("A", str(dates[2].date()))})
+    np.testing.assert_array_equal(history, [1, 2, 2])
+
+
+def test_clean_city_logs_interpolation_and_rejects_long_gaps():
+    weeks = pd.date_range("2020-01-05", periods=5, freq="7D")
+    data = pd.DataFrame({"week_start": weeks[[0, 1, 3, 4]], "cases": [1, 2, 4, 5]})
+    audit = []
+    cleaned = clean_city(data, "A", weeks, audit)
+    assert cleaned.cases.tolist() == [1, 2, 3, 4, 5]
+    assert audit[0]["issue"] == "isolated_gap_interpolated"
+    with pytest.raises(ValueError, match="Long gap"):
+        clean_city(data.iloc[[0, 3]], "A", weeks, [])
+
+
+def test_multi_year_download_recovers_by_year(monkeypatch):
+    import src.data as data
+
+    monkeypatch.setattr(data, "FIRST_YEAR", 2020)
+    monkeypatch.setattr(data, "LAST_YEAR", 2021)
+    calls = []
+
+    def fetch(session, code, first, last):
+        calls.append((first, last))
+        return pd.DataFrame({"week_start": [pd.Timestamp(f"{first}-01-05")], "cases": [1]})
+
+    monkeypatch.setattr(data, "fetch_range", fetch)
+    result = data.fetch_city(None, "test")
+    assert calls == [(2020, 2021), (2020, 2020), (2021, 2021)]
+    assert result.attrs["yearly_recovery"]
 
 
 def test_fits_only_see_past_and_fallback_is_recorded(monkeypatch):
