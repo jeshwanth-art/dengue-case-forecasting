@@ -1,0 +1,12 @@
+{
+  "config": "flat_f3",
+  "options": {
+    "growth": "flat",
+    "yearly_seasonality": 3
+  },
+  "seed": 42,
+  "validation_start": "2024-10-20",
+  "validation_end": "2025-10-12",
+  "criterion": "mean area RMSE / naive RMSE; ties by pooled RMSE then name",
+  "quick": false
+}

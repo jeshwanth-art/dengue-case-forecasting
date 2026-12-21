@@ -15,7 +15,7 @@ The default model was refitted on expanding history at each origin in the valida
 | Validation | 4,132.86 | 913.42 | 97/104 | 78.9% |
 | Test | 5,497.94 | 184.16 | 89/104 | 92.6% |
 
-The errors are widespread across origins, with a few blocks dominating squared error. The largest test forecast was 41,705 cases for São Paulo on 2026-04-19, against 3,935 notified cases. Its log trend at the origin was 9.136, the forecast-week trend was 9.175, and the yearly contribution was 1.463.
+The errors are widespread across origins, with a few blocks dominating squared error. The largest test forecast was 41,705 cases for São Paulo on 2026-04-19, against 3,935 notified cases. Its log trend at the origin was 9.136, the forecast-week trend was 9.175, and the yearly contribution was 1.463. On the count-plus-one scale, the yearly term multiplied the trend-only forecast by 4.32. The preceding 52 weeks included a peak of 18,471 cases, with 4,518 at the origin.
 
 The largest absolute change in the log trend over a test forecast horizon was 0.072. The largest positive yearly contribution was 1.463 log units. The short-horizon trend extrapolation itself was modest. The fitted trend level and positive seasonal contribution combine before exponentiation, which amplifies high forecasts. The pattern is consistent with a flexible trend and a high-order yearly component responding to irregular epidemic peaks. The decomposition alone cannot establish which component caused the errors.
 

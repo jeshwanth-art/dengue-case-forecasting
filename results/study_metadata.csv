@@ -1,0 +1,2 @@
+areas,weeks_per_area,panel_start,panel_end,validation_start,validation_end,test_start,test_end,test_weeks,horizon,season_weeks,origins_per_area,reporting_lag_weeks,candidates
+8,876,2010-01-03,2026-10-11,2024-10-20,2025-10-12,2025-10-19,2026-10-11,52,4,52,13,8,6

@@ -1,0 +1,2 @@
+difference_arima_minus_naive,ci_lower,ci_upper,confidence,resamples,blocks,seed,excludes_zero
+-17.1837483432,-54.4975348098,23.6256738803,0.9500000000,2000,104,42,False
